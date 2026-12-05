@@ -1,0 +1,248 @@
+--- a/projects/rocblas/library/src/blas1/rocblas_asum_nrm2_kernels.hpp
++++ b/projects/rocblas/library/src/blas1/rocblas_asum_nrm2_kernels.hpp
+@@ -75,9 +75,64 @@
+ // atomic operation. However, atomic operation is new and is not used in rocBLAS
+ // yet. rocBLAS still use the classic standard parallel reduction right now.
+ 
++
++template <typename T>
++__device__ T doctor_norm_merge(T a, T b)
++{
++    // Guarded ordinary-range merge; retain hypot for all other magnitudes.
++    T x = T(fabs(a)), y = T(fabs(b));
++    if(x == T(0)) return y;
++    if(y == T(0)) return x;
++    constexpr T lo = std::is_same_v<T, float> ? T(1e-18) : T(1e-150);
++    constexpr T hi = std::is_same_v<T, float> ? T(1e18) : T(1e150);
++    if(x >= lo && x <= hi && y >= lo && y <= hi)
++        return T(sqrt(x*x + y*y));
++    if constexpr(std::is_same_v<T, float>)
++        return hypotf(a, b);
++    else
++        return hypot(a, b);
++}
++template <typename To, typename Ti>
++__device__ To doctor_magnitude(Ti x)
++{
++    if constexpr(std::is_same_v<Ti, rocblas_float_complex> ||
++                 std::is_same_v<Ti, rocblas_double_complex>)
++        return doctor_norm_merge(To(x.real()), To(x.imag()));
++    else
++        return To(fabs(To(x)));
++}
++template <int NB, typename T>
++__device__ T doctor_norm_reduce(T x)
++{
++    __shared__ T scratch[NB];
++    scratch[threadIdx.x] = x;
++    __syncthreads();
++    for(int step = NB / 2; step > 0; step /= 2)
++    {
++        if(threadIdx.x < step)
++            scratch[threadIdx.x] = doctor_norm_merge(scratch[threadIdx.x], scratch[threadIdx.x + step]);
++        __syncthreads();
++    }
++    T result = scratch[0];
++    __syncthreads();
++    return result;
++}
++template <int NB, typename V, typename T>
++ROCBLAS_KERNEL(NB)
++doctor_norm_part2(int n_sums, V* in, T* out)
++{
++    V norm = 0;
++    in += size_t(blockIdx.x) * n_sums;
++    for(int i = threadIdx.x; i < n_sums; i += NB)
++        norm = doctor_norm_merge(norm, in[i]);
++    norm = doctor_norm_reduce<NB>(norm);
++    if(threadIdx.x == 0)
++        out[blockIdx.x] = T(norm);
++}
++
+ // kernel 1 writes partial results per thread block in workspace; number of partial results is
+ // blocks
+-template <typename API_INT, int NB, int WIN, typename FETCH, typename TPtrX, typename To>
++template <typename API_INT, int NB, int WIN, typename FETCH, typename FINALIZE, bool PROMOTE_HALF = false, typename TPtrX, typename To>
+ ROCBLAS_KERNEL(NB)
+ rocblas_reduction_kernel_part1(rocblas_int    n,
+                                rocblas_int    nblocks,
+@@ -101,9 +156,19 @@
+         // sum WIN elements per thread
+         int inc = NB * gridDim.x;
+         for(int j = 0; j < WIN && tid < n; j++, tid += inc)
+-            sum += FETCH{}(x[tid * incx]);
+-
+-        if(warpSize == WARP_32)
++            if constexpr(PROMOTE_HALF)
++            {
++                To v = To(x[tid * incx]);
++                sum += v * v;
++            }
++            else if constexpr(std::is_same_v<FINALIZE, rocblas_finalize_nrm2>)
++                sum = doctor_norm_merge(sum, doctor_magnitude<To>(x[tid * incx]));
++            else
++                sum += FETCH{}(x[tid * incx]);
++
++        if constexpr(std::is_same_v<FINALIZE, rocblas_finalize_nrm2> && !PROMOTE_HALF)
++            sum = doctor_norm_reduce<NB>(sum);
++        else if(warpSize == WARP_32)
+             sum = rocblas_dot_block_reduce<WARP_32, NB, To>(sum); // sum reduction only
+         else
+             sum = rocblas_dot_block_reduce<WARP_64, NB, To>(sum);
+@@ -173,12 +238,17 @@
+     // param REDUCE is always SUM for these kernels so not passed on
+ 
+     static constexpr int WIN = rocblas_dot_WIN<To>();
++    // Binary16 squared magnitudes fit FP32 for every regular-launcher length.
++    // Do not opt the specialised ILP64 chunk launcher into squared partials.
++    static constexpr bool promote_half =
++        std::is_same_v<FINALIZE, rocblas_finalize_nrm2> && std::is_same_v<To, float> &&
++        (std::is_same_v<TPtrX, _Float16 const*> || std::is_same_v<TPtrX, _Float16 const* const*>);
+ 
+     rocblas_int blocks = rocblas_reduction_kernel_block_count(n, NB * WIN);
+ 
+     int batches = handle->getBatchGridDim((int)batch_count);
+ 
+-    ROCBLAS_LAUNCH_KERNEL((rocblas_reduction_kernel_part1<API_INT, NB, WIN, FETCH>),
++    ROCBLAS_LAUNCH_KERNEL((rocblas_reduction_kernel_part1<API_INT, NB, WIN, FETCH, FINALIZE, promote_half>),
+                           dim3(blocks, 1, batches),
+                           dim3(NB),
+                           0,
+@@ -194,6 +264,9 @@
+ 
+     if(handle->pointer_mode == rocblas_pointer_mode_device)
+     {
++        if constexpr(std::is_same_v<FINALIZE, rocblas_finalize_nrm2> && !promote_half)
++            ROCBLAS_LAUNCH_KERNEL((doctor_norm_part2<NB, To, Tr>), dim3(batch_count), dim3(NB), 0, handle->get_stream(), blocks, workspace, result);
++        else
+         ROCBLAS_LAUNCH_KERNEL((rocblas_reduction_kernel_part2<NB, WIN, FINALIZE>),
+                               dim3(batch_count),
+                               dim3(NB),
+@@ -213,6 +286,9 @@
+         bool reduceKernel = blocks > 1 || batch_count > 1;
+         if(reduceKernel)
+         {
++            if constexpr(std::is_same_v<FINALIZE, rocblas_finalize_nrm2> && !promote_half)
++                ROCBLAS_LAUNCH_KERNEL((doctor_norm_part2<NB, To, Tr>), dim3(batch_count), dim3(NB), 0, handle->get_stream(), blocks, workspace, (Tr*)(workspace + size_t(batch_count) * blocks));
++            else
+             ROCBLAS_LAUNCH_KERNEL((rocblas_reduction_kernel_part2<NB, WIN, FINALIZE>),
+                                   dim3(batch_count),
+                                   dim3(NB),
+@@ -247,7 +323,10 @@
+                                                handle->get_stream()));
+             RETURN_IF_HIP_ERROR(hipStreamSynchronize(handle->get_stream()));
+             for(rocblas_int i = 0; i < batch_count; i++)
+-                result[i] = Tr(FINALIZE{}(res[i]));
++                if constexpr(std::is_same_v<FINALIZE, rocblas_finalize_nrm2> && !promote_half)
++                    result[i] = Tr(res[i]);
++                else
++                    result[i] = Tr(FINALIZE{}(res[i]));
+         }
+     }
+ 
+--- a/projects/rocblas/library/src/src64/blas1/rocblas_asum_nrm2_kernels_64.cpp
++++ b/projects/rocblas/library/src/src64/blas1/rocblas_asum_nrm2_kernels_64.cpp
+@@ -60,7 +60,7 @@
+             Tr* output = &result[b_base];
+             if(handle->pointer_mode == rocblas_pointer_mode_host)
+             {
+-                output = (Tr*)(workspace);
++                output = (Tr*)(workspace + n_passes * batch_count);
+             }
+ 
+             // Additional workspace if n_passes as result are only partial sum
+@@ -98,7 +98,7 @@
+                                   handle->get_stream(),
+                                   n_passes,
+                                   partial_results,
+-                                  output);
++                                  output, batch_count);
+ 
+             // Transfer final output to result
+             if(handle->pointer_mode == rocblas_pointer_mode_host)
+@@ -121,7 +121,7 @@
+             Tr* output = &result[b_base];
+             if(handle->pointer_mode == rocblas_pointer_mode_host)
+             {
+-                output = (Tr*)(workspace);
++                output = (Tr*)(workspace + n_passes * batch_count);
+             }
+ 
+             // Additional workspace if n_passes as result are only partial sum
+@@ -160,7 +160,7 @@
+                                   handle->get_stream(),
+                                   n_passes,
+                                   partial_results,
+-                                  output);
++                                  output, batch_count);
+ 
+             // Transfer final output to result
+             if(handle->pointer_mode == rocblas_pointer_mode_host)
+--- a/projects/rocblas/library/src/src64/blas1/rocblas_asum_nrm2_kernels_64.hpp
++++ b/projects/rocblas/library/src/src64/blas1/rocblas_asum_nrm2_kernels_64.hpp
+@@ -33,33 +33,30 @@
+ // rocblas_reduction_kernel_part2_64 gathers all the partial results in workspace and finishes the final reduction;
+ template <bool is_finalize, int NB, typename FINALIZE, typename To, typename Tr>
+ ROCBLAS_KERNEL(NB)
+-rocblas_reduction_kernel_part2_64(rocblas_int nblocks, To* workspace, Tr* result)
++rocblas_reduction_kernel_part2_64(rocblas_int nblocks, To* workspace, Tr* result, rocblas_int stride = 1)
+ {
+     rocblas_int tx = threadIdx.x;
+     To          sum;
+ 
+-    if(tx < nblocks)
++    sum = rocblas_default_value<To>{}();
++    // Final pass consumes pass-major partials; intermediate pass consumes batch-major blocks.
++    To* work = is_finalize ? workspace + blockIdx.x : workspace + size_t(blockIdx.x) * nblocks;
++    const auto step = is_finalize ? stride : 1;
++    for(rocblas_int i = tx; i < nblocks; i += NB)
+     {
+-        To* work = workspace + blockIdx.x * nblocks;
+-        sum      = work[tx];
+-
+-        // bound, loop
+-        for(rocblas_int i = tx + NB; i < nblocks; i += NB)
+-            sum += work[i];
++        if constexpr(std::is_same_v<FINALIZE, rocblas_finalize_nrm2>)
++            sum = doctor_norm_merge(sum, work[size_t(i) * step]);
++        else
++            sum += work[size_t(i) * step];
+     }
+-    else
+-    { // pad with default value
+-        sum = rocblas_default_value<To>{}();
+-    }
+-
+-    if(warpSize == WARP_32)
++    if constexpr(std::is_same_v<FINALIZE, rocblas_finalize_nrm2>)
++        sum = doctor_norm_reduce<NB>(sum);
++    else if(warpSize == WARP_32)
+         sum = rocblas_dot_block_reduce<WARP_32, NB, To>(sum);
+     else
+         sum = rocblas_dot_block_reduce<WARP_64, NB, To>(sum);
+-
+-    // Store result on device or in workspace
+     if(tx == 0)
+-        result[blockIdx.x] = Tr(is_finalize ? FINALIZE{}(sum) : sum);
++        result[blockIdx.x] = Tr(sum);
+ }
+ 
+ //Using specialized launcher which does the FINALIZE only when bool is_finalize is true.
+@@ -89,7 +86,7 @@
+     int batches = handle->getBatchGridDim((int)batch_count);
+ 
+     //Calling the original rocblas_reduction_kernel_part1 kernel in rocbblas_asum_nrm2_kernels.hpp
+-    ROCBLAS_LAUNCH_KERNEL((rocblas_reduction_kernel_part1<API_INT, NB, WIN, FETCH>),
++    ROCBLAS_LAUNCH_KERNEL((rocblas_reduction_kernel_part1<API_INT, NB, WIN, FETCH, FINALIZE>),
+                           dim3(blocks, 1, batches),
+                           dim3(NB),
+                           0,
+@@ -110,7 +107,7 @@
+                           handle->get_stream(),
+                           blocks,
+                           workspace,
+-                          result);
++                          result, 1);
+ 
+     return rocblas_status_success;
+ }

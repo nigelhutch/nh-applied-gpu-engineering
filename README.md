@@ -1,0 +1,29 @@
+# NH Applied — GPU Engineering Reproductions
+
+Independent GPU software compatibility, numerical correctness and deployment investigations by Nigel Hutchinson (NH Applied), tested on AMD hardware where stated.
+
+This repository is a curated collection of reviewable, narrowly scoped engineering contributions. Each case records what was actually measured, its source/version boundary, reproducible inputs and remaining qualification. It is not an upstream ROCm or ComfyUI release, a driver installer, or a claim of upstream acceptance.
+
+## Reproduction materials in this release
+
+| Investigation | Material | Qualification |
+|---|---|---|
+| [rocBLAS #16703](cases/rocblas-16703/) | Candidate source patch, independent exact-range regression and previously captured numerical evidence | Native Windows Radeon 8060S; full final rebuild and Linux/MI210 qualification outstanding |
+| [hipSOLVER #15972](cases/hipsolver-15972/) | Original host/device Cholesky reproducer, direct rocSPARSE pivot probe and checked historical output | Native Windows Radeon 8060S; integrated repair still requires a portable source-only release and wider qualification |
+
+## Other published technical investigations
+
+- [ComfyUI #17736: VAE memory qualification](https://github.com/Comfy-Org/ComfyUI/issues/17736#issuecomment-7440220065) — earlier upstream [PR #17826](https://github.com/Comfy-Org/ComfyUI/pull/17826); latest candidate is separate.
+- [ROCm #17070: Windows APU memory accounting](https://github.com/ROCm/rocm-systems/issues/17070#issuecomment-7440333928).
+- [ROCm #16097: kpack deployment diagnostics](https://github.com/ROCm/rocm-systems/issues/16097#issuecomment-7440337017).
+- [ROCm #14860: GPU memory reporting diagnostics](https://github.com/ROCm/rocm-systems/issues/14860#issuecomment-7440339696).
+
+These four links are public findings rather than code releases in this repository.
+
+## Reproduction and licensing
+
+Build in an isolated, compatible environment with the official upstream headers, libraries, and toolchain; no compiled binaries or dependencies are supplied. Do not replace production libraries. The original upstream licenses accompany the derived code; there is no blanket license for other NH Applied software. Original standalone examples are published for technical evaluation. See each case for scope and provenance.
+
+Engineering case studies and further context: https://nhapplied.co.uk/achievements
+
+Independent research; no affiliation with AMD or the upstream maintainers is implied.

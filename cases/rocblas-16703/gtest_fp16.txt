@@ -1,0 +1,14 @@
+loaded_rocblas=<isolated fp16 DLL>
+Note: Google Test filter = nrm2_exact_range.*
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from nrm2_exact_range
+[ RUN      ] nrm2_exact_range.single
+[       OK ] nrm2_exact_range.single (371 ms)
+[ RUN      ] nrm2_exact_range.double_precision
+[       OK ] nrm2_exact_range.double_precision (5 ms)
+[----------] 2 tests from nrm2_exact_range (383 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (385 ms total)
+[  PASSED  ] 2 tests.

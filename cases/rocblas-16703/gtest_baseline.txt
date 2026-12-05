@@ -1,0 +1,39 @@
+loaded_rocblas=<isolated baseline DLL>
+Note: Google Test filter = nrm2_exact_range.*
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from nrm2_exact_range
+[ RUN      ] nrm2_exact_range.single
+exact_range_fixture_v2.cpp(77): error: Expected: (actual) > (T(0)), actual: 0 vs 0
+Google Test trace:
+exact_range_fixture_v2.cpp(57): n=2 exponent=-100 zero=false i64=false mode=0
+
+exact_range_fixture_v2.cpp(72): error: Value of: std::isfinite(actual)
+  Actual: false
+Expected: true
+Google Test trace:
+exact_range_fixture_v2.cpp(57): n=2 exponent=100 zero=false i64=false mode=0
+
+[  FAILED  ] nrm2_exact_range.single (851 ms)
+[ RUN      ] nrm2_exact_range.double_precision
+exact_range_fixture_v2.cpp(77): error: Expected: (actual) > (T(0)), actual: 0 vs 0
+Google Test trace:
+exact_range_fixture_v2.cpp(57): n=2 exponent=-900 zero=false i64=false mode=0
+
+exact_range_fixture_v2.cpp(72): error: Value of: std::isfinite(actual)
+  Actual: false
+Expected: true
+Google Test trace:
+exact_range_fixture_v2.cpp(57): n=2 exponent=900 zero=false i64=false mode=0
+
+[  FAILED  ] nrm2_exact_range.double_precision (1 ms)
+[----------] 2 tests from nrm2_exact_range (853 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (855 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 2 tests, listed below:
+[  FAILED  ] nrm2_exact_range.single
+[  FAILED  ] nrm2_exact_range.double_precision
+
+ 2 FAILED TESTS

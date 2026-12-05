@@ -1,0 +1,92 @@
+{
+  "source_pin": "74c88303fd820d7dcdf9a601ce9329f6a2f823b7",
+  "hardware": "Windows AMD Radeon 8060S gfx1151 HIP 70260201",
+  "dlls": [
+    {
+      "library": "baseline",
+      "dll_sha256": "339fb80b99d451017a498857d28b5783a1d2f4b3faa0384fe7bcfad0f866a0e0",
+      "exit_code": 1,
+      "gtest_pass": 0,
+      "gtest_total": 2
+    },
+    {
+      "library": "robust",
+      "dll_sha256": "e3be76e57aca6d87ac90a24e37267236bddd29976ebcb35a73509cc7dd52da87",
+      "exit_code": 0,
+      "gtest_pass": 2,
+      "gtest_total": 2
+    },
+    {
+      "library": "fp16",
+      "dll_sha256": "fa3c636635fcbf494c9cfd708271bec19989a74b964bd1b0632dbe0b708bca16",
+      "exit_code": 0,
+      "gtest_pass": 2,
+      "gtest_total": 2
+    }
+  ],
+  "patch_sha256": "2013193089bf9e49024a7c5b681c0528ea13edd3aaefefed978557a6640a9c35",
+  "fixture_patch_sha256": "2bcef70dbd2de3c04a6b95ee0962960e3262f2ff91aa77999eb1c5882669aee6",
+  "initial_optimized_regression": 188,
+  "dense_timing_controls": {
+    "robust": 24,
+    "optimized": 24
+  },
+  "baseline_comparison": {
+    "baseline": "6/24",
+    "optimized": "24/24",
+    "min_time_change_pct": -6.687099842478339,
+    "max_time_change_pct": 8.226725522978583
+  },
+  "exact_ladder": {
+    "baseline": "64/180",
+    "optimized": "180/180"
+  },
+  "optimized_scoped_executions_excluding_diagnostics_and_gtest": 416,
+  "parameter_combinations_per_repaired_library": 64,
+  "prior_robust_scoped_executions": 700,
+  "speedup_vs_robust": [
+    1.2875653725341019,
+    1.985423716392536
+  ],
+  "rounding_diagnostic": {
+    "baseline": {
+      "total": 416,
+      "exact": 64,
+      "via_fp32": 208,
+      "exact_miss_explained_by_fp32_rounding": 144,
+      "different_from_both": 208,
+      "placement_sensitive_pairs": 0,
+      "mode_sensitive_pairs": 0,
+      "max_half_bit_distance": 8192
+    },
+    "robust": {
+      "total": 416,
+      "exact": 174,
+      "via_fp32": 410,
+      "exact_miss_explained_by_fp32_rounding": 242,
+      "different_from_both": 0,
+      "placement_sensitive_pairs": 6,
+      "mode_sensitive_pairs": 0,
+      "max_half_bit_distance": 1
+    },
+    "fp16": {
+      "total": 416,
+      "exact": 168,
+      "via_fp32": 416,
+      "exact_miss_explained_by_fp32_rounding": 248,
+      "different_from_both": 0,
+      "placement_sensitive_pairs": 0,
+      "mode_sensitive_pairs": 0,
+      "max_half_bit_distance": 1
+    }
+  },
+  "limitations": [
+    "full source rebuild from final patch",
+    "full upstream suite incl ASUM and nonfinite",
+    "true ILP64 chunk execution",
+    "MI210/Linux validation",
+    "general precision performance",
+    "upstream review and integration"
+  ],
+  "no_new_tests": true
+}

@@ -1,0 +1,13 @@
+# Do not commit binaries, generated data or local configuration
+*.exe
+*.dll
+*.lib
+*.obj
+*.zip
+*.7z
+*.npy
+*.pyc
+__pycache__/
+.env
+.env.*
+/build/
