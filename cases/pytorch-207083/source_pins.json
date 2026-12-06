@@ -1,0 +1,121 @@
+{
+  "sources": [
+    {
+      "name": "current_Tunable.h",
+      "url": "https://github.com/pytorch/pytorch/blob/79f8393d62864712919865e5fe9656411f57b0f2/aten/src/ATen/cuda/tunable/Tunable.h",
+      "git_blob": "7e496b338fe555764d41bd4da57e9b1aa0f1c15e",
+      "pin": {
+        "bytes": 16541,
+        "sha256": "3a739514ad967f6d183b67adf89373622fd5214529264d28f61460cd1d2db3f2"
+      }
+    },
+    {
+      "name": "current_Tunable.cpp",
+      "url": "https://github.com/pytorch/pytorch/blob/79f8393d62864712919865e5fe9656411f57b0f2/aten/src/ATen/cuda/tunable/Tunable.cpp",
+      "git_blob": "8a327f38a78b9725d0f4b5a2489a36ff416c7801",
+      "pin": {
+        "bytes": 41497,
+        "sha256": "3c92ddde9ccf633e19e59571ce73a6f0ce67a59e7e189f568cb0ba72a95188fd"
+      }
+    },
+    {
+      "name": "reporter_Tunable.h",
+      "url": "https://github.com/pytorch/pytorch/blob/6b36411a7108e6edfe65cfc182bbc35c3695c4e1/aten/src/ATen/cuda/tunable/Tunable.h",
+      "git_blob": "8b7ef2f5e851d2990e7f33cba9851a419aea4e18",
+      "pin": {
+        "bytes": 13553,
+        "sha256": "04b408b8f61369357c0b685042d2941069f81ada6578479b53c5dbccd6279dc3"
+      }
+    },
+    {
+      "name": "reporter_Tunable.cpp",
+      "url": "https://github.com/pytorch/pytorch/blob/6b36411a7108e6edfe65cfc182bbc35c3695c4e1/aten/src/ATen/cuda/tunable/Tunable.cpp",
+      "git_blob": "48e04680297a5dacac0997e28dc93e247fc69464",
+      "pin": {
+        "bytes": 34590,
+        "sha256": "327a3c15b3f834128c0947a8b42266745dbca62744a929ecf2653b7886002716"
+      }
+    },
+    {
+      "name": "current_run_tests.sh",
+      "url": "https://github.com/pytorch/pytorch/blob/79f8393d62864712919865e5fe9656411f57b0f2/aten/tools/run_tests.sh",
+      "git_blob": "dbc4a9bd5eb502f75de466694695ed796f295a38",
+      "pin": {
+        "bytes": 2542,
+        "sha256": "b2388894c1cc8d37dbd1990e914d98c5bed9f670501c409d7b228ab9d7ffc312"
+      }
+    },
+    {
+      "name": "current_test_CMakeLists.txt",
+      "url": "https://github.com/pytorch/pytorch/blob/79f8393d62864712919865e5fe9656411f57b0f2/aten/src/ATen/test/CMakeLists.txt",
+      "git_blob": "272bcd80dff5890955f68a7b883d5ecafcc23934",
+      "pin": {
+        "bytes": 6108,
+        "sha256": "fe2e7159adcd0e193f9bff02a19ba5af97fd50fc679872fca86caa6fde4ebf1d"
+      }
+    },
+    {
+      "name": "current_version.txt",
+      "url": "https://github.com/pytorch/pytorch/blob/79f8393d62864712919865e5fe9656411f57b0f2/version.txt",
+      "git_blob": "741aea5f3308fdf4dddfcb1bd5c58159c31ee0ae",
+      "pin": {
+        "bytes": 9,
+        "sha256": "02730f00ea8c3bb3081bd1a69be50bcc5bf7f6670122ac35131ad0f9732db941"
+      }
+    },
+    {
+      "name": "reporter_version.txt",
+      "url": "https://github.com/pytorch/pytorch/blob/6b36411a7108e6edfe65cfc182bbc35c3695c4e1/version.txt",
+      "git_blob": "69ba20559bc3178467ab66f88c76e65ea134086e",
+      "pin": {
+        "bytes": 9,
+        "sha256": "f0128548b253f730f3027f6222ba2f4902425cd808ccc8ccbc0f0759b444e11a"
+      }
+    },
+    {
+      "name": "current_nearest_test.cpp",
+      "url": "https://github.com/pytorch/pytorch/blob/79f8393d62864712919865e5fe9656411f57b0f2/aten/src/ATen/test/cuda_tunable_nearest_test.cpp",
+      "git_blob": "9d91abc7c9307f71b988fdcedcff640404c8e150",
+      "pin": {
+        "bytes": 18138,
+        "sha256": "024e965e41b2916b0bb0d3310d13433dcd5ad06e5865065be1168ed3b9347d82"
+      }
+    },
+    {
+      "name": "current_version_header.h",
+      "url": "https://github.com/pytorch/pytorch/blob/79f8393d62864712919865e5fe9656411f57b0f2/torch/csrc/api/include/torch/version.h",
+      "git_blob": "44362d302fa924a826dc3280ed21ea11821e07f5",
+      "pin": {
+        "bytes": 38,
+        "sha256": "59f6cbba298ce6ce7e1928030eade3691350239d094a1773308ff500f10c8eaa"
+      }
+    },
+    {
+      "name": "current_version_template.h.in",
+      "url": "https://github.com/pytorch/pytorch/blob/79f8393d62864712919865e5fe9656411f57b0f2/torch/headeronly/version.h.in",
+      "git_blob": "61efa246134513fe8b41b39831c5fa2f74b849cd",
+      "pin": {
+        "bytes": 936,
+        "sha256": "529bb946b15201060f1dbf88f3295a413ef802da01788886ce8ab125361a2796"
+      }
+    },
+    {
+      "name": "reporter_version_template.h.in",
+      "url": "https://github.com/pytorch/pytorch/blob/6b36411a7108e6edfe65cfc182bbc35c3695c4e1/torch/headeronly/version.h.in",
+      "git_blob": "61efa246134513fe8b41b39831c5fa2f74b849cd",
+      "pin": {
+        "bytes": 936,
+        "sha256": "529bb946b15201060f1dbf88f3295a413ef802da01788886ce8ab125361a2796"
+      }
+    }
+  ],
+  "version_semantics": "Both revisions route torch/version.h through torch/headeronly/version.h; identical template renders TORCH_VERSION from major/minor/patch, no a0 local build suffix. Source-version fixture constants are justified by version.txt plus original reporter reported version, not runtime query. The auxiliary LAB_VERSION was intentionally synthetic; no actual backend getter invoked.",
+  "fixture": {
+    "bytes": 14853,
+    "sha256": "4c511df8ff1815cf02c91169a021300b11e3666368eab62c6860c7b30491e75a"
+  },
+  "historical_results": {
+    "bytes": 9989,
+    "sha256": "f818ff375e0da363b89b00ad575657831ae71da9a54045ab858fed561faf894e"
+  }
+}

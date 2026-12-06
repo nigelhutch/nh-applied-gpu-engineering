@@ -1,0 +1,13 @@
+--- a/hip/hip_bf16.h
++++ b/hip/hip_bf16.h
+@@ -11,6 +11,10 @@
+ 
+ #if defined(__HIP_PLATFORM_AMD__) && !defined(__HIP_PLATFORM_NVIDIA__)
+ #include <hip/amd_detail/amd_hip_bf16.h>
++#if defined(__cplusplus)
++typedef __hip_bfloat16 hip_bfloat16_t;
++typedef __hip_bfloat162 hip_bfloat162_t;
++#endif
+ #elif !defined(__HIP_PLATFORM_AMD__) && defined(__HIP_PLATFORM_NVIDIA__)
+ #include <hip/nvidia_detail/nvidia_hip_bf16.h>
+ #else

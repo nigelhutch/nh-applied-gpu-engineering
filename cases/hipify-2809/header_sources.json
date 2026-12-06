@@ -1,0 +1,1239 @@
+{
+  "repository": "https://github.com/ROCm/rocm-systems",
+  "commit": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+  "exact": [
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "304d4cc21f1e5a53cd1bf38ca2681c9ef2f772f1",
+      "sha256": "3df47fb517a61eb1e16ead5bbbd8fc8437ab5a827c7d7d481d76e431d9169f9a",
+      "bytes": 63753,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_hip_bf16.h",
+      "relative": "hip/amd_detail/amd_hip_bf16.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "2edfba5e3b2fb0dab81cc8100f2c190225fae988",
+      "sha256": "bd4e27a1dfc533b443c924b76e600ab388fb1734b8e3ebdd87186ceb38e7d24f",
+      "bytes": 3621,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_hip_bf16_gcc.h",
+      "relative": "hip/amd_detail/amd_hip_bf16_gcc.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "d603e31f030bb8768e0950c2c2d9c0e0cbeb4786",
+      "sha256": "48f3675d77feed06f1839ce8a9c1ded303a01d8b19dd90f765e7f3d7649923de",
+      "bytes": 7913,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_hip_bfloat16.h",
+      "relative": "hip/amd_detail/amd_hip_bfloat16.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "cd136778f027d8688e853ab1761e9d2cd8e70180",
+      "sha256": "a6944a543c2e559602013db052b389694f0bc93d1d60613984dd9bb7b51bb454",
+      "bytes": 372,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_hip_common.h",
+      "relative": "hip/amd_detail/amd_hip_common.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "bce9e99393b6ec1a837197a944ac43eef9f1ba85",
+      "sha256": "a8d07801b874eb0e968e524eaf4f23a0cc7e50dd5c613ed03c6bce4ba6ef97cb",
+      "bytes": 55482,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_hip_vector_types.h",
+      "relative": "hip/amd_detail/amd_hip_vector_types.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "562e4e67cc7ad8befc571a3614f3eb89013bdb56",
+      "sha256": "3e11afdf71bc3cf30d78b8a6661bcfd00e82ec739ed7a61d6ec9a93674e6b735",
+      "bytes": 15615,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/host_defines.h",
+      "relative": "hip/amd_detail/host_defines.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "7e6b827314803d43f2315fc62203fd185a1c003d",
+      "sha256": "49e990858e81f6f567fd4bf7e0a52c791d33f25ea1a7310b5b9ff374173eea9e",
+      "bytes": 580,
+      "source": "projects/hip/include/hip/hip_bf16.h",
+      "relative": "hip/hip_bf16.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "e62b72dce9f7eeeab4c3c9f1151ace604c951590",
+      "sha256": "e27483b99cd80874b84b5a540459c9375362f233195ae3b2c3df49f9c1caa449",
+      "bytes": 684,
+      "source": "projects/hip/include/hip/hip_bfloat16.h",
+      "relative": "hip/hip_bfloat16.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "d0d0cfe4d2e94217963e2597ad5a30a0fc4ef89c",
+      "sha256": "c20bccee7a45d43a6316622f3bed9e20cd46b5b433a6bdf3c019a6296e00f8fb",
+      "bytes": 2368,
+      "source": "projects/hip/include/hip/hip_common.h",
+      "relative": "hip/hip_common.h"
+    }
+  ],
+  "runtime": [
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "c798cba0db7b06592c9d49b8964a4270974cc111",
+      "sha256": "d8f2980c757faef2045c58d36774a1af26a93c9de8be5558c616fa9231f01cd2",
+      "bytes": 1870,
+      "source": "projects/hip/include/hip/hip_runtime.h",
+      "relative": "hip/hip_runtime.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "7e6b827314803d43f2315fc62203fd185a1c003d",
+      "sha256": "49e990858e81f6f567fd4bf7e0a52c791d33f25ea1a7310b5b9ff374173eea9e",
+      "bytes": 580,
+      "source": "projects/hip/include/hip/hip_bf16.h",
+      "relative": "hip/hip_bf16.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "e62b72dce9f7eeeab4c3c9f1151ace604c951590",
+      "sha256": "e27483b99cd80874b84b5a540459c9375362f233195ae3b2c3df49f9c1caa449",
+      "bytes": 684,
+      "source": "projects/hip/include/hip/hip_bfloat16.h",
+      "relative": "hip/hip_bfloat16.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "d0d0cfe4d2e94217963e2597ad5a30a0fc4ef89c",
+      "sha256": "c20bccee7a45d43a6316622f3bed9e20cd46b5b433a6bdf3c019a6296e00f8fb",
+      "bytes": 2368,
+      "source": "projects/hip/include/hip/hip_common.h",
+      "relative": "hip/hip_common.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "9983e4e80c47a94f7550905b431ca5a33fc38a4c",
+      "sha256": "91041c9fb5d7ae0c33ae7ede1a4200bcb3d820689f9a43361f6cb896123c8f06",
+      "bytes": 15861,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_hip_runtime.h",
+      "relative": "hip/amd_detail/amd_hip_runtime.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "d87e4c01474bfc57c38d828b52a0133ffa3d5ab0",
+      "sha256": "11d2d111b5e702f4314d34cba0b5cdbed4fa7c81c2621d1d16ccf470894799be",
+      "bytes": 510799,
+      "source": "projects/hip/include/hip/hip_runtime_api.h",
+      "relative": "hip/hip_runtime_api.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "d994f151385037b9453fe1c4b1035c7263558a19",
+      "sha256": "4c430e622eaf4f562e45d3595a98aab00534425cdabdfc1792b64abbfd926663",
+      "bytes": 1434,
+      "source": "projects/hip/include/hip/library_types.h",
+      "relative": "hip/library_types.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "e049093bdd5225cd8d491cca32bae925cee34315",
+      "sha256": "582a4c52e091339a820ec2d281a03913e0c44573c925f1ae287c7c85eb73060e",
+      "bytes": 632,
+      "source": "projects/hip/include/hip/hip_vector_types.h",
+      "relative": "hip/hip_vector_types.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "304d4cc21f1e5a53cd1bf38ca2681c9ef2f772f1",
+      "sha256": "3df47fb517a61eb1e16ead5bbbd8fc8437ab5a827c7d7d481d76e431d9169f9a",
+      "bytes": 63753,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_hip_bf16.h",
+      "relative": "hip/amd_detail/amd_hip_bf16.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "d603e31f030bb8768e0950c2c2d9c0e0cbeb4786",
+      "sha256": "48f3675d77feed06f1839ce8a9c1ded303a01d8b19dd90f765e7f3d7649923de",
+      "bytes": 7913,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_hip_bfloat16.h",
+      "relative": "hip/amd_detail/amd_hip_bfloat16.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "cd136778f027d8688e853ab1761e9d2cd8e70180",
+      "sha256": "a6944a543c2e559602013db052b389694f0bc93d1d60613984dd9bb7b51bb454",
+      "bytes": 372,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_hip_common.h",
+      "relative": "hip/amd_detail/amd_hip_common.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "b350f48d71b2d633c3d77a236cf117be6312ccba",
+      "sha256": "cf157481ada4f3d1d68a2bb2be4eb9a413b3addd1032081210b376c18d6d2174",
+      "bytes": 26592,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_hip_atomic.h",
+      "relative": "hip/amd_detail/amd_hip_atomic.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "537dc81edbbc4e2a22bf85e8be1d0275f53b31ca",
+      "sha256": "44f14c9e8c215c34bdd7ee3b66c088bb519f56ef13b95235e24fd9dc21cb976e",
+      "bytes": 36079,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_device_functions.h",
+      "relative": "hip/amd_detail/amd_device_functions.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "a1374811bf775549039636ad75edc740fbc22057",
+      "sha256": "936bc49ee26e47e66e1a385baecf5ae3caef4e238ec7f189dd13023432b8e5b9",
+      "bytes": 17791,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_surface_functions.h",
+      "relative": "hip/amd_detail/amd_surface_functions.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "dfee3493102354229930fe76d8dc3cf513d26340",
+      "sha256": "746d1f10ef867ac2756478a4e341bde321798c42c5d81ed72f81af4a180cfdaf",
+      "bytes": 17999,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/texture_fetch_functions.h",
+      "relative": "hip/amd_detail/texture_fetch_functions.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "c0b97108783245d8ed4f6005edfcd6c059290cfa",
+      "sha256": "e4b442a6c022949a81bc56a10620e4f61832ec0e4cac4a0d773538df9c9ffc4f",
+      "bytes": 22121,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/texture_indirect_functions.h",
+      "relative": "hip/amd_detail/texture_indirect_functions.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "1446dad44f7818db3b42c1dccff7a15a507c7aa8",
+      "sha256": "9d246b809f28ae412673e17171eb8956385a4fe9feeee8e54dabb93e9050bfa9",
+      "bytes": 2653,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/hip_ldg.h",
+      "relative": "hip/amd_detail/hip_ldg.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "562e4e67cc7ad8befc571a3614f3eb89013bdb56",
+      "sha256": "3e11afdf71bc3cf30d78b8a6661bcfd00e82ec739ed7a61d6ec9a93674e6b735",
+      "bytes": 15615,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/host_defines.h",
+      "relative": "hip/amd_detail/host_defines.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "90fbfb1dd4bfa2e3890f17593c2783fe1cbdfb2a",
+      "sha256": "a8fd59ee8aabec59d2ac8bc13d72783c09dea8b7d6adaf86e6a64f068ff728af",
+      "bytes": 2049,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_math_functions.h",
+      "relative": "hip/amd_detail/amd_math_functions.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "4a8f263e0c1d8e1bb95027741780415e53ed1d63",
+      "sha256": "2b8236794a1c152ac07db0455c93b77557724f277d88fbd5fe0ace3b82cf54b7",
+      "bytes": 5692,
+      "source": "projects/hip/include/hip/linker_types.h",
+      "relative": "hip/linker_types.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "d0f93f2e3431ae0a03bb8dd363a1c651e8ca70cf",
+      "sha256": "4e321804cb399604e380d8f847718e9959742fd8d87fa2f72949ca20ce0b6a36",
+      "bytes": 6749,
+      "source": "projects/hip/include/hip/hip_deprecated.h",
+      "relative": "hip/hip_deprecated.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "fb1165a4abf704ab198a03386e6126bbdb29212c",
+      "sha256": "395f5f34e48b04de1f6cd254dbcb23b93ad58c3c93534cb7e991231bae9f6416",
+      "bytes": 35300,
+      "source": "projects/hip/include/hip/driver_types.h",
+      "relative": "hip/driver_types.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "f2bb945fed47f76e6948732205a75304e2963af2",
+      "sha256": "15b0b8ff0f1ebf2345ad926f62343d96f0f78e28c2724e69f6620cf37e4e7081",
+      "bytes": 5500,
+      "source": "projects/hip/include/hip/texture_types.h",
+      "relative": "hip/texture_types.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "45de46cf4d79b0f01dd9c906862970241f38d87d",
+      "sha256": "23c95bde443ddc4b6f9b463b2816018d102257e37125ea88a2481b100e731c33",
+      "bytes": 955,
+      "source": "projects/hip/include/hip/surface_types.h",
+      "relative": "hip/surface_types.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "5ba3cd587a75f2143af38eac2006a9bd44fb1fe1",
+      "sha256": "ee8d8978886dbe8e27ed6c94a3f3e213ab0906242e509c5b91b4cfc1e745a5b3",
+      "bytes": 9594,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_hip_runtime_pt_api.h",
+      "relative": "hip/amd_detail/amd_hip_runtime_pt_api.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "901090e6ddcf8b553301d5b9369111c053ca9df2",
+      "sha256": "bd7f4a77dede6296539a498a1aec096220f2cc6f9cc25e28cb22a874cbbfa52d",
+      "bytes": 849335,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/hip_prof_str.h",
+      "relative": "hip/amd_detail/hip_prof_str.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "bce9e99393b6ec1a837197a944ac43eef9f1ba85",
+      "sha256": "a8d07801b874eb0e968e524eaf4f23a0cc7e50dd5c613ed03c6bce4ba6ef97cb",
+      "bytes": 55482,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_hip_vector_types.h",
+      "relative": "hip/amd_detail/amd_hip_vector_types.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "fc7da0153f151ad40457a1f4497f9601230a7da2",
+      "sha256": "80f466025b40fd2c90922dedee85fd9d0320fcab28f59e5694f41e5bf4d6b371",
+      "bytes": 5873,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/math_fwd.h",
+      "relative": "hip/amd_detail/math_fwd.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "ba612d10bf78521f081b5d440ad8088a23bad98e",
+      "sha256": "5b8717f063c9c8f3ec2a9c9747967c039cfdfa40c2cf78c8ab8fe3efa5ee419a",
+      "bytes": 23016,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_warp_functions.h",
+      "relative": "hip/amd_detail/amd_warp_functions.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "64696d9c46829ac580bdf374e45706777e3d70e0",
+      "sha256": "93f564333e2fc52df19e4fe02b8d1930a37d627a57dc84ad22e8ed0fafa061d4",
+      "bytes": 37746,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_warp_sync_functions.h",
+      "relative": "hip/amd_detail/amd_warp_sync_functions.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "2edfba5e3b2fb0dab81cc8100f2c190225fae988",
+      "sha256": "bd4e27a1dfc533b443c924b76e600ab388fb1734b8e3ebdd87186ceb38e7d24f",
+      "bytes": 3621,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_hip_bf16_gcc.h",
+      "relative": "hip/amd_detail/amd_hip_bf16_gcc.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "ba1b07b827e56f97b186019617428e510e4ba55a",
+      "sha256": "c0d5119d6439676b84052532b20bbcf46c4a57bf8d7efda8c94e17ddf1f8988a",
+      "bytes": 21763,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_hip_unsafe_atomics.h",
+      "relative": "hip/amd_detail/amd_hip_unsafe_atomics.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "7d07f2a864888207890d83dce9609c558dfc211e",
+      "sha256": "ad16c96db1078d53c0ef8a019d66b6513f82c7e3d0fda3f8819c084791285813",
+      "bytes": 5662,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/device_library_decls.h",
+      "relative": "hip/amd_detail/device_library_decls.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "245b7de71ea2c121e30d75da63cd8dcd10dbe4a8",
+      "sha256": "555878b5b1741316da066b77daf56fa7c43fcdf92c6b6b5a7f0883701ac38663",
+      "bytes": 3374,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/hip_assert.h",
+      "relative": "hip/amd_detail/hip_assert.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "3bc0200b3dc048aa077f27acc4fb807411f0a7f6",
+      "sha256": "cd388a4981eca228cd5ed083c1ebd5f40bdacca1d353583de3f29c6fa6f395bd",
+      "bytes": 13970,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/ockl_image.h",
+      "relative": "hip/amd_detail/ockl_image.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "c819ef71eb6963957f004c91766efd96a17f486e",
+      "sha256": "cdd9fa30a8f8f244c7cba942a6cfcc33f23c65e87003120c710492fa1ba3fea3",
+      "bytes": 238,
+      "source": "projects/hip/include/hip/hip_texture_types.h",
+      "relative": "hip/hip_texture_types.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "2e50de00bbca6277de2ae96473acc378a3b9bf7e",
+      "sha256": "f44dfdc150ba9d4b0fd3ede403cb9c4aa0d63f70236b83c9a40267853db341ab",
+      "bytes": 1428,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/hip_fp16_math_fwd.h",
+      "relative": "hip/amd_detail/hip_fp16_math_fwd.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "d241e5f333328759511e9b7f7e21d5c5dd62e88a",
+      "sha256": "5b4afd231c3126b203b75e7b16179c107de53ccc342ad6a4039cc8907a9724a8",
+      "bytes": 775,
+      "source": "projects/hip/include/hip/channel_descriptor.h",
+      "relative": "hip/channel_descriptor.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "b495687a40e626078eecef9fa1886ff8ca3a450a",
+      "sha256": "5fec2dd29155c980a5bb040c5df1f4f2d42c0cbc9fb35ce71043c77b3dd1f771",
+      "bytes": 2998,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_hip_gl_interop.h",
+      "relative": "hip/amd_detail/amd_hip_gl_interop.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "2c4793e99602e45c7670f247b8623aae99e0838b",
+      "sha256": "9a0b41b1b424fcb9ed94f2ba71105a776d0f750391c3f46d8dd4a75e9a838abb",
+      "bytes": 43877,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_hip_fp16.h",
+      "relative": "hip/amd_detail/amd_hip_fp16.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "d0bbcf33cb7e469c7a1804b2892d30ba5bacc0a5",
+      "sha256": "f0679adf2d76f1cc5ae158f6d5dc6b5c6148dd0bf64a392d8e043661ee8dee22",
+      "bytes": 10545,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/amd_channel_descriptor.h",
+      "relative": "hip/amd_detail/amd_channel_descriptor.h"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "0b65baa669ed1af844feed9a7f51f4ecc00f7473",
+      "sha256": "e7f4e463c17f8b0d864e75fa66def677af956b6d10cae179fd4cefdeef70f42b",
+      "bytes": 5653,
+      "source": "projects/clr/hipamd/include/hip/amd_detail/hip_fp16_gcc.h",
+      "relative": "hip/amd_detail/hip_fp16_gcc.h"
+    }
+  ],
+  "generation_sources": [
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "d775db72547b35659518894289893c63329a89a8",
+      "sha256": "b520247ec73cbbc80970b746ccc87cb72e7a14a32b8c429035d19ff581c82ac2",
+      "bytes": 20004,
+      "source": "projects/clr/hipamd/CMakeLists.txt"
+    },
+    {
+      "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+      "blob": "2e79fa5e05bf1a55102cbb86227c6a6d046cd783",
+      "sha256": "666e16033e33f5c9054da8ae6fa0417e84688e0bf1a7a5419f8607944d3905c2",
+      "bytes": 64,
+      "source": "projects/hip/VERSION"
+    }
+  ],
+  "generated_header": {
+    "kind": "source-derived local no-Git/no-PCH configuration; not upstream SDK or full project configure",
+    "ref": "bd4af67b9fc137ab75b12d8bb5691f150158bda9",
+    "parameters": {
+      "HIP_VERSION_MINOR": "18",
+      "HIP_VERSION_PATCH": "0",
+      "HIP_VERSION_MAJOR": "7",
+      "HIP_VERSION_BUILD_ID": "0",
+      "_pchStatus": "0",
+      "HIP_VERSION_GITHASH": "0000000",
+      "HIP_VERSION_BUILD_NAME": ""
+    },
+    "generator": "literal substitutions in _versionInfoHeader from exact upstream CMakeLists.txt; no project script executed",
+    "header_sha256": "058ec4ae5aeb121ad0fe8f05a9c8f2420d7c306d3e938bd6d33608995e1122d1",
+    "header_bytes": 402,
+    "version": "7.18.0",
+    "limitations": "actual build may derive patch from git date/hash and use PCH flag; configured header is a deliberate local reconstruction, not distributed ROCm SDK"
+  },
+  "overlay_pins": {
+    "exact_base": [
+      {
+        "relative": "hip/amd_detail/amd_hip_bf16.h",
+        "bytes": 63753,
+        "sha256": "3df47fb517a61eb1e16ead5bbbd8fc8437ab5a827c7d7d481d76e431d9169f9a"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_bf16_gcc.h",
+        "bytes": 3621,
+        "sha256": "bd4e27a1dfc533b443c924b76e600ab388fb1734b8e3ebdd87186ceb38e7d24f"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_bfloat16.h",
+        "bytes": 7913,
+        "sha256": "48f3675d77feed06f1839ce8a9c1ded303a01d8b19dd90f765e7f3d7649923de"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_common.h",
+        "bytes": 372,
+        "sha256": "a6944a543c2e559602013db052b389694f0bc93d1d60613984dd9bb7b51bb454"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_vector_types.h",
+        "bytes": 55482,
+        "sha256": "a8d07801b874eb0e968e524eaf4f23a0cc7e50dd5c613ed03c6bce4ba6ef97cb"
+      },
+      {
+        "relative": "hip/amd_detail/host_defines.h",
+        "bytes": 15615,
+        "sha256": "3e11afdf71bc3cf30d78b8a6661bcfd00e82ec739ed7a61d6ec9a93674e6b735"
+      },
+      {
+        "relative": "hip/hip_bf16.h",
+        "bytes": 580,
+        "sha256": "49e990858e81f6f567fd4bf7e0a52c791d33f25ea1a7310b5b9ff374173eea9e"
+      },
+      {
+        "relative": "hip/hip_bfloat16.h",
+        "bytes": 684,
+        "sha256": "e27483b99cd80874b84b5a540459c9375362f233195ae3b2c3df49f9c1caa449"
+      },
+      {
+        "relative": "hip/hip_common.h",
+        "bytes": 2368,
+        "sha256": "c20bccee7a45d43a6316622f3bed9e20cd46b5b433a6bdf3c019a6296e00f8fb"
+      }
+    ],
+    "exact_candidate": [
+      {
+        "relative": "hip/amd_detail/amd_hip_bf16.h",
+        "bytes": 63753,
+        "sha256": "3df47fb517a61eb1e16ead5bbbd8fc8437ab5a827c7d7d481d76e431d9169f9a"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_bf16_gcc.h",
+        "bytes": 3621,
+        "sha256": "bd4e27a1dfc533b443c924b76e600ab388fb1734b8e3ebdd87186ceb38e7d24f"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_bfloat16.h",
+        "bytes": 7913,
+        "sha256": "48f3675d77feed06f1839ce8a9c1ded303a01d8b19dd90f765e7f3d7649923de"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_common.h",
+        "bytes": 372,
+        "sha256": "a6944a543c2e559602013db052b389694f0bc93d1d60613984dd9bb7b51bb454"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_vector_types.h",
+        "bytes": 55482,
+        "sha256": "a8d07801b874eb0e968e524eaf4f23a0cc7e50dd5c613ed03c6bce4ba6ef97cb"
+      },
+      {
+        "relative": "hip/amd_detail/host_defines.h",
+        "bytes": 15615,
+        "sha256": "3e11afdf71bc3cf30d78b8a6661bcfd00e82ec739ed7a61d6ec9a93674e6b735"
+      },
+      {
+        "relative": "hip/hip_bf16.h",
+        "bytes": 692,
+        "sha256": "b89941ec8a153e520acc9a5cf663ce4d5276a4f2dc7801c06ad76b9ea2ee713d"
+      },
+      {
+        "relative": "hip/hip_bfloat16.h",
+        "bytes": 684,
+        "sha256": "e27483b99cd80874b84b5a540459c9375362f233195ae3b2c3df49f9c1caa449"
+      },
+      {
+        "relative": "hip/hip_common.h",
+        "bytes": 2368,
+        "sha256": "c20bccee7a45d43a6316622f3bed9e20cd46b5b433a6bdf3c019a6296e00f8fb"
+      }
+    ],
+    "exact_collision": [
+      {
+        "relative": "hip/amd_detail/amd_hip_bf16.h",
+        "bytes": 63753,
+        "sha256": "3df47fb517a61eb1e16ead5bbbd8fc8437ab5a827c7d7d481d76e431d9169f9a"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_bf16_gcc.h",
+        "bytes": 3621,
+        "sha256": "bd4e27a1dfc533b443c924b76e600ab388fb1734b8e3ebdd87186ceb38e7d24f"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_bfloat16.h",
+        "bytes": 7913,
+        "sha256": "48f3675d77feed06f1839ce8a9c1ded303a01d8b19dd90f765e7f3d7649923de"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_common.h",
+        "bytes": 372,
+        "sha256": "a6944a543c2e559602013db052b389694f0bc93d1d60613984dd9bb7b51bb454"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_vector_types.h",
+        "bytes": 55482,
+        "sha256": "a8d07801b874eb0e968e524eaf4f23a0cc7e50dd5c613ed03c6bce4ba6ef97cb"
+      },
+      {
+        "relative": "hip/amd_detail/host_defines.h",
+        "bytes": 15615,
+        "sha256": "3e11afdf71bc3cf30d78b8a6661bcfd00e82ec739ed7a61d6ec9a93674e6b735"
+      },
+      {
+        "relative": "hip/hip_bf16.h",
+        "bytes": 688,
+        "sha256": "e8ec7459509dd28d4afbd6f15821f5804e1832b3d91274df4b26dde77fe82d10"
+      },
+      {
+        "relative": "hip/hip_bfloat16.h",
+        "bytes": 684,
+        "sha256": "e27483b99cd80874b84b5a540459c9375362f233195ae3b2c3df49f9c1caa449"
+      },
+      {
+        "relative": "hip/hip_common.h",
+        "bytes": 2368,
+        "sha256": "c20bccee7a45d43a6316622f3bed9e20cd46b5b433a6bdf3c019a6296e00f8fb"
+      }
+    ],
+    "runtime_base": [
+      {
+        "relative": "hip/amd_detail/amd_channel_descriptor.h",
+        "bytes": 10545,
+        "sha256": "f0679adf2d76f1cc5ae158f6d5dc6b5c6148dd0bf64a392d8e043661ee8dee22"
+      },
+      {
+        "relative": "hip/amd_detail/amd_device_functions.h",
+        "bytes": 36079,
+        "sha256": "44f14c9e8c215c34bdd7ee3b66c088bb519f56ef13b95235e24fd9dc21cb976e"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_atomic.h",
+        "bytes": 26592,
+        "sha256": "cf157481ada4f3d1d68a2bb2be4eb9a413b3addd1032081210b376c18d6d2174"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_bf16.h",
+        "bytes": 63753,
+        "sha256": "3df47fb517a61eb1e16ead5bbbd8fc8437ab5a827c7d7d481d76e431d9169f9a"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_bf16_gcc.h",
+        "bytes": 3621,
+        "sha256": "bd4e27a1dfc533b443c924b76e600ab388fb1734b8e3ebdd87186ceb38e7d24f"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_bfloat16.h",
+        "bytes": 7913,
+        "sha256": "48f3675d77feed06f1839ce8a9c1ded303a01d8b19dd90f765e7f3d7649923de"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_common.h",
+        "bytes": 372,
+        "sha256": "a6944a543c2e559602013db052b389694f0bc93d1d60613984dd9bb7b51bb454"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_fp16.h",
+        "bytes": 43877,
+        "sha256": "9a0b41b1b424fcb9ed94f2ba71105a776d0f750391c3f46d8dd4a75e9a838abb"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_gl_interop.h",
+        "bytes": 2998,
+        "sha256": "5fec2dd29155c980a5bb040c5df1f4f2d42c0cbc9fb35ce71043c77b3dd1f771"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_runtime.h",
+        "bytes": 15861,
+        "sha256": "91041c9fb5d7ae0c33ae7ede1a4200bcb3d820689f9a43361f6cb896123c8f06"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_runtime_pt_api.h",
+        "bytes": 9594,
+        "sha256": "ee8d8978886dbe8e27ed6c94a3f3e213ab0906242e509c5b91b4cfc1e745a5b3"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_unsafe_atomics.h",
+        "bytes": 21763,
+        "sha256": "c0d5119d6439676b84052532b20bbcf46c4a57bf8d7efda8c94e17ddf1f8988a"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_vector_types.h",
+        "bytes": 55482,
+        "sha256": "a8d07801b874eb0e968e524eaf4f23a0cc7e50dd5c613ed03c6bce4ba6ef97cb"
+      },
+      {
+        "relative": "hip/amd_detail/amd_math_functions.h",
+        "bytes": 2049,
+        "sha256": "a8fd59ee8aabec59d2ac8bc13d72783c09dea8b7d6adaf86e6a64f068ff728af"
+      },
+      {
+        "relative": "hip/amd_detail/amd_surface_functions.h",
+        "bytes": 17791,
+        "sha256": "936bc49ee26e47e66e1a385baecf5ae3caef4e238ec7f189dd13023432b8e5b9"
+      },
+      {
+        "relative": "hip/amd_detail/amd_warp_functions.h",
+        "bytes": 23016,
+        "sha256": "5b8717f063c9c8f3ec2a9c9747967c039cfdfa40c2cf78c8ab8fe3efa5ee419a"
+      },
+      {
+        "relative": "hip/amd_detail/amd_warp_sync_functions.h",
+        "bytes": 37746,
+        "sha256": "93f564333e2fc52df19e4fe02b8d1930a37d627a57dc84ad22e8ed0fafa061d4"
+      },
+      {
+        "relative": "hip/amd_detail/device_library_decls.h",
+        "bytes": 5662,
+        "sha256": "ad16c96db1078d53c0ef8a019d66b6513f82c7e3d0fda3f8819c084791285813"
+      },
+      {
+        "relative": "hip/amd_detail/hip_assert.h",
+        "bytes": 3374,
+        "sha256": "555878b5b1741316da066b77daf56fa7c43fcdf92c6b6b5a7f0883701ac38663"
+      },
+      {
+        "relative": "hip/amd_detail/hip_fp16_gcc.h",
+        "bytes": 5653,
+        "sha256": "e7f4e463c17f8b0d864e75fa66def677af956b6d10cae179fd4cefdeef70f42b"
+      },
+      {
+        "relative": "hip/amd_detail/hip_fp16_math_fwd.h",
+        "bytes": 1428,
+        "sha256": "f44dfdc150ba9d4b0fd3ede403cb9c4aa0d63f70236b83c9a40267853db341ab"
+      },
+      {
+        "relative": "hip/amd_detail/hip_ldg.h",
+        "bytes": 2653,
+        "sha256": "9d246b809f28ae412673e17171eb8956385a4fe9feeee8e54dabb93e9050bfa9"
+      },
+      {
+        "relative": "hip/amd_detail/hip_prof_str.h",
+        "bytes": 849335,
+        "sha256": "bd7f4a77dede6296539a498a1aec096220f2cc6f9cc25e28cb22a874cbbfa52d"
+      },
+      {
+        "relative": "hip/amd_detail/host_defines.h",
+        "bytes": 15615,
+        "sha256": "3e11afdf71bc3cf30d78b8a6661bcfd00e82ec739ed7a61d6ec9a93674e6b735"
+      },
+      {
+        "relative": "hip/amd_detail/math_fwd.h",
+        "bytes": 5873,
+        "sha256": "80f466025b40fd2c90922dedee85fd9d0320fcab28f59e5694f41e5bf4d6b371"
+      },
+      {
+        "relative": "hip/amd_detail/ockl_image.h",
+        "bytes": 13970,
+        "sha256": "cd388a4981eca228cd5ed083c1ebd5f40bdacca1d353583de3f29c6fa6f395bd"
+      },
+      {
+        "relative": "hip/amd_detail/texture_fetch_functions.h",
+        "bytes": 17999,
+        "sha256": "746d1f10ef867ac2756478a4e341bde321798c42c5d81ed72f81af4a180cfdaf"
+      },
+      {
+        "relative": "hip/amd_detail/texture_indirect_functions.h",
+        "bytes": 22121,
+        "sha256": "e4b442a6c022949a81bc56a10620e4f61832ec0e4cac4a0d773538df9c9ffc4f"
+      },
+      {
+        "relative": "hip/channel_descriptor.h",
+        "bytes": 775,
+        "sha256": "5b4afd231c3126b203b75e7b16179c107de53ccc342ad6a4039cc8907a9724a8"
+      },
+      {
+        "relative": "hip/driver_types.h",
+        "bytes": 35300,
+        "sha256": "395f5f34e48b04de1f6cd254dbcb23b93ad58c3c93534cb7e991231bae9f6416"
+      },
+      {
+        "relative": "hip/hip_bf16.h",
+        "bytes": 580,
+        "sha256": "49e990858e81f6f567fd4bf7e0a52c791d33f25ea1a7310b5b9ff374173eea9e"
+      },
+      {
+        "relative": "hip/hip_bfloat16.h",
+        "bytes": 684,
+        "sha256": "e27483b99cd80874b84b5a540459c9375362f233195ae3b2c3df49f9c1caa449"
+      },
+      {
+        "relative": "hip/hip_common.h",
+        "bytes": 2368,
+        "sha256": "c20bccee7a45d43a6316622f3bed9e20cd46b5b433a6bdf3c019a6296e00f8fb"
+      },
+      {
+        "relative": "hip/hip_deprecated.h",
+        "bytes": 6749,
+        "sha256": "4e321804cb399604e380d8f847718e9959742fd8d87fa2f72949ca20ce0b6a36"
+      },
+      {
+        "relative": "hip/hip_runtime.h",
+        "bytes": 1870,
+        "sha256": "d8f2980c757faef2045c58d36774a1af26a93c9de8be5558c616fa9231f01cd2"
+      },
+      {
+        "relative": "hip/hip_runtime_api.h",
+        "bytes": 510799,
+        "sha256": "11d2d111b5e702f4314d34cba0b5cdbed4fa7c81c2621d1d16ccf470894799be"
+      },
+      {
+        "relative": "hip/hip_texture_types.h",
+        "bytes": 238,
+        "sha256": "cdd9fa30a8f8f244c7cba942a6cfcc33f23c65e87003120c710492fa1ba3fea3"
+      },
+      {
+        "relative": "hip/hip_vector_types.h",
+        "bytes": 632,
+        "sha256": "582a4c52e091339a820ec2d281a03913e0c44573c925f1ae287c7c85eb73060e"
+      },
+      {
+        "relative": "hip/library_types.h",
+        "bytes": 1434,
+        "sha256": "4c430e622eaf4f562e45d3595a98aab00534425cdabdfc1792b64abbfd926663"
+      },
+      {
+        "relative": "hip/linker_types.h",
+        "bytes": 5692,
+        "sha256": "2b8236794a1c152ac07db0455c93b77557724f277d88fbd5fe0ace3b82cf54b7"
+      },
+      {
+        "relative": "hip/surface_types.h",
+        "bytes": 955,
+        "sha256": "23c95bde443ddc4b6f9b463b2816018d102257e37125ea88a2481b100e731c33"
+      },
+      {
+        "relative": "hip/texture_types.h",
+        "bytes": 5500,
+        "sha256": "15b0b8ff0f1ebf2345ad926f62343d96f0f78e28c2724e69f6620cf37e4e7081"
+      }
+    ],
+    "configured_base": [
+      {
+        "relative": "hip/amd_detail/amd_channel_descriptor.h",
+        "bytes": 10545,
+        "sha256": "f0679adf2d76f1cc5ae158f6d5dc6b5c6148dd0bf64a392d8e043661ee8dee22"
+      },
+      {
+        "relative": "hip/amd_detail/amd_device_functions.h",
+        "bytes": 36079,
+        "sha256": "44f14c9e8c215c34bdd7ee3b66c088bb519f56ef13b95235e24fd9dc21cb976e"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_atomic.h",
+        "bytes": 26592,
+        "sha256": "cf157481ada4f3d1d68a2bb2be4eb9a413b3addd1032081210b376c18d6d2174"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_bf16.h",
+        "bytes": 63753,
+        "sha256": "3df47fb517a61eb1e16ead5bbbd8fc8437ab5a827c7d7d481d76e431d9169f9a"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_bf16_gcc.h",
+        "bytes": 3621,
+        "sha256": "bd4e27a1dfc533b443c924b76e600ab388fb1734b8e3ebdd87186ceb38e7d24f"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_bfloat16.h",
+        "bytes": 7913,
+        "sha256": "48f3675d77feed06f1839ce8a9c1ded303a01d8b19dd90f765e7f3d7649923de"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_common.h",
+        "bytes": 372,
+        "sha256": "a6944a543c2e559602013db052b389694f0bc93d1d60613984dd9bb7b51bb454"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_fp16.h",
+        "bytes": 43877,
+        "sha256": "9a0b41b1b424fcb9ed94f2ba71105a776d0f750391c3f46d8dd4a75e9a838abb"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_gl_interop.h",
+        "bytes": 2998,
+        "sha256": "5fec2dd29155c980a5bb040c5df1f4f2d42c0cbc9fb35ce71043c77b3dd1f771"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_runtime.h",
+        "bytes": 15861,
+        "sha256": "91041c9fb5d7ae0c33ae7ede1a4200bcb3d820689f9a43361f6cb896123c8f06"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_runtime_pt_api.h",
+        "bytes": 9594,
+        "sha256": "ee8d8978886dbe8e27ed6c94a3f3e213ab0906242e509c5b91b4cfc1e745a5b3"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_unsafe_atomics.h",
+        "bytes": 21763,
+        "sha256": "c0d5119d6439676b84052532b20bbcf46c4a57bf8d7efda8c94e17ddf1f8988a"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_vector_types.h",
+        "bytes": 55482,
+        "sha256": "a8d07801b874eb0e968e524eaf4f23a0cc7e50dd5c613ed03c6bce4ba6ef97cb"
+      },
+      {
+        "relative": "hip/amd_detail/amd_math_functions.h",
+        "bytes": 2049,
+        "sha256": "a8fd59ee8aabec59d2ac8bc13d72783c09dea8b7d6adaf86e6a64f068ff728af"
+      },
+      {
+        "relative": "hip/amd_detail/amd_surface_functions.h",
+        "bytes": 17791,
+        "sha256": "936bc49ee26e47e66e1a385baecf5ae3caef4e238ec7f189dd13023432b8e5b9"
+      },
+      {
+        "relative": "hip/amd_detail/amd_warp_functions.h",
+        "bytes": 23016,
+        "sha256": "5b8717f063c9c8f3ec2a9c9747967c039cfdfa40c2cf78c8ab8fe3efa5ee419a"
+      },
+      {
+        "relative": "hip/amd_detail/amd_warp_sync_functions.h",
+        "bytes": 37746,
+        "sha256": "93f564333e2fc52df19e4fe02b8d1930a37d627a57dc84ad22e8ed0fafa061d4"
+      },
+      {
+        "relative": "hip/amd_detail/device_library_decls.h",
+        "bytes": 5662,
+        "sha256": "ad16c96db1078d53c0ef8a019d66b6513f82c7e3d0fda3f8819c084791285813"
+      },
+      {
+        "relative": "hip/amd_detail/hip_assert.h",
+        "bytes": 3374,
+        "sha256": "555878b5b1741316da066b77daf56fa7c43fcdf92c6b6b5a7f0883701ac38663"
+      },
+      {
+        "relative": "hip/amd_detail/hip_fp16_gcc.h",
+        "bytes": 5653,
+        "sha256": "e7f4e463c17f8b0d864e75fa66def677af956b6d10cae179fd4cefdeef70f42b"
+      },
+      {
+        "relative": "hip/amd_detail/hip_fp16_math_fwd.h",
+        "bytes": 1428,
+        "sha256": "f44dfdc150ba9d4b0fd3ede403cb9c4aa0d63f70236b83c9a40267853db341ab"
+      },
+      {
+        "relative": "hip/amd_detail/hip_ldg.h",
+        "bytes": 2653,
+        "sha256": "9d246b809f28ae412673e17171eb8956385a4fe9feeee8e54dabb93e9050bfa9"
+      },
+      {
+        "relative": "hip/amd_detail/hip_prof_str.h",
+        "bytes": 849335,
+        "sha256": "bd7f4a77dede6296539a498a1aec096220f2cc6f9cc25e28cb22a874cbbfa52d"
+      },
+      {
+        "relative": "hip/amd_detail/host_defines.h",
+        "bytes": 15615,
+        "sha256": "3e11afdf71bc3cf30d78b8a6661bcfd00e82ec739ed7a61d6ec9a93674e6b735"
+      },
+      {
+        "relative": "hip/amd_detail/math_fwd.h",
+        "bytes": 5873,
+        "sha256": "80f466025b40fd2c90922dedee85fd9d0320fcab28f59e5694f41e5bf4d6b371"
+      },
+      {
+        "relative": "hip/amd_detail/ockl_image.h",
+        "bytes": 13970,
+        "sha256": "cd388a4981eca228cd5ed083c1ebd5f40bdacca1d353583de3f29c6fa6f395bd"
+      },
+      {
+        "relative": "hip/amd_detail/texture_fetch_functions.h",
+        "bytes": 17999,
+        "sha256": "746d1f10ef867ac2756478a4e341bde321798c42c5d81ed72f81af4a180cfdaf"
+      },
+      {
+        "relative": "hip/amd_detail/texture_indirect_functions.h",
+        "bytes": 22121,
+        "sha256": "e4b442a6c022949a81bc56a10620e4f61832ec0e4cac4a0d773538df9c9ffc4f"
+      },
+      {
+        "relative": "hip/channel_descriptor.h",
+        "bytes": 775,
+        "sha256": "5b4afd231c3126b203b75e7b16179c107de53ccc342ad6a4039cc8907a9724a8"
+      },
+      {
+        "relative": "hip/driver_types.h",
+        "bytes": 35300,
+        "sha256": "395f5f34e48b04de1f6cd254dbcb23b93ad58c3c93534cb7e991231bae9f6416"
+      },
+      {
+        "relative": "hip/hip_bf16.h",
+        "bytes": 580,
+        "sha256": "49e990858e81f6f567fd4bf7e0a52c791d33f25ea1a7310b5b9ff374173eea9e"
+      },
+      {
+        "relative": "hip/hip_bfloat16.h",
+        "bytes": 684,
+        "sha256": "e27483b99cd80874b84b5a540459c9375362f233195ae3b2c3df49f9c1caa449"
+      },
+      {
+        "relative": "hip/hip_common.h",
+        "bytes": 2368,
+        "sha256": "c20bccee7a45d43a6316622f3bed9e20cd46b5b433a6bdf3c019a6296e00f8fb"
+      },
+      {
+        "relative": "hip/hip_deprecated.h",
+        "bytes": 6749,
+        "sha256": "4e321804cb399604e380d8f847718e9959742fd8d87fa2f72949ca20ce0b6a36"
+      },
+      {
+        "relative": "hip/hip_runtime.h",
+        "bytes": 1870,
+        "sha256": "d8f2980c757faef2045c58d36774a1af26a93c9de8be5558c616fa9231f01cd2"
+      },
+      {
+        "relative": "hip/hip_runtime_api.h",
+        "bytes": 510799,
+        "sha256": "11d2d111b5e702f4314d34cba0b5cdbed4fa7c81c2621d1d16ccf470894799be"
+      },
+      {
+        "relative": "hip/hip_texture_types.h",
+        "bytes": 238,
+        "sha256": "cdd9fa30a8f8f244c7cba942a6cfcc33f23c65e87003120c710492fa1ba3fea3"
+      },
+      {
+        "relative": "hip/hip_vector_types.h",
+        "bytes": 632,
+        "sha256": "582a4c52e091339a820ec2d281a03913e0c44573c925f1ae287c7c85eb73060e"
+      },
+      {
+        "relative": "hip/hip_version.h",
+        "bytes": 402,
+        "sha256": "058ec4ae5aeb121ad0fe8f05a9c8f2420d7c306d3e938bd6d33608995e1122d1"
+      },
+      {
+        "relative": "hip/library_types.h",
+        "bytes": 1434,
+        "sha256": "4c430e622eaf4f562e45d3595a98aab00534425cdabdfc1792b64abbfd926663"
+      },
+      {
+        "relative": "hip/linker_types.h",
+        "bytes": 5692,
+        "sha256": "2b8236794a1c152ac07db0455c93b77557724f277d88fbd5fe0ace3b82cf54b7"
+      },
+      {
+        "relative": "hip/surface_types.h",
+        "bytes": 955,
+        "sha256": "23c95bde443ddc4b6f9b463b2816018d102257e37125ea88a2481b100e731c33"
+      },
+      {
+        "relative": "hip/texture_types.h",
+        "bytes": 5500,
+        "sha256": "15b0b8ff0f1ebf2345ad926f62343d96f0f78e28c2724e69f6620cf37e4e7081"
+      }
+    ],
+    "configured_candidate": [
+      {
+        "relative": "hip/amd_detail/amd_channel_descriptor.h",
+        "bytes": 10545,
+        "sha256": "f0679adf2d76f1cc5ae158f6d5dc6b5c6148dd0bf64a392d8e043661ee8dee22"
+      },
+      {
+        "relative": "hip/amd_detail/amd_device_functions.h",
+        "bytes": 36079,
+        "sha256": "44f14c9e8c215c34bdd7ee3b66c088bb519f56ef13b95235e24fd9dc21cb976e"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_atomic.h",
+        "bytes": 26592,
+        "sha256": "cf157481ada4f3d1d68a2bb2be4eb9a413b3addd1032081210b376c18d6d2174"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_bf16.h",
+        "bytes": 63753,
+        "sha256": "3df47fb517a61eb1e16ead5bbbd8fc8437ab5a827c7d7d481d76e431d9169f9a"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_bf16_gcc.h",
+        "bytes": 3621,
+        "sha256": "bd4e27a1dfc533b443c924b76e600ab388fb1734b8e3ebdd87186ceb38e7d24f"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_bfloat16.h",
+        "bytes": 7913,
+        "sha256": "48f3675d77feed06f1839ce8a9c1ded303a01d8b19dd90f765e7f3d7649923de"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_common.h",
+        "bytes": 372,
+        "sha256": "a6944a543c2e559602013db052b389694f0bc93d1d60613984dd9bb7b51bb454"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_fp16.h",
+        "bytes": 43877,
+        "sha256": "9a0b41b1b424fcb9ed94f2ba71105a776d0f750391c3f46d8dd4a75e9a838abb"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_gl_interop.h",
+        "bytes": 2998,
+        "sha256": "5fec2dd29155c980a5bb040c5df1f4f2d42c0cbc9fb35ce71043c77b3dd1f771"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_runtime.h",
+        "bytes": 15861,
+        "sha256": "91041c9fb5d7ae0c33ae7ede1a4200bcb3d820689f9a43361f6cb896123c8f06"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_runtime_pt_api.h",
+        "bytes": 9594,
+        "sha256": "ee8d8978886dbe8e27ed6c94a3f3e213ab0906242e509c5b91b4cfc1e745a5b3"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_unsafe_atomics.h",
+        "bytes": 21763,
+        "sha256": "c0d5119d6439676b84052532b20bbcf46c4a57bf8d7efda8c94e17ddf1f8988a"
+      },
+      {
+        "relative": "hip/amd_detail/amd_hip_vector_types.h",
+        "bytes": 55482,
+        "sha256": "a8d07801b874eb0e968e524eaf4f23a0cc7e50dd5c613ed03c6bce4ba6ef97cb"
+      },
+      {
+        "relative": "hip/amd_detail/amd_math_functions.h",
+        "bytes": 2049,
+        "sha256": "a8fd59ee8aabec59d2ac8bc13d72783c09dea8b7d6adaf86e6a64f068ff728af"
+      },
+      {
+        "relative": "hip/amd_detail/amd_surface_functions.h",
+        "bytes": 17791,
+        "sha256": "936bc49ee26e47e66e1a385baecf5ae3caef4e238ec7f189dd13023432b8e5b9"
+      },
+      {
+        "relative": "hip/amd_detail/amd_warp_functions.h",
+        "bytes": 23016,
+        "sha256": "5b8717f063c9c8f3ec2a9c9747967c039cfdfa40c2cf78c8ab8fe3efa5ee419a"
+      },
+      {
+        "relative": "hip/amd_detail/amd_warp_sync_functions.h",
+        "bytes": 37746,
+        "sha256": "93f564333e2fc52df19e4fe02b8d1930a37d627a57dc84ad22e8ed0fafa061d4"
+      },
+      {
+        "relative": "hip/amd_detail/device_library_decls.h",
+        "bytes": 5662,
+        "sha256": "ad16c96db1078d53c0ef8a019d66b6513f82c7e3d0fda3f8819c084791285813"
+      },
+      {
+        "relative": "hip/amd_detail/hip_assert.h",
+        "bytes": 3374,
+        "sha256": "555878b5b1741316da066b77daf56fa7c43fcdf92c6b6b5a7f0883701ac38663"
+      },
+      {
+        "relative": "hip/amd_detail/hip_fp16_gcc.h",
+        "bytes": 5653,
+        "sha256": "e7f4e463c17f8b0d864e75fa66def677af956b6d10cae179fd4cefdeef70f42b"
+      },
+      {
+        "relative": "hip/amd_detail/hip_fp16_math_fwd.h",
+        "bytes": 1428,
+        "sha256": "f44dfdc150ba9d4b0fd3ede403cb9c4aa0d63f70236b83c9a40267853db341ab"
+      },
+      {
+        "relative": "hip/amd_detail/hip_ldg.h",
+        "bytes": 2653,
+        "sha256": "9d246b809f28ae412673e17171eb8956385a4fe9feeee8e54dabb93e9050bfa9"
+      },
+      {
+        "relative": "hip/amd_detail/hip_prof_str.h",
+        "bytes": 849335,
+        "sha256": "bd7f4a77dede6296539a498a1aec096220f2cc6f9cc25e28cb22a874cbbfa52d"
+      },
+      {
+        "relative": "hip/amd_detail/host_defines.h",
+        "bytes": 15615,
+        "sha256": "3e11afdf71bc3cf30d78b8a6661bcfd00e82ec739ed7a61d6ec9a93674e6b735"
+      },
+      {
+        "relative": "hip/amd_detail/math_fwd.h",
+        "bytes": 5873,
+        "sha256": "80f466025b40fd2c90922dedee85fd9d0320fcab28f59e5694f41e5bf4d6b371"
+      },
+      {
+        "relative": "hip/amd_detail/ockl_image.h",
+        "bytes": 13970,
+        "sha256": "cd388a4981eca228cd5ed083c1ebd5f40bdacca1d353583de3f29c6fa6f395bd"
+      },
+      {
+        "relative": "hip/amd_detail/texture_fetch_functions.h",
+        "bytes": 17999,
+        "sha256": "746d1f10ef867ac2756478a4e341bde321798c42c5d81ed72f81af4a180cfdaf"
+      },
+      {
+        "relative": "hip/amd_detail/texture_indirect_functions.h",
+        "bytes": 22121,
+        "sha256": "e4b442a6c022949a81bc56a10620e4f61832ec0e4cac4a0d773538df9c9ffc4f"
+      },
+      {
+        "relative": "hip/channel_descriptor.h",
+        "bytes": 775,
+        "sha256": "5b4afd231c3126b203b75e7b16179c107de53ccc342ad6a4039cc8907a9724a8"
+      },
+      {
+        "relative": "hip/driver_types.h",
+        "bytes": 35300,
+        "sha256": "395f5f34e48b04de1f6cd254dbcb23b93ad58c3c93534cb7e991231bae9f6416"
+      },
+      {
+        "relative": "hip/hip_bf16.h",
+        "bytes": 692,
+        "sha256": "b89941ec8a153e520acc9a5cf663ce4d5276a4f2dc7801c06ad76b9ea2ee713d"
+      },
+      {
+        "relative": "hip/hip_bfloat16.h",
+        "bytes": 684,
+        "sha256": "e27483b99cd80874b84b5a540459c9375362f233195ae3b2c3df49f9c1caa449"
+      },
+      {
+        "relative": "hip/hip_common.h",
+        "bytes": 2368,
+        "sha256": "c20bccee7a45d43a6316622f3bed9e20cd46b5b433a6bdf3c019a6296e00f8fb"
+      },
+      {
+        "relative": "hip/hip_deprecated.h",
+        "bytes": 6749,
+        "sha256": "4e321804cb399604e380d8f847718e9959742fd8d87fa2f72949ca20ce0b6a36"
+      },
+      {
+        "relative": "hip/hip_runtime.h",
+        "bytes": 1870,
+        "sha256": "d8f2980c757faef2045c58d36774a1af26a93c9de8be5558c616fa9231f01cd2"
+      },
+      {
+        "relative": "hip/hip_runtime_api.h",
+        "bytes": 510799,
+        "sha256": "11d2d111b5e702f4314d34cba0b5cdbed4fa7c81c2621d1d16ccf470894799be"
+      },
+      {
+        "relative": "hip/hip_texture_types.h",
+        "bytes": 238,
+        "sha256": "cdd9fa30a8f8f244c7cba942a6cfcc33f23c65e87003120c710492fa1ba3fea3"
+      },
+      {
+        "relative": "hip/hip_vector_types.h",
+        "bytes": 632,
+        "sha256": "582a4c52e091339a820ec2d281a03913e0c44573c925f1ae287c7c85eb73060e"
+      },
+      {
+        "relative": "hip/hip_version.h",
+        "bytes": 402,
+        "sha256": "058ec4ae5aeb121ad0fe8f05a9c8f2420d7c306d3e938bd6d33608995e1122d1"
+      },
+      {
+        "relative": "hip/library_types.h",
+        "bytes": 1434,
+        "sha256": "4c430e622eaf4f562e45d3595a98aab00534425cdabdfc1792b64abbfd926663"
+      },
+      {
+        "relative": "hip/linker_types.h",
+        "bytes": 5692,
+        "sha256": "2b8236794a1c152ac07db0455c93b77557724f277d88fbd5fe0ace3b82cf54b7"
+      },
+      {
+        "relative": "hip/surface_types.h",
+        "bytes": 955,
+        "sha256": "23c95bde443ddc4b6f9b463b2816018d102257e37125ea88a2481b100e731c33"
+      },
+      {
+        "relative": "hip/texture_types.h",
+        "bytes": 5500,
+        "sha256": "15b0b8ff0f1ebf2345ad926f62343d96f0f78e28c2724e69f6620cf37e4e7081"
+      }
+    ]
+  }
+}

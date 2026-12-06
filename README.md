@@ -10,6 +10,8 @@ This repository is a curated collection of reviewable, narrowly scoped engineeri
 |---|---|---|
 | [rocBLAS #16703](cases/rocblas-16703/) | Candidate source patch, independent exact-range regression and previously captured numerical evidence | Native Windows Radeon 8060S; full final rebuild and Linux/MI210 qualification outstanding |
 | [hipSOLVER #15972](cases/hipsolver-15972/) | Original host/device Cholesky reproducer, direct rocSPARSE pivot probe and checked historical output | Native Windows Radeon 8060S; integrated repair still requires a portable source-only release and wider qualification |
+| [HIPIFY #2809](cases/hipify-2809/) | 22 original compile fixtures, diagnostic matrix, source pins and additive BF16 alias candidate | Native Windows x64 host compilation: 22/22 expected outcomes; device/SDK qualification outstanding |
+| [PyTorch #207083](cases/pytorch-207083/) | Isolated source-derived TunableOp fixture, 84 historical observations and independent state/API checker | Host fixture only: proposed gate 28/28 contracts; integrated ATen/backend qualification outstanding |
 
 ## Other published technical investigations
 
