@@ -1,0 +1,182 @@
+[
+  {
+    "repo": "ROCm/TheRock",
+    "ref": "f4be8aba91e189ce7d1455bce85aeff0efaad1d9",
+    "source": "build_tools/fileset_tool.py",
+    "path": "static/head/build_tools/fileset_tool.py",
+    "blob": "fed0d613d2f4bd39852222039b7498f50fb2bead",
+    "sha256": "4b742b2b4a10e03fd7b4e089d866007fcadd28d28d9aaeefc378f64f8fe9f0c7",
+    "bytes": 10958
+  },
+  {
+    "repo": "ROCm/TheRock",
+    "ref": "f4be8aba91e189ce7d1455bce85aeff0efaad1d9",
+    "source": "build_tools/_therock_utils/artifacts.py",
+    "path": "static/head/build_tools/_therock_utils/artifacts.py",
+    "blob": "aae492c9cef25b662bb18a8e9b86c6c2526b8949",
+    "sha256": "2473035cc74bec5a10f48e4b9dc126dc13f333424632fb070ef2edc7c48bfefc",
+    "bytes": 15882
+  },
+  {
+    "repo": "ROCm/TheRock",
+    "ref": "f4be8aba91e189ce7d1455bce85aeff0efaad1d9",
+    "source": "build_tools/_therock_utils/artifact_builder.py",
+    "path": "static/head/build_tools/_therock_utils/artifact_builder.py",
+    "blob": "34c7c3ae3b1683068b3bfe7a5db7f4b8454faf74",
+    "sha256": "ba2d13518b5c39b39b4a019db411f85e75c9e1cb5b5dbdf694b207ca7876e74f",
+    "bytes": 20120
+  },
+  {
+    "repo": "ROCm/TheRock",
+    "ref": "f4be8aba91e189ce7d1455bce85aeff0efaad1d9",
+    "source": "build_tools/_therock_utils/pattern_match.py",
+    "path": "static/head/build_tools/_therock_utils/pattern_match.py",
+    "blob": "afcf25ceab5e154ff7076c30e2b0182d6596fff9",
+    "sha256": "3d1556dbf13d679f3515cb7c1e5df9772fe3e51af58ddd0a3d036ca967110fe8",
+    "bytes": 9982
+  },
+  {
+    "repo": "ROCm/TheRock",
+    "ref": "f4be8aba91e189ce7d1455bce85aeff0efaad1d9",
+    "source": "build_tools/_therock_utils/python_package_paths.py",
+    "path": "static/head/build_tools/_therock_utils/python_package_paths.py",
+    "blob": "4a5299689fe7ad86501611f7088ab4a3903ee81f",
+    "sha256": "ef5f9379ea9aa33b3ba055c3f76db18bdaf6858ebb1a36e5a472a0800222526d",
+    "bytes": 10151
+  },
+  {
+    "repo": "ROCm/TheRock",
+    "ref": "f4be8aba91e189ce7d1455bce85aeff0efaad1d9",
+    "source": "patches/third-party/host-blas/0001-Remove-hardcoded-Zi-and-DEBUG-flags-from-CMake.patch",
+    "path": "static/head/patches/third-party/host-blas/0001-Remove-hardcoded-Zi-and-DEBUG-flags-from-CMake.patch",
+    "blob": "88665e5f6f9c647bcb9d429cd2f533d44a9ec051",
+    "sha256": "cad78f7d280d450c3495d24362a160b728f8444756fd246acb4881834b78676d",
+    "bytes": 1644
+  },
+  {
+    "repo": "ROCm/llvm-project",
+    "ref": "0dbf9f7564eb101af58e25de54b2d9f265e3c9a4",
+    "source": "openmp/runtime/CMakeLists.txt",
+    "path": "static/llvm/openmp/runtime/CMakeLists.txt",
+    "blob": "e95f2fcd4482f0989e8f889ae3f595d3726df2db",
+    "sha256": "7fcb0fe7ca5dcc4a67e84c0dc8dfb58586abfc9dd908360565cdbb003dfad52f",
+    "bytes": 17788
+  },
+  {
+    "repo": "ROCm/llvm-project",
+    "ref": "0dbf9f7564eb101af58e25de54b2d9f265e3c9a4",
+    "source": "openmp/runtime/openmp-config.cmake.in",
+    "path": "static/llvm/openmp/runtime/openmp-config.cmake.in",
+    "blob": "42f5bdca930d7b5320b8a6d3704530e5fe83db71",
+    "sha256": "fe624a4039de74a4319b12efebd276e2c8af443c316eb4e2142efd505fa5c23a",
+    "bytes": 1410
+  },
+  {
+    "repo": "ROCm/llvm-project",
+    "ref": "0dbf9f7564eb101af58e25de54b2d9f265e3c9a4",
+    "source": "openmp/runtime/src/CMakeLists.txt",
+    "path": "static/llvm/openmp/runtime/src/CMakeLists.txt",
+    "blob": "09b261e7fb07b7085b4fd995a769d0edf99e0173",
+    "sha256": "069227508f66422cbd5ed8aff80a88a620d1041e1c633433c886d8a41a7f981e",
+    "bytes": 22241
+  },
+  {
+    "repo": "ROCm/TheRock",
+    "ref": "4bd97af38699e2dfe97821dded1c3eb8085ffbcb",
+    "source": "BUILD_TOPOLOGY.toml",
+    "path": "static/source/base/BUILD_TOPOLOGY.toml",
+    "blob": "c57fff19b4ea2a7a395e1bbb86e7c8ce2acd9562",
+    "sha256": "f8ae69b4c1b876a1b882941f3cce3e5a3e45d223ccee8ee1123785a6a07935ea",
+    "bytes": 33688
+  },
+  {
+    "repo": "olinesn/TheRock",
+    "ref": "f4be8aba91e189ce7d1455bce85aeff0efaad1d9",
+    "source": "BUILD_TOPOLOGY.toml",
+    "path": "static/source/head/BUILD_TOPOLOGY.toml",
+    "blob": "160d5dbcfaac2fc30adb20c3042f5acfe7a08b5c",
+    "sha256": "036b10b35391c95880222379e30c9f3f7a9c1c8fa1b1963225741ef3b913ca93",
+    "bytes": 33746
+  },
+  {
+    "repo": "ROCm/TheRock",
+    "ref": "f4be8aba91e189ce7d1455bce85aeff0efaad1d9",
+    "source": "build_tools/build_python_packages.py",
+    "path": "static/source/head/build_tools/build_python_packages.py",
+    "blob": "7de7ea38455e5083eaa4c5ac775b52453f56e417",
+    "sha256": "9eb79b26fe68cc77f7ed1af4ba007ac64e72e39bae016b394e69c4a14081e1fa",
+    "bytes": 29142
+  },
+  {
+    "repo": "olinesn/TheRock",
+    "ref": "f4be8aba91e189ce7d1455bce85aeff0efaad1d9",
+    "source": "build_tools/configure_stage.py",
+    "path": "static/source/head/build_tools/configure_stage.py",
+    "blob": "d09845414e5c0c7e3f35b9efd2c1e67a56072801",
+    "sha256": "fedba191cd4dfbe5a26cf930a110aa97277fd296a494898efda9111b2c6dd027",
+    "bytes": 17058
+  },
+  {
+    "repo": "olinesn/TheRock",
+    "ref": "f4be8aba91e189ce7d1455bce85aeff0efaad1d9",
+    "source": "build_tools/_therock_utils/build_topology.py",
+    "path": "static/source/head/build_tools/_therock_utils/build_topology.py",
+    "blob": "89eb80c96205a1d2dc3b7834384840f8d384ed05",
+    "sha256": "2e75c7e9f289ce81f28003e45671bdc9d4d0939d9d8427a19ea86e25eac9810c",
+    "bytes": 57205
+  },
+  {
+    "repo": "olinesn/TheRock",
+    "ref": "f4be8aba91e189ce7d1455bce85aeff0efaad1d9",
+    "source": "cmake/therock_subproject.cmake",
+    "path": "static/source/head/cmake/therock_subproject.cmake",
+    "blob": "bbd2bc57cbce3d138d8bdd0a54177e679c052f0a",
+    "sha256": "490d2ff7b3694af543c4192ff734ee73a21ce47a441611a71392a37b2ebd0e55",
+    "bytes": 98392
+  },
+  {
+    "repo": "ROCm/TheRock",
+    "ref": "f4be8aba91e189ce7d1455bce85aeff0efaad1d9",
+    "source": "compiler/artifact-amd-llvm.toml",
+    "path": "static/source/head/compiler/artifact-amd-llvm.toml",
+    "blob": "678e95757f22d6921933c19298531e78861fe0b4",
+    "sha256": "bb5392ee7444c92f1cb5d26877ca8995251e388e87335473b639e6f9eb0efb2e",
+    "bytes": 1971
+  },
+  {
+    "repo": "olinesn/TheRock",
+    "ref": "f4be8aba91e189ce7d1455bce85aeff0efaad1d9",
+    "source": "compiler/CMakeLists.txt",
+    "path": "static/source/head/compiler/CMakeLists.txt",
+    "blob": "285e28995497f3e0f867f5e273b477078860b3bd",
+    "sha256": "d3653e2731da387048dbbd67c7130388faab9da4a480d3aca1b8eaabb186d129",
+    "bytes": 14940
+  },
+  {
+    "repo": "olinesn/TheRock",
+    "ref": "f4be8aba91e189ce7d1455bce85aeff0efaad1d9",
+    "source": "third-party/host-blas/artifact-host-OpenBLAS.toml",
+    "path": "static/source/head/third-party/host-blas/artifact-host-OpenBLAS.toml",
+    "blob": "635ddc82a27fb9aca8c047aa98fac32ea77802fe",
+    "sha256": "be3e70a85f8f280258128a92eb73b0642748be58e57711166f040f1886da9e8d",
+    "bytes": 507
+  },
+  {
+    "repo": "olinesn/TheRock",
+    "ref": "f4be8aba91e189ce7d1455bce85aeff0efaad1d9",
+    "source": "third-party/host-blas/CMakeLists.txt",
+    "path": "static/source/head/third-party/host-blas/CMakeLists.txt",
+    "blob": "d1fcfb28b3f9873af8a1ac6f8ab535769542ea16",
+    "sha256": "8d38bb0f01c105083456350c402cc60d8ec0dbffa8f93b8c7dd7eb50614b4bb6",
+    "bytes": 11015
+  },
+  {
+    "repo": "olinesn/TheRock",
+    "ref": "f4be8aba91e189ce7d1455bce85aeff0efaad1d9",
+    "source": "third-party/SuiteSparse/CMakeLists.txt",
+    "path": "static/source/head/third-party/SuiteSparse/CMakeLists.txt",
+    "blob": "fbfbc4d77613bcb6264795603ba8127153d758b4",
+    "sha256": "20d94772ca78398d6a2f39ea9c4ff1c964780c971adf91777cc0e35daaf65495",
+    "bytes": 2440
+  }
+]

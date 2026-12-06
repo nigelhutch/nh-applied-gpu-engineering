@@ -1,0 +1,23 @@
+if(USE_OPENMP)
+  foreach(_openblas_target
+      openblas${_SUFFIX64_UNDERSCORE}_shared openblas${_SUFFIX64_UNDERSCORE}_static)
+    if(NOT TARGET ${_openblas_target})
+      continue()
+    endif()
+    get_target_property(_openblas_iface ${_openblas_target} INTERFACE_LINK_LIBRARIES)
+    if(NOT _openblas_iface)
+      continue()
+    endif()
+    set(_openblas_iface_new)
+    foreach(_lib IN LISTS _openblas_iface)
+      if(_lib MATCHES "^OpenMP::OpenMP_(C|Fortran)$")
+        list(APPEND _openblas_iface_new "$<BUILD_INTERFACE:${_lib}>")
+      else()
+        list(APPEND _openblas_iface_new "${_lib}")
+      endif()
+    endforeach()
+    set_target_properties(${_openblas_target} PROPERTIES
+      INTERFACE_LINK_LIBRARIES "${_openblas_iface_new}")
+  endforeach()
+endif()
+

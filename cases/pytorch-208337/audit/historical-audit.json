@@ -1,0 +1,620 @@
+{
+  "scope": "independent CPU/static evidence audit; not GPU validation",
+  "checks": [
+    {
+      "label": "actual Git blob SHA1 main_SoftMax.cu",
+      "pass": true
+    },
+    {
+      "label": "actual Git blob SHA1 reporter_SoftMax.cu",
+      "pass": true
+    },
+    {
+      "label": "actual Git blob SHA1 hip_math.h",
+      "pass": true
+    },
+    {
+      "label": "both pinned revisions have exact equal helper bodies",
+      "pass": true
+    },
+    {
+      "label": "reporter exact normalized source bodies",
+      "pass": true
+    },
+    {
+      "label": "mainline exact normalized source bodies",
+      "pass": true
+    },
+    {
+      "label": "inert version-tagged HIP signature types",
+      "pass": true
+    },
+    {
+      "label": "old htf half-only",
+      "pass": true
+    },
+    {
+      "label": "old htf persistent",
+      "pass": true
+    },
+    {
+      "label": "old persistent",
+      "pass": true
+    },
+    {
+      "label": "old typed reciprocal",
+      "pass": true
+    },
+    {
+      "label": "current htf BF16",
+      "pass": true
+    },
+    {
+      "label": "current persistent",
+      "pass": true
+    },
+    {
+      "label": "current htf no regvec",
+      "pass": true
+    },
+    {
+      "label": "vector at least two elements",
+      "pass": true
+    },
+    {
+      "label": "vector bound",
+      "pass": true
+    },
+    {
+      "label": "alignment three quantities",
+      "pass": true
+    },
+    {
+      "label": "typed reciprocal",
+      "pass": true
+    },
+    {
+      "label": "regvec max four",
+      "pass": true
+    },
+    {
+      "label": "fast threads",
+      "pass": true
+    },
+    {
+      "label": "old version no RegVec route",
+      "pass": true
+    },
+    {
+      "label": "Decimal reference and exact dyadic 0",
+      "pass": true
+    },
+    {
+      "label": "Decimal reference and exact dyadic 1.000000059604644775390625",
+      "pass": true
+    },
+    {
+      "label": "Decimal reference and exact dyadic 3.2500000298023223876953125",
+      "pass": true
+    },
+    {
+      "label": "Decimal reference and exact dyadic 20.000000476837158203125",
+      "pass": true
+    },
+    {
+      "label": "Decimal reference and exact dyadic 120",
+      "pass": true
+    },
+    {
+      "label": "Decimal reference and exact dyadic 700",
+      "pass": true
+    },
+    {
+      "label": "compiled reference literal binding",
+      "pass": true
+    },
+    {
+      "label": "compiled exact input literal binding",
+      "pass": true
+    },
+    {
+      "label": "settled build",
+      "pass": true
+    },
+    {
+      "label": "settled test",
+      "pass": true
+    },
+    {
+      "label": "native result pin independently matches receipt",
+      "pass": true
+    },
+    {
+      "label": "corrected row (1025, 0)",
+      "pass": true
+    },
+    {
+      "label": "negative/equal row (1025, 0)",
+      "pass": true
+    },
+    {
+      "label": "corrected row (1025, 1)",
+      "pass": true
+    },
+    {
+      "label": "negative/equal row (1025, 1)",
+      "pass": true
+    },
+    {
+      "label": "tail negative 1025",
+      "pass": true
+    },
+    {
+      "label": "corrected row (1025, 2)",
+      "pass": true
+    },
+    {
+      "label": "negative/equal row (1025, 2)",
+      "pass": true
+    },
+    {
+      "label": "corrected row (1026, 0)",
+      "pass": true
+    },
+    {
+      "label": "negative/equal row (1026, 0)",
+      "pass": true
+    },
+    {
+      "label": "corrected row (1026, 1)",
+      "pass": true
+    },
+    {
+      "label": "negative/equal row (1026, 1)",
+      "pass": true
+    },
+    {
+      "label": "tail negative 1026",
+      "pass": true
+    },
+    {
+      "label": "corrected row (1026, 2)",
+      "pass": true
+    },
+    {
+      "label": "negative/equal row (1026, 2)",
+      "pass": true
+    },
+    {
+      "label": "corrected row (1536, 0)",
+      "pass": true
+    },
+    {
+      "label": "negative/equal row (1536, 0)",
+      "pass": true
+    },
+    {
+      "label": "corrected row (1536, 1)",
+      "pass": true
+    },
+    {
+      "label": "negative/equal row (1536, 1)",
+      "pass": true
+    },
+    {
+      "label": "tail negative 1536",
+      "pass": true
+    },
+    {
+      "label": "corrected row (1536, 2)",
+      "pass": true
+    },
+    {
+      "label": "negative/equal row (1536, 2)",
+      "pass": true
+    },
+    {
+      "label": "corrected row (4096, 0)",
+      "pass": true
+    },
+    {
+      "label": "negative/equal row (4096, 0)",
+      "pass": true
+    },
+    {
+      "label": "corrected row (4096, 1)",
+      "pass": true
+    },
+    {
+      "label": "negative/equal row (4096, 1)",
+      "pass": true
+    },
+    {
+      "label": "tail negative 4096",
+      "pass": true
+    },
+    {
+      "label": "corrected row (4096, 2)",
+      "pass": true
+    },
+    {
+      "label": "negative/equal row (4096, 2)",
+      "pass": true
+    },
+    {
+      "label": "corrected row (4097, 0)",
+      "pass": true
+    },
+    {
+      "label": "negative/equal row (4097, 0)",
+      "pass": true
+    },
+    {
+      "label": "corrected row (4097, 1)",
+      "pass": true
+    },
+    {
+      "label": "negative/equal row (4097, 1)",
+      "pass": true
+    },
+    {
+      "label": "tail negative 4097",
+      "pass": true
+    },
+    {
+      "label": "corrected row (4097, 2)",
+      "pass": true
+    },
+    {
+      "label": "negative/equal row (4097, 2)",
+      "pass": true
+    },
+    {
+      "label": "corrected row (16384, 0)",
+      "pass": true
+    },
+    {
+      "label": "negative/equal row (16384, 0)",
+      "pass": true
+    },
+    {
+      "label": "corrected row (16384, 1)",
+      "pass": true
+    },
+    {
+      "label": "negative/equal row (16384, 1)",
+      "pass": true
+    },
+    {
+      "label": "tail negative 16384",
+      "pass": true
+    },
+    {
+      "label": "corrected row (16384, 2)",
+      "pass": true
+    },
+    {
+      "label": "negative/equal row (16384, 2)",
+      "pass": true
+    },
+    {
+      "label": "corrected row (131072, 0)",
+      "pass": true
+    },
+    {
+      "label": "negative/equal row (131072, 0)",
+      "pass": true
+    },
+    {
+      "label": "corrected row (131072, 1)",
+      "pass": true
+    },
+    {
+      "label": "negative/equal row (131072, 1)",
+      "pass": true
+    },
+    {
+      "label": "tail negative 131072",
+      "pass": true
+    },
+    {
+      "label": "corrected row (131072, 2)",
+      "pass": true
+    },
+    {
+      "label": "negative/equal row (131072, 2)",
+      "pass": true
+    },
+    {
+      "label": "exact row coverage",
+      "pass": true
+    },
+    {
+      "label": "native assertion total",
+      "pass": true
+    }
+  ],
+  "pass": 83,
+  "fail": 0,
+  "oracle": [
+    {
+      "x": "0",
+      "local_decimal": "1",
+      "supplied": "1.0000000000000000000000000000000000000000e0",
+      "rel": "0E-40",
+      "binary64": "0x1.0000000000000p+0"
+    },
+    {
+      "x": "1.000000059604644775390625",
+      "local_decimal": "0.3678794192441195638876398264015737937049055176925007807716242840365481178788135747490261978513513880",
+      "supplied": "3.6787941924411956388763982640157379370490e-1",
+      "rel": "1.499864415388594803269356111906253280068482108618927371800891990177724570717904325088907016673810273E-41",
+      "binary64": "0x1.78b561ea1990dp-2"
+    },
+    {
+      "x": "3.2500000298023223876953125",
+      "local_decimal": "0.03877420667616058497762720736569401433265973417430866264204582100778697787640762012414055255200384695",
+      "supplied": "3.8774206676160584977627207365694014332659e-2",
+      "rel": "1.893460554317496753968860075215610103966802489115418981631306390171384584368372147324887529503096888E-41",
+      "binary64": "0x1.3da367b3474edp-5"
+    },
+    {
+      "x": "20.000000476837158203125",
+      "local_decimal": "2.061152639604156210287314893603900339159625884689967094252981962006619507115692667725659800154672725E-9",
+      "supplied": "2.0611526396041562102873148936039003391596e-9",
+      "rel": "1.255835665429679214469160600397598536242111991454882154516074411243701567327833960455905934562853167E-41",
+      "binary64": "0x1.1b485c84f41eep-29"
+    },
+    {
+      "x": "120",
+      "local_decimal": "7.667648073721999632434208375275827682339831508938548468534515172264885781519500903245184532543361560E-53",
+      "supplied": "7.6676480737219996324342083752758276823398e-53",
+      "rel": "4.109335515339267421219903913935466885655976057722357205421589329090803343821502639359298209816149495E-42",
+      "binary64": "0x1.d606847fc727ap-174"
+    },
+    {
+      "x": "700",
+      "local_decimal": "9.859676543759770856705372947849465105115600181400941710586466767793186796594637210541355910742930932E-305",
+      "supplied": "9.8596765437597708567053729478494651051156e-305",
+      "rel": "1.839826498419928959112260683642746136895591644145955153550172561266500021585769206874190896114767600E-44",
+      "binary64": "0x1.14f2b0fb9307fp-1010"
+    }
+  ],
+  "rows": [
+    {
+      "n": 1025,
+      "motif": 0,
+      "baseline_rel": 4.882399758326447e-07,
+      "baseline_sum_error": 0.0,
+      "baseline_lost": 0,
+      "denom_only_rel": 5.10667465220745e-07,
+      "num_only_rel": 2.2427477797187384e-08,
+      "both_rel": 2.524287710169772e-16,
+      "both_sum_error": 2.220446049250313e-16
+    },
+    {
+      "n": 1025,
+      "motif": 1,
+      "baseline_rel": 1.0,
+      "baseline_sum_error": 1.1102230246251565e-16,
+      "baseline_lost": 341,
+      "denom_only_rel": 1.0,
+      "num_only_rel": 2.2489758709853163e-08,
+      "both_rel": 1.9285249100729537e-16,
+      "both_sum_error": 0.0
+    },
+    {
+      "n": 1025,
+      "motif": 2,
+      "baseline_rel": 0.0,
+      "baseline_sum_error": 0.0,
+      "baseline_lost": 0,
+      "denom_only_rel": 0.0,
+      "num_only_rel": 0.0,
+      "both_rel": 0.0,
+      "both_sum_error": 0.0
+    },
+    {
+      "n": 1026,
+      "motif": 0,
+      "baseline_rel": 4.881768269768116e-07,
+      "baseline_sum_error": 0.0,
+      "baseline_lost": 0,
+      "denom_only_rel": 5.106674649842445e-07,
+      "num_only_rel": 2.2490626674196942e-08,
+      "both_rel": 1.2634296830222838e-16,
+      "both_sum_error": 0.0
+    },
+    {
+      "n": 1026,
+      "motif": 1,
+      "baseline_rel": 1.0,
+      "baseline_sum_error": 1.1102230246251565e-16,
+      "baseline_lost": 342,
+      "denom_only_rel": 1.0,
+      "num_only_rel": 2.2489758709853163e-08,
+      "both_rel": 1.9285249100729537e-16,
+      "both_sum_error": 0.0
+    },
+    {
+      "n": 1026,
+      "motif": 2,
+      "baseline_rel": 0.0,
+      "baseline_sum_error": 0.0,
+      "baseline_lost": 0,
+      "denom_only_rel": 0.0,
+      "num_only_rel": 0.0,
+      "both_rel": 0.0,
+      "both_sum_error": 0.0
+    },
+    {
+      "n": 1536,
+      "motif": 0,
+      "baseline_rel": 4.881776951199257e-07,
+      "baseline_sum_error": 0.0,
+      "baseline_lost": 0,
+      "denom_only_rel": 5.106674650826401e-07,
+      "num_only_rel": 2.248975844844315e-08,
+      "both_rel": 0.0,
+      "both_sum_error": 1.1102230246251565e-16
+    },
+    {
+      "n": 1536,
+      "motif": 1,
+      "baseline_rel": 1.0,
+      "baseline_sum_error": 1.1102230246251565e-16,
+      "baseline_lost": 512,
+      "denom_only_rel": 1.0,
+      "num_only_rel": 2.2489758630910394e-08,
+      "both_rel": 2.1225694667376524e-16,
+      "both_sum_error": 0.0
+    },
+    {
+      "n": 1536,
+      "motif": 2,
+      "baseline_rel": 0.0,
+      "baseline_sum_error": 0.0,
+      "baseline_lost": 0,
+      "denom_only_rel": 0.0,
+      "num_only_rel": 0.0,
+      "both_rel": 0.0,
+      "both_sum_error": 0.0
+    },
+    {
+      "n": 4096,
+      "motif": 0,
+      "baseline_rel": 4.881776951199257e-07,
+      "baseline_sum_error": 1.1102230246251565e-16,
+      "baseline_lost": 0,
+      "denom_only_rel": 5.106674650120755e-07,
+      "num_only_rel": 2.2489758574308012e-08,
+      "both_rel": 0.0,
+      "both_sum_error": 1.1102230246251565e-16
+    },
+    {
+      "n": 4096,
+      "motif": 1,
+      "baseline_rel": 1.0,
+      "baseline_sum_error": 0.0,
+      "baseline_lost": 1364,
+      "denom_only_rel": 1.0,
+      "num_only_rel": 2.248975861104873e-08,
+      "both_rel": 1.882643607839079e-16,
+      "both_sum_error": 0.0
+    },
+    {
+      "n": 4096,
+      "motif": 2,
+      "baseline_rel": 0.0,
+      "baseline_sum_error": 0.0,
+      "baseline_lost": 0,
+      "denom_only_rel": 0.0,
+      "num_only_rel": 0.0,
+      "both_rel": 0.0,
+      "both_sum_error": 0.0
+    },
+    {
+      "n": 4097,
+      "motif": 0,
+      "baseline_rel": 4.881932976799922e-07,
+      "baseline_sum_error": 0.0,
+      "baseline_lost": 0,
+      "denom_only_rel": 5.106674650842381e-07,
+      "num_only_rel": 2.2474155905633065e-08,
+      "both_rel": 1.259522422891071e-16,
+      "both_sum_error": 0.0
+    },
+    {
+      "n": 4097,
+      "motif": 1,
+      "baseline_rel": 1.0,
+      "baseline_sum_error": 0.0,
+      "baseline_lost": 1365,
+      "denom_only_rel": 1.0,
+      "num_only_rel": 2.248975861104873e-08,
+      "both_rel": 1.882643607839079e-16,
+      "both_sum_error": 0.0
+    },
+    {
+      "n": 4097,
+      "motif": 2,
+      "baseline_rel": 0.0,
+      "baseline_sum_error": 0.0,
+      "baseline_lost": 0,
+      "denom_only_rel": 0.0,
+      "num_only_rel": 0.0,
+      "both_rel": 0.0,
+      "both_sum_error": 0.0
+    },
+    {
+      "n": 16384,
+      "motif": 0,
+      "baseline_rel": 4.881776951199257e-07,
+      "baseline_sum_error": 1.1102230246251565e-16,
+      "baseline_lost": 0,
+      "denom_only_rel": 5.106674651532048e-07,
+      "num_only_rel": 2.2489758574308012e-08,
+      "both_rel": 2.1225694667376524e-16,
+      "both_sum_error": 0.0
+    },
+    {
+      "n": 16384,
+      "motif": 1,
+      "baseline_rel": 1.0,
+      "baseline_sum_error": 1.1102230246251565e-16,
+      "baseline_lost": 5460,
+      "denom_only_rel": 1.0,
+      "num_only_rel": 2.248975845715289e-08,
+      "both_rel": 0.0,
+      "both_sum_error": 1.1102230246251565e-16
+    },
+    {
+      "n": 16384,
+      "motif": 2,
+      "baseline_rel": 0.0,
+      "baseline_sum_error": 0.0,
+      "baseline_lost": 0,
+      "denom_only_rel": 0.0,
+      "num_only_rel": 0.0,
+      "both_rel": 0.0,
+      "both_sum_error": 0.0
+    },
+    {
+      "n": 131072,
+      "motif": 0,
+      "baseline_rel": 4.881776951199257e-07,
+      "baseline_sum_error": 1.1102230246251565e-16,
+      "baseline_lost": 0,
+      "denom_only_rel": 5.106674652943342e-07,
+      "num_only_rel": 2.2489758574308012e-08,
+      "both_rel": 3.123398490914992e-16,
+      "both_sum_error": 2.220446049250313e-16
+    },
+    {
+      "n": 131072,
+      "motif": 1,
+      "baseline_rel": 1.0,
+      "baseline_sum_error": 4.440892098500626e-16,
+      "baseline_lost": 43690,
+      "denom_only_rel": 1.0,
+      "num_only_rel": 2.2489768594572478e-08,
+      "both_rel": 4.53656791282831e-16,
+      "both_sum_error": 3.3306690738754696e-16
+    },
+    {
+      "n": 131072,
+      "motif": 2,
+      "baseline_rel": 0.0,
+      "baseline_sum_error": 0.0,
+      "baseline_lost": 0,
+      "denom_only_rel": 0.0,
+      "num_only_rel": 0.0,
+      "both_rel": 0.0,
+      "both_sum_error": 0.0
+    }
+  ],
+  "max_both_relative": 4.53656791282831e-16,
+  "max_both_sum_error": 3.3306690738754696e-16,
+  "max_baseline_moderate_relative": 4.882399758326447e-07,
+  "max_lost": 43690
+}

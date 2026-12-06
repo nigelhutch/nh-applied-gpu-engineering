@@ -1,0 +1,23 @@
+[
+  {
+    "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+    "name": "headeronly_AccumulateType.h",
+    "url": "https://github.com/pytorch/pytorch/blob/4f8e8059e7f12c689ccad49d00b77f9286539c86/torch/headeronly/core/AccumulateType.h",
+    "blob": "6cf1051216676db32b6edfd5299635f4fdb3810b",
+    "file": "extra_6cf1051216676db32b6edfd5299635f4fdb3810b_headeronly_AccumulateType.h"
+  },
+  {
+    "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+    "name": "SoftMax.cpp",
+    "url": "https://github.com/pytorch/pytorch/blob/3d3aa833db84eed6b7f5595cb5f162c2f78300a4/aten/src/ATen/native/SoftMax.cpp",
+    "blob": "fa83f3b6122fcb7b027aabaa9260e2850cd26fc6",
+    "file": "extra_fa83f3b6122fcb7b027aabaa9260e2850cd26fc6_SoftMax.cpp"
+  },
+  {
+    "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+    "name": "SoftMax.cpp",
+    "url": "https://github.com/pytorch/pytorch/blob/4f8e8059e7f12c689ccad49d00b77f9286539c86/aten/src/ATen/native/SoftMax.cpp",
+    "blob": "5f7aad92ae71296fbf910a3178a2d280dd1e274a",
+    "file": "extra_5f7aad92ae71296fbf910a3178a2d280dd1e274a_SoftMax.cpp"
+  }
+]

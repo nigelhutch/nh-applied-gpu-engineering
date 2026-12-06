@@ -1,0 +1,128 @@
+[
+  {
+    "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+    "name": "SoftMax.cu",
+    "url": "https://github.com/pytorch/pytorch/blob/4f8e8059e7f12c689ccad49d00b77f9286539c86/aten/src/ATen/native/cuda/SoftMax.cu",
+    "blob": "57ac123b93ad865cf0c402822463aaba37153628",
+    "file": "0_57ac123b93ad865cf0c402822463aaba37153628_SoftMax.cu"
+  },
+  {
+    "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+    "name": "AccumulateType.h",
+    "url": "https://github.com/pytorch/pytorch/blob/4f8e8059e7f12c689ccad49d00b77f9286539c86/aten/src/ATen/AccumulateType.h",
+    "blob": "5f571a3e55c3248354b157fd490251b38ffda0c8",
+    "file": "1_5f571a3e55c3248354b157fd490251b38ffda0c8_AccumulateType.h"
+  },
+  {
+    "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+    "name": "PersistentSoftmax.cuh",
+    "url": "https://github.com/pytorch/pytorch/blob/4f8e8059e7f12c689ccad49d00b77f9286539c86/aten/src/ATen/native/cuda/PersistentSoftmax.cuh",
+    "blob": "789519f0dc865403dad0eebfd7073b22f7fb56de",
+    "file": "2_789519f0dc865403dad0eebfd7073b22f7fb56de_PersistentSoftmax.cuh"
+  },
+  {
+    "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+    "name": "Reduce.cuh",
+    "url": "https://github.com/pytorch/pytorch/blob/4f8e8059e7f12c689ccad49d00b77f9286539c86/aten/src/ATen/native/cuda/Reduce.cuh",
+    "blob": "61220e7d8e45e6b920b623775bce558d5867b09c",
+    "file": "3_61220e7d8e45e6b920b623775bce558d5867b09c_Reduce.cuh"
+  },
+  {
+    "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+    "name": "test_nn.py",
+    "url": "https://github.com/pytorch/pytorch/blob/4f8e8059e7f12c689ccad49d00b77f9286539c86/test/test_nn.py",
+    "blob": "4cc565da0cc4cbcf6c717a2a791e4bb66c80fb65",
+    "file": "4_4cc565da0cc4cbcf6c717a2a791e4bb66c80fb65_test_nn.py"
+  },
+  {
+    "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+    "name": "native_functions.yaml",
+    "url": "https://github.com/pytorch/pytorch/blob/4f8e8059e7f12c689ccad49d00b77f9286539c86/aten/src/ATen/native/native_functions.yaml",
+    "blob": "9713f5c5999ec63ca4664bb02efd0a000d7013cb",
+    "file": "5_9713f5c5999ec63ca4664bb02efd0a000d7013cb_native_functions.yaml"
+  },
+  {
+    "ref": "815f7902dcb796702cbcdc3aa115353aaee3eb98",
+    "name": "SoftMax.cu",
+    "url": "https://github.com/pytorch/pytorch/blob/815f7902dcb796702cbcdc3aa115353aaee3eb98/aten/src/ATen/native/cuda/SoftMax.cu",
+    "blob": "57ac123b93ad865cf0c402822463aaba37153628",
+    "file": "0_57ac123b93ad865cf0c402822463aaba37153628_SoftMax.cu"
+  },
+  {
+    "ref": "815f7902dcb796702cbcdc3aa115353aaee3eb98",
+    "name": "AccumulateType.h",
+    "url": "https://github.com/pytorch/pytorch/blob/815f7902dcb796702cbcdc3aa115353aaee3eb98/aten/src/ATen/AccumulateType.h",
+    "blob": "5f571a3e55c3248354b157fd490251b38ffda0c8",
+    "file": "1_5f571a3e55c3248354b157fd490251b38ffda0c8_AccumulateType.h"
+  },
+  {
+    "ref": "815f7902dcb796702cbcdc3aa115353aaee3eb98",
+    "name": "PersistentSoftmax.cuh",
+    "url": "https://github.com/pytorch/pytorch/blob/815f7902dcb796702cbcdc3aa115353aaee3eb98/aten/src/ATen/native/cuda/PersistentSoftmax.cuh",
+    "blob": "789519f0dc865403dad0eebfd7073b22f7fb56de",
+    "file": "2_789519f0dc865403dad0eebfd7073b22f7fb56de_PersistentSoftmax.cuh"
+  },
+  {
+    "ref": "815f7902dcb796702cbcdc3aa115353aaee3eb98",
+    "name": "Reduce.cuh",
+    "url": "https://github.com/pytorch/pytorch/blob/815f7902dcb796702cbcdc3aa115353aaee3eb98/aten/src/ATen/native/cuda/Reduce.cuh",
+    "blob": "61220e7d8e45e6b920b623775bce558d5867b09c",
+    "file": "3_61220e7d8e45e6b920b623775bce558d5867b09c_Reduce.cuh"
+  },
+  {
+    "ref": "815f7902dcb796702cbcdc3aa115353aaee3eb98",
+    "name": "test_nn.py",
+    "url": "https://github.com/pytorch/pytorch/blob/815f7902dcb796702cbcdc3aa115353aaee3eb98/test/test_nn.py",
+    "blob": "4cc565da0cc4cbcf6c717a2a791e4bb66c80fb65",
+    "file": "4_4cc565da0cc4cbcf6c717a2a791e4bb66c80fb65_test_nn.py"
+  },
+  {
+    "ref": "815f7902dcb796702cbcdc3aa115353aaee3eb98",
+    "name": "native_functions.yaml",
+    "url": "https://github.com/pytorch/pytorch/blob/815f7902dcb796702cbcdc3aa115353aaee3eb98/aten/src/ATen/native/native_functions.yaml",
+    "blob": "9713f5c5999ec63ca4664bb02efd0a000d7013cb",
+    "file": "5_9713f5c5999ec63ca4664bb02efd0a000d7013cb_native_functions.yaml"
+  },
+  {
+    "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+    "name": "SoftMax.cu",
+    "url": "https://github.com/pytorch/pytorch/blob/3d3aa833db84eed6b7f5595cb5f162c2f78300a4/aten/src/ATen/native/cuda/SoftMax.cu",
+    "blob": "f27d76256cdb3f5cc223fcebfc44370ed7371785",
+    "file": "0_f27d76256cdb3f5cc223fcebfc44370ed7371785_SoftMax.cu"
+  },
+  {
+    "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+    "name": "AccumulateType.h",
+    "url": "https://github.com/pytorch/pytorch/blob/3d3aa833db84eed6b7f5595cb5f162c2f78300a4/aten/src/ATen/AccumulateType.h",
+    "blob": "0829853a97979075e3b83d8c917ad7289ddb0e1d",
+    "file": "1_0829853a97979075e3b83d8c917ad7289ddb0e1d_AccumulateType.h"
+  },
+  {
+    "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+    "name": "PersistentSoftmax.cuh",
+    "url": "https://github.com/pytorch/pytorch/blob/3d3aa833db84eed6b7f5595cb5f162c2f78300a4/aten/src/ATen/native/cuda/PersistentSoftmax.cuh",
+    "blob": "f0871fa0ead6fd19f31b45623864393741080b3e",
+    "file": "2_f0871fa0ead6fd19f31b45623864393741080b3e_PersistentSoftmax.cuh"
+  },
+  {
+    "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+    "name": "Reduce.cuh",
+    "url": "https://github.com/pytorch/pytorch/blob/3d3aa833db84eed6b7f5595cb5f162c2f78300a4/aten/src/ATen/native/cuda/Reduce.cuh",
+    "blob": "91cd5a2a099384a59333cd0811354c8cceb928e0",
+    "file": "3_91cd5a2a099384a59333cd0811354c8cceb928e0_Reduce.cuh"
+  },
+  {
+    "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+    "name": "test_nn.py",
+    "url": "https://github.com/pytorch/pytorch/blob/3d3aa833db84eed6b7f5595cb5f162c2f78300a4/test/test_nn.py",
+    "blob": "45df16ca6f4081f1c25078e830d0dad23206eddb",
+    "file": "4_45df16ca6f4081f1c25078e830d0dad23206eddb_test_nn.py"
+  },
+  {
+    "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+    "name": "native_functions.yaml",
+    "url": "https://github.com/pytorch/pytorch/blob/3d3aa833db84eed6b7f5595cb5f162c2f78300a4/aten/src/ATen/native/native_functions.yaml",
+    "blob": "db737962fd7bc22cd6e002d4f82128def325f0ca",
+    "file": "5_db737962fd7bc22cd6e002d4f82128def325f0ca_native_functions.yaml"
+  }
+]

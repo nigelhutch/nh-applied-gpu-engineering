@@ -1,0 +1,3826 @@
+{
+  "scope": "Static independent source model, not CMake/native/runtime execution",
+  "original_total_including_private_baseline_checks": 240,
+  "public_checks": [
+    {
+      "name": "byte/blob base/BUILD_TOPOLOGY.toml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership base/BUILD_TOPOLOGY.toml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob base/third-party/host-blas/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership base/third-party/host-blas/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob base/third-party/host-blas/artifact-host-OpenBLAS.toml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership base/third-party/host-blas/artifact-host-OpenBLAS.toml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob base/third-party/host-blas/cblas-config.cmake.in",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership base/third-party/host-blas/cblas-config.cmake.in",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob base/third-party/SuiteSparse/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership base/third-party/SuiteSparse/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob base/third-party/SuiteSparse/artifact-host-suite-sparse.toml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership base/third-party/SuiteSparse/artifact-host-suite-sparse.toml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob base/third-party/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership base/third-party/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob base/compiler/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership base/compiler/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob base/base/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership base/base/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob base/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership base/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob base/build_tools/_therock_utils/build_topology.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership base/build_tools/_therock_utils/build_topology.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob base/build_tools/configure_stage.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership base/build_tools/configure_stage.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob base/cmake/therock_subproject.cmake",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership base/cmake/therock_subproject.cmake",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob base/cmake/therock_subproject_utils.cmake",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership base/cmake/therock_subproject_utils.cmake",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob base/test_tools/therock_consumer_graph.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership base/test_tools/therock_consumer_graph.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob head/BUILD_TOPOLOGY.toml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership head/BUILD_TOPOLOGY.toml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob head/third-party/host-blas/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership head/third-party/host-blas/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob head/third-party/host-blas/artifact-host-OpenBLAS.toml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership head/third-party/host-blas/artifact-host-OpenBLAS.toml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob head/third-party/host-blas/cblas-config.cmake.in",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership head/third-party/host-blas/cblas-config.cmake.in",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob head/third-party/SuiteSparse/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership head/third-party/SuiteSparse/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob head/third-party/SuiteSparse/artifact-host-suite-sparse.toml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership head/third-party/SuiteSparse/artifact-host-suite-sparse.toml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob head/third-party/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership head/third-party/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob head/compiler/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership head/compiler/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob head/base/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership head/base/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob head/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership head/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob head/build_tools/_therock_utils/build_topology.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership head/build_tools/_therock_utils/build_topology.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob head/build_tools/configure_stage.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership head/build_tools/configure_stage.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob head/cmake/therock_subproject.cmake",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership head/cmake/therock_subproject.cmake",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob head/cmake/therock_subproject_utils.cmake",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership head/cmake/therock_subproject_utils.cmake",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob head/test_tools/therock_consumer_graph.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership head/test_tools/therock_consumer_graph.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob main/BUILD_TOPOLOGY.toml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership main/BUILD_TOPOLOGY.toml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob main/third-party/host-blas/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership main/third-party/host-blas/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob main/third-party/host-blas/artifact-host-OpenBLAS.toml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership main/third-party/host-blas/artifact-host-OpenBLAS.toml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob main/third-party/host-blas/cblas-config.cmake.in",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership main/third-party/host-blas/cblas-config.cmake.in",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob main/third-party/SuiteSparse/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership main/third-party/SuiteSparse/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob main/third-party/SuiteSparse/artifact-host-suite-sparse.toml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership main/third-party/SuiteSparse/artifact-host-suite-sparse.toml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob main/third-party/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership main/third-party/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob main/compiler/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership main/compiler/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob main/base/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership main/base/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob main/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership main/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob main/build_tools/_therock_utils/build_topology.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership main/build_tools/_therock_utils/build_topology.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob main/build_tools/configure_stage.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership main/build_tools/configure_stage.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob main/cmake/therock_subproject.cmake",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership main/cmake/therock_subproject.cmake",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob main/cmake/therock_subproject_utils.cmake",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership main/cmake/therock_subproject_utils.cmake",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob main/test_tools/therock_consumer_graph.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership main/test_tools/therock_consumer_graph.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob head/build_tools/topology_to_cmake.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership head/build_tools/topology_to_cmake.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob head/cmake/therock_features.cmake",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership head/cmake/therock_features.cmake",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob head/compiler/artifact-amd-llvm.toml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership head/compiler/artifact-amd-llvm.toml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob head/build_tools/build_python_packages.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership head/build_tools/build_python_packages.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob openblas/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership openblas/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob openblas/cmake/OpenBLASConfig.cmake.in",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership openblas/cmake/OpenBLASConfig.cmake.in",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob openblas/cmake/export.cmake",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership openblas/cmake/export.cmake",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob openblas/ctest/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership openblas/ctest/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte/blob openblas/utest/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tree membership openblas/utest/CMakeLists.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "same implementation base/build_tools/topology_to_cmake.py",
+      "passed": true,
+      "detail": "d9e13a10789827796a8629592367d92100fa22de"
+    },
+    {
+      "name": "same implementation main/build_tools/topology_to_cmake.py",
+      "passed": true,
+      "detail": "d9e13a10789827796a8629592367d92100fa22de"
+    },
+    {
+      "name": "same implementation base/cmake/therock_features.cmake",
+      "passed": true,
+      "detail": "5be85e35aec2c68a9060f495da2ccbf73e6e677f"
+    },
+    {
+      "name": "same implementation main/cmake/therock_features.cmake",
+      "passed": true,
+      "detail": "5be85e35aec2c68a9060f495da2ccbf73e6e677f"
+    },
+    {
+      "name": "same implementation base/compiler/artifact-amd-llvm.toml",
+      "passed": true,
+      "detail": "678e95757f22d6921933c19298531e78861fe0b4"
+    },
+    {
+      "name": "same implementation main/compiler/artifact-amd-llvm.toml",
+      "passed": true,
+      "detail": "678e95757f22d6921933c19298531e78861fe0b4"
+    },
+    {
+      "name": "same implementation base/build_tools/build_python_packages.py",
+      "passed": true,
+      "detail": "7de7ea38455e5083eaa4c5ac775b52453f56e417"
+    },
+    {
+      "name": "same implementation main/build_tools/build_python_packages.py",
+      "passed": true,
+      "detail": "7de7ea38455e5083eaa4c5ac775b52453f56e417"
+    },
+    {
+      "name": "closure cross-check base/linux/off",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected base/linux/off",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "closure cross-check base/linux/blas",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected base/linux/blas",
+      "passed": true,
+      "detail": [
+        "host-blas"
+      ]
+    },
+    {
+      "name": "closure cross-check base/linux/pair",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected base/linux/pair",
+      "passed": true,
+      "detail": [
+        "host-blas",
+        "host-suite-sparse"
+      ]
+    },
+    {
+      "name": "closure cross-check base/linux/blas+base",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected base/linux/blas+base",
+      "passed": true,
+      "detail": [
+        "base",
+        "host-blas"
+      ]
+    },
+    {
+      "name": "closure cross-check base/linux/blas+compiler+base",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected base/linux/blas+compiler+base",
+      "passed": true,
+      "detail": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ]
+    },
+    {
+      "name": "closure cross-check base/linux/stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected base/linux/stage",
+      "passed": true,
+      "detail": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "host-suite-sparse",
+        "sysdeps"
+      ]
+    },
+    {
+      "name": "closure cross-check base/windows/off",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected base/windows/off",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "closure cross-check base/windows/blas",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected base/windows/blas",
+      "passed": true,
+      "detail": [
+        "host-blas"
+      ]
+    },
+    {
+      "name": "closure cross-check base/windows/pair",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected base/windows/pair",
+      "passed": true,
+      "detail": [
+        "host-blas"
+      ]
+    },
+    {
+      "name": "closure cross-check base/windows/blas+base",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected base/windows/blas+base",
+      "passed": true,
+      "detail": [
+        "base",
+        "host-blas"
+      ]
+    },
+    {
+      "name": "closure cross-check base/windows/blas+compiler+base",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected base/windows/blas+compiler+base",
+      "passed": true,
+      "detail": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ]
+    },
+    {
+      "name": "closure cross-check base/windows/stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected base/windows/stage",
+      "passed": true,
+      "detail": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ]
+    },
+    {
+      "name": "closure cross-check head/linux/off",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected head/linux/off",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "closure cross-check head/linux/blas",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected head/linux/blas",
+      "passed": true,
+      "detail": [
+        "amd-llvm",
+        "host-blas",
+        "sysdeps"
+      ]
+    },
+    {
+      "name": "closure cross-check head/linux/pair",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected head/linux/pair",
+      "passed": true,
+      "detail": [
+        "amd-llvm",
+        "host-blas",
+        "host-suite-sparse",
+        "sysdeps"
+      ]
+    },
+    {
+      "name": "closure cross-check head/linux/blas+base",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected head/linux/blas+base",
+      "passed": true,
+      "detail": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ]
+    },
+    {
+      "name": "closure cross-check head/linux/blas+compiler+base",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected head/linux/blas+compiler+base",
+      "passed": true,
+      "detail": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ]
+    },
+    {
+      "name": "closure cross-check head/linux/stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected head/linux/stage",
+      "passed": true,
+      "detail": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "host-suite-sparse",
+        "sysdeps"
+      ]
+    },
+    {
+      "name": "closure cross-check head/windows/off",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected head/windows/off",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "closure cross-check head/windows/blas",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected head/windows/blas",
+      "passed": true,
+      "detail": [
+        "amd-llvm",
+        "host-blas",
+        "sysdeps"
+      ]
+    },
+    {
+      "name": "closure cross-check head/windows/pair",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected head/windows/pair",
+      "passed": true,
+      "detail": [
+        "amd-llvm",
+        "host-blas",
+        "sysdeps"
+      ]
+    },
+    {
+      "name": "closure cross-check head/windows/blas+base",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected head/windows/blas+base",
+      "passed": true,
+      "detail": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ]
+    },
+    {
+      "name": "closure cross-check head/windows/blas+compiler+base",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected head/windows/blas+compiler+base",
+      "passed": true,
+      "detail": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ]
+    },
+    {
+      "name": "closure cross-check head/windows/stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected head/windows/stage",
+      "passed": true,
+      "detail": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ]
+    },
+    {
+      "name": "closure cross-check main/linux/off",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected main/linux/off",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "closure cross-check main/linux/blas",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected main/linux/blas",
+      "passed": true,
+      "detail": [
+        "host-blas"
+      ]
+    },
+    {
+      "name": "closure cross-check main/linux/pair",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected main/linux/pair",
+      "passed": true,
+      "detail": [
+        "host-blas",
+        "host-suite-sparse"
+      ]
+    },
+    {
+      "name": "closure cross-check main/linux/blas+base",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected main/linux/blas+base",
+      "passed": true,
+      "detail": [
+        "base",
+        "host-blas"
+      ]
+    },
+    {
+      "name": "closure cross-check main/linux/blas+compiler+base",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected main/linux/blas+compiler+base",
+      "passed": true,
+      "detail": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ]
+    },
+    {
+      "name": "closure cross-check main/linux/stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected main/linux/stage",
+      "passed": true,
+      "detail": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "host-suite-sparse",
+        "sysdeps"
+      ]
+    },
+    {
+      "name": "closure cross-check main/windows/off",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected main/windows/off",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "closure cross-check main/windows/blas",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected main/windows/blas",
+      "passed": true,
+      "detail": [
+        "host-blas"
+      ]
+    },
+    {
+      "name": "closure cross-check main/windows/pair",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected main/windows/pair",
+      "passed": true,
+      "detail": [
+        "host-blas"
+      ]
+    },
+    {
+      "name": "closure cross-check main/windows/blas+base",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected main/windows/blas+base",
+      "passed": true,
+      "detail": [
+        "base",
+        "host-blas"
+      ]
+    },
+    {
+      "name": "closure cross-check main/windows/blas+compiler+base",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected main/windows/blas+compiler+base",
+      "passed": true,
+      "detail": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ]
+    },
+    {
+      "name": "closure cross-check main/windows/stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "five-node expected main/windows/stage",
+      "passed": true,
+      "detail": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ]
+    },
+    {
+      "name": "base/main same relevant topology sysdeps",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base/main same relevant topology host-blas",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base/main same relevant topology base",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base/main same relevant topology host-suite-sparse",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base/main same relevant topology amd-llvm",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor build_tools/configure_stage.py features = get_artifact_features(",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor build_tools/configure_stage.py args.append(\"-DTHEROCK_ENABLE_ALL=OFF\")",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor build_tools/_therock_utils/build_topology.py artifact_deps=artifact_data.get(\"artifact_deps\", [])",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor build_tools/_therock_utils/build_topology.py features.add(self.get_artifact_feature_name(artifact))",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor build_tools/topology_to_cmake.py for dep_name in artifact.artifact_deps:",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor build_tools/topology_to_cmake.py REQUIRES {' '.join(requires)}",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor cmake/therock_features.cmake if(_system_lower IN_LIST THEROCK_PLATFORM_DISABLED_",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor cmake/therock_features.cmake  ON PARENT_SCOPE)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor CMakeLists.txt if(THEROCK_ENABLE_BASE)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor base/CMakeLists.txt therock_cmake_subproject_declare(rocm-cmake",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor compiler/CMakeLists.txt BUILD_DEPS\n      rocm-cmake",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor compiler/CMakeLists.txt Could not determine LLVM_HOST_TRIPLE",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor compiler/CMakeLists.txt \"lib/llvm/lib\"",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor third-party/CMakeLists.txt if(THEROCK_ENABLE_HOST_BLAS)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor cmake/therock_subproject.cmake _therock_assert_is_cmake_subproject(",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor cmake/therock_subproject.cmake set(_interface_link_dirs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor cmake/therock_subproject.cmake if(EXISTS \"",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor cmake/therock_subproject.cmake _therock_cmake_subproject_collect_runtime_deps",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor build_tools/build_python_packages.py \"host-blas\",",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor build_tools/build_python_packages.py \"amd-llvm\",",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor build_tools/build_python_packages.py llvm_lib.glob(\"*/libomp.so\")",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor third-party/host-blas/CMakeLists.txt if(NOT WIN32)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor third-party/host-blas/CMakeLists.txt set(_host_blas_compiler_toolchain COMPILER_TOOLCHAIN amd-llvm)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor third-party/host-blas/CMakeLists.txt set(_host_blas_runtime_deps RUNTIME_DEPS amd-llvm)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor third-party/host-blas/CMakeLists.txt set(_host_blas_rpath_dirs INSTALL_RPATH_DIRS \"lib/llvm/lib\")",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor third-party/host-blas/CMakeLists.txt set(_host_blas_openmp_cmake_args -DUSE_OPENMP=ON -DNOFORTRAN=1)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor third-party/host-blas/CMakeLists.txt -DINTERFACE64=1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor third-party/host-blas/CMakeLists.txt $<BUILD_INTERFACE:",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor third-party/host-blas/CMakeLists.txt -DBUILD_SHARED_LIBS=ON",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor third-party/host-blas/CMakeLists.txt set_target_properties(openblas_utest PROPERTIES EXCLUDE_FROM_ALL TRUE)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor third-party/host-blas/CMakeLists.txt 93a2969ea669278b463ce8c73e501ca804ed9f56",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source anchor third-party/host-blas/CMakeLists.txt SHA256=5e7bb74c0a2c83bc1e66cdaa7eb78da396a4baf6a2c8d1cd981ec03cf70f87c3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "LP64/ILP64 shared variable _host_blas_compiler_toolchain",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "LP64/ILP64 shared variable _host_blas_runtime_deps",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "LP64/ILP64 shared variable _host_blas_rpath_dirs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "LP64/ILP64 shared variable _host_blas_openmp_cmake_args",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OpenBLAS anchor if (NOT NO_CBLAS)\n  if (NOT ONLY_CBLAS)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OpenBLAS anchor if (BUILD_TESTING AND NOT BUILD_WITHOUT_LAPACK)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OpenBLAS anchor add_subdirectory(ctest)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OpenBLAS anchor add_subdirectory(utest)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OpenBLAS anchor _shared OpenMP::OpenMP_C)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OpenBLAS anchor install(EXPORT",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "OpenBLAS anchor if(MSVC AND BUILD_SHARED_LIBS)",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "rows": [
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "off",
+      "explicit_features": [],
+      "projection": [],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "blas",
+      "explicit_features": [
+        "HOST_BLAS"
+      ],
+      "projection": [
+        "host-blas"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "pair",
+      "explicit_features": [
+        "HOST_BLAS",
+        "HOST_SUITE_SPARSE"
+      ],
+      "projection": [
+        "host-blas",
+        "host-suite-sparse"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "blas+base",
+      "explicit_features": [
+        "BASE",
+        "HOST_BLAS"
+      ],
+      "projection": [
+        "base",
+        "host-blas"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "blas+compiler+base",
+      "explicit_features": [
+        "BASE",
+        "COMPILER",
+        "HOST_BLAS"
+      ],
+      "projection": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "stage",
+      "explicit_features": [
+        "AQLPROFILE",
+        "BASE",
+        "COMPILER",
+        "CORE_AMDSMI",
+        "CORE_HIPINFO",
+        "CORE_HRR",
+        "CORE_KFDTESTS",
+        "CORE_RUNTIME",
+        "ELFIO",
+        "FFTW3",
+        "FLATBUFFERS",
+        "FMT",
+        "GRPC",
+        "HIPIFY",
+        "HIP_RUNTIME",
+        "HOST_BLAS",
+        "HOST_SUITE_SPARSE",
+        "KPACK",
+        "NLOHMANN_JSON",
+        "OCL_ICD",
+        "OCL_RUNTIME",
+        "OPENMPI",
+        "PROFILER_HUB",
+        "ROCPROFV3",
+        "SPDLOG",
+        "SYSDEPS",
+        "SYSDEPS_EXPAT",
+        "SYSDEPS_GMP",
+        "SYSDEPS_HWLOC",
+        "SYSDEPS_LIBMNL",
+        "SYSDEPS_LIBNL",
+        "SYSDEPS_LIBPCIACCESS",
+        "SYSDEPS_LIBXML2",
+        "SYSDEPS_LTTNG_TOOLS",
+        "SYSDEPS_LTTNG_UST",
+        "SYSDEPS_MPFR",
+        "SYSDEPS_NCURSES",
+        "SYSDEPS_POPT",
+        "SYSDEPS_USERSPACE_RCU",
+        "SYSDEPS_UTIL_LINUX",
+        "TRACELOGGING"
+      ],
+      "projection": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "host-suite-sparse",
+        "sysdeps"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "off",
+      "explicit_features": [],
+      "projection": [],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "blas",
+      "explicit_features": [
+        "HOST_BLAS"
+      ],
+      "projection": [
+        "host-blas"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "pair",
+      "explicit_features": [
+        "HOST_BLAS"
+      ],
+      "projection": [
+        "host-blas"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "blas+base",
+      "explicit_features": [
+        "BASE",
+        "HOST_BLAS"
+      ],
+      "projection": [
+        "base",
+        "host-blas"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "blas+compiler+base",
+      "explicit_features": [
+        "BASE",
+        "COMPILER",
+        "HOST_BLAS"
+      ],
+      "projection": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "stage",
+      "explicit_features": [
+        "BASE",
+        "COMPILER",
+        "CORE_HIPINFO",
+        "FFTW3",
+        "FLATBUFFERS",
+        "FMT",
+        "GRPC",
+        "HIPIFY",
+        "HIP_RUNTIME",
+        "HOST_BLAS",
+        "KPACK",
+        "NLOHMANN_JSON",
+        "OCL_ICD",
+        "OCL_RUNTIME",
+        "OPENMPI",
+        "SPDLOG",
+        "SYSDEPS"
+      ],
+      "projection": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "off",
+      "explicit_features": [],
+      "projection": [],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "blas",
+      "explicit_features": [
+        "HOST_BLAS"
+      ],
+      "projection": [
+        "amd-llvm",
+        "host-blas",
+        "sysdeps"
+      ],
+      "compiler_without_base": true
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "pair",
+      "explicit_features": [
+        "HOST_BLAS",
+        "HOST_SUITE_SPARSE"
+      ],
+      "projection": [
+        "amd-llvm",
+        "host-blas",
+        "host-suite-sparse",
+        "sysdeps"
+      ],
+      "compiler_without_base": true
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "blas+base",
+      "explicit_features": [
+        "BASE",
+        "HOST_BLAS"
+      ],
+      "projection": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "blas+compiler+base",
+      "explicit_features": [
+        "BASE",
+        "COMPILER",
+        "HOST_BLAS"
+      ],
+      "projection": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "stage",
+      "explicit_features": [
+        "AQLPROFILE",
+        "BASE",
+        "COMPILER",
+        "CORE_AMDSMI",
+        "CORE_HIPINFO",
+        "CORE_HRR",
+        "CORE_KFDTESTS",
+        "CORE_RUNTIME",
+        "ELFIO",
+        "FFTW3",
+        "FLATBUFFERS",
+        "FMT",
+        "GRPC",
+        "HIPIFY",
+        "HIP_RUNTIME",
+        "HOST_BLAS",
+        "HOST_SUITE_SPARSE",
+        "KPACK",
+        "NLOHMANN_JSON",
+        "OCL_ICD",
+        "OCL_RUNTIME",
+        "OPENMPI",
+        "PROFILER_HUB",
+        "ROCPROFV3",
+        "SPDLOG",
+        "SYSDEPS",
+        "SYSDEPS_EXPAT",
+        "SYSDEPS_GMP",
+        "SYSDEPS_HWLOC",
+        "SYSDEPS_LIBMNL",
+        "SYSDEPS_LIBNL",
+        "SYSDEPS_LIBPCIACCESS",
+        "SYSDEPS_LIBXML2",
+        "SYSDEPS_LTTNG_TOOLS",
+        "SYSDEPS_LTTNG_UST",
+        "SYSDEPS_MPFR",
+        "SYSDEPS_NCURSES",
+        "SYSDEPS_POPT",
+        "SYSDEPS_USERSPACE_RCU",
+        "SYSDEPS_UTIL_LINUX",
+        "TRACELOGGING"
+      ],
+      "projection": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "host-suite-sparse",
+        "sysdeps"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "off",
+      "explicit_features": [],
+      "projection": [],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "blas",
+      "explicit_features": [
+        "HOST_BLAS"
+      ],
+      "projection": [
+        "amd-llvm",
+        "host-blas",
+        "sysdeps"
+      ],
+      "compiler_without_base": true
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "pair",
+      "explicit_features": [
+        "HOST_BLAS"
+      ],
+      "projection": [
+        "amd-llvm",
+        "host-blas",
+        "sysdeps"
+      ],
+      "compiler_without_base": true
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "blas+base",
+      "explicit_features": [
+        "BASE",
+        "HOST_BLAS"
+      ],
+      "projection": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "blas+compiler+base",
+      "explicit_features": [
+        "BASE",
+        "COMPILER",
+        "HOST_BLAS"
+      ],
+      "projection": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "stage",
+      "explicit_features": [
+        "BASE",
+        "COMPILER",
+        "CORE_HIPINFO",
+        "FFTW3",
+        "FLATBUFFERS",
+        "FMT",
+        "GRPC",
+        "HIPIFY",
+        "HIP_RUNTIME",
+        "HOST_BLAS",
+        "KPACK",
+        "NLOHMANN_JSON",
+        "OCL_ICD",
+        "OCL_RUNTIME",
+        "OPENMPI",
+        "SPDLOG",
+        "SYSDEPS"
+      ],
+      "projection": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "off",
+      "explicit_features": [],
+      "projection": [],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "blas",
+      "explicit_features": [
+        "HOST_BLAS"
+      ],
+      "projection": [
+        "host-blas"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "pair",
+      "explicit_features": [
+        "HOST_BLAS",
+        "HOST_SUITE_SPARSE"
+      ],
+      "projection": [
+        "host-blas",
+        "host-suite-sparse"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "blas+base",
+      "explicit_features": [
+        "BASE",
+        "HOST_BLAS"
+      ],
+      "projection": [
+        "base",
+        "host-blas"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "blas+compiler+base",
+      "explicit_features": [
+        "BASE",
+        "COMPILER",
+        "HOST_BLAS"
+      ],
+      "projection": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "stage",
+      "explicit_features": [
+        "AQLPROFILE",
+        "BASE",
+        "COMPILER",
+        "CORE_AMDSMI",
+        "CORE_HIPINFO",
+        "CORE_HRR",
+        "CORE_KFDTESTS",
+        "CORE_RUNTIME",
+        "ELFIO",
+        "FFTW3",
+        "FLATBUFFERS",
+        "FMT",
+        "GRPC",
+        "HIPIFY",
+        "HIP_RUNTIME",
+        "HOST_BLAS",
+        "HOST_SUITE_SPARSE",
+        "KPACK",
+        "NLOHMANN_JSON",
+        "OCL_ICD",
+        "OCL_RUNTIME",
+        "OPENMPI",
+        "PROFILER_HUB",
+        "ROCPROFV3",
+        "SPDLOG",
+        "SYSDEPS",
+        "SYSDEPS_EXPAT",
+        "SYSDEPS_GMP",
+        "SYSDEPS_HWLOC",
+        "SYSDEPS_LIBMNL",
+        "SYSDEPS_LIBNL",
+        "SYSDEPS_LIBPCIACCESS",
+        "SYSDEPS_LIBXML2",
+        "SYSDEPS_LTTNG_TOOLS",
+        "SYSDEPS_LTTNG_UST",
+        "SYSDEPS_MPFR",
+        "SYSDEPS_NCURSES",
+        "SYSDEPS_POPT",
+        "SYSDEPS_USERSPACE_RCU",
+        "SYSDEPS_UTIL_LINUX",
+        "TRACELOGGING"
+      ],
+      "projection": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "host-suite-sparse",
+        "sysdeps"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "off",
+      "explicit_features": [],
+      "projection": [],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "blas",
+      "explicit_features": [
+        "HOST_BLAS"
+      ],
+      "projection": [
+        "host-blas"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "pair",
+      "explicit_features": [
+        "HOST_BLAS"
+      ],
+      "projection": [
+        "host-blas"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "blas+base",
+      "explicit_features": [
+        "BASE",
+        "HOST_BLAS"
+      ],
+      "projection": [
+        "base",
+        "host-blas"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "blas+compiler+base",
+      "explicit_features": [
+        "BASE",
+        "COMPILER",
+        "HOST_BLAS"
+      ],
+      "projection": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ],
+      "compiler_without_base": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "stage",
+      "explicit_features": [
+        "BASE",
+        "COMPILER",
+        "CORE_HIPINFO",
+        "FFTW3",
+        "FLATBUFFERS",
+        "FMT",
+        "GRPC",
+        "HIPIFY",
+        "HIP_RUNTIME",
+        "HOST_BLAS",
+        "KPACK",
+        "NLOHMANN_JSON",
+        "OCL_ICD",
+        "OCL_RUNTIME",
+        "OPENMPI",
+        "SPDLOG",
+        "SYSDEPS"
+      ],
+      "projection": [
+        "amd-llvm",
+        "base",
+        "host-blas",
+        "sysdeps"
+      ],
+      "compiler_without_base": false
+    }
+  ],
+  "test_gates": [
+    {
+      "build_testing": false,
+      "no_cblas": false,
+      "only_cblas": false,
+      "nofortran": false,
+      "ctest_utest_declared": true,
+      "lapack_tests": false
+    },
+    {
+      "build_testing": false,
+      "no_cblas": false,
+      "only_cblas": false,
+      "nofortran": true,
+      "ctest_utest_declared": true,
+      "lapack_tests": false
+    },
+    {
+      "build_testing": false,
+      "no_cblas": false,
+      "only_cblas": true,
+      "nofortran": false,
+      "ctest_utest_declared": false,
+      "lapack_tests": false
+    },
+    {
+      "build_testing": false,
+      "no_cblas": false,
+      "only_cblas": true,
+      "nofortran": true,
+      "ctest_utest_declared": false,
+      "lapack_tests": false
+    },
+    {
+      "build_testing": false,
+      "no_cblas": true,
+      "only_cblas": false,
+      "nofortran": false,
+      "ctest_utest_declared": false,
+      "lapack_tests": false
+    },
+    {
+      "build_testing": false,
+      "no_cblas": true,
+      "only_cblas": false,
+      "nofortran": true,
+      "ctest_utest_declared": false,
+      "lapack_tests": false
+    },
+    {
+      "build_testing": false,
+      "no_cblas": true,
+      "only_cblas": true,
+      "nofortran": false,
+      "ctest_utest_declared": false,
+      "lapack_tests": false
+    },
+    {
+      "build_testing": false,
+      "no_cblas": true,
+      "only_cblas": true,
+      "nofortran": true,
+      "ctest_utest_declared": false,
+      "lapack_tests": false
+    },
+    {
+      "build_testing": true,
+      "no_cblas": false,
+      "only_cblas": false,
+      "nofortran": false,
+      "ctest_utest_declared": true,
+      "lapack_tests": true
+    },
+    {
+      "build_testing": true,
+      "no_cblas": false,
+      "only_cblas": false,
+      "nofortran": true,
+      "ctest_utest_declared": true,
+      "lapack_tests": false
+    },
+    {
+      "build_testing": true,
+      "no_cblas": false,
+      "only_cblas": true,
+      "nofortran": false,
+      "ctest_utest_declared": false,
+      "lapack_tests": true
+    },
+    {
+      "build_testing": true,
+      "no_cblas": false,
+      "only_cblas": true,
+      "nofortran": true,
+      "ctest_utest_declared": false,
+      "lapack_tests": false
+    },
+    {
+      "build_testing": true,
+      "no_cblas": true,
+      "only_cblas": false,
+      "nofortran": false,
+      "ctest_utest_declared": false,
+      "lapack_tests": true
+    },
+    {
+      "build_testing": true,
+      "no_cblas": true,
+      "only_cblas": false,
+      "nofortran": true,
+      "ctest_utest_declared": false,
+      "lapack_tests": false
+    },
+    {
+      "build_testing": true,
+      "no_cblas": true,
+      "only_cblas": true,
+      "nofortran": false,
+      "ctest_utest_declared": false,
+      "lapack_tests": true
+    },
+    {
+      "build_testing": true,
+      "no_cblas": true,
+      "only_cblas": true,
+      "nofortran": true,
+      "ctest_utest_declared": false,
+      "lapack_tests": false
+    }
+  ],
+  "availability_controls": [
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "off",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "off",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "off",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "off",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "blas",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "blas",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "blas",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "blas",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "pair",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "pair",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "pair",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "pair",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "blas+base",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "blas+base",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "blas+base",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "blas+base",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "blas+compiler+base",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "blas+compiler+base",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "blas+compiler+base",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "blas+compiler+base",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "stage",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "stage",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "stage",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "base",
+      "platform": "linux",
+      "selection": "stage",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "off",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "off",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "off",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "off",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "blas",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "blas",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "blas",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "blas",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "pair",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "pair",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "pair",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "pair",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "blas+base",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "blas+base",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "blas+base",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "blas+base",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "blas+compiler+base",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "blas+compiler+base",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "blas+compiler+base",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "blas+compiler+base",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "stage",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "stage",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "stage",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "base",
+      "platform": "windows",
+      "selection": "stage",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "off",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "off",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "off",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "off",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "blas",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": true,
+      "missing_base_declaration": true,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "blas",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": true,
+      "missing_base_declaration": true,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "blas",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": true,
+      "missing_base_declaration": true,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "blas",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": true,
+      "missing_base_declaration": true,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "pair",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": true,
+      "missing_base_declaration": true,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "pair",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": true,
+      "missing_base_declaration": true,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "pair",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": true,
+      "missing_base_declaration": true,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "pair",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": true,
+      "missing_base_declaration": true,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "blas+base",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": true,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "blas+base",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": true,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "blas+base",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": true,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "blas+base",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": true,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "blas+compiler+base",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": true,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "blas+compiler+base",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": true,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "blas+compiler+base",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": true,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "blas+compiler+base",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": true,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "stage",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": true,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "stage",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": true,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "stage",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": true,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "head",
+      "platform": "linux",
+      "selection": "stage",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": true,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "off",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "off",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "off",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "off",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "blas",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": true,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "blas",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": true,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "blas",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": true,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "blas",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": true,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "pair",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": true,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "pair",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": true,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "pair",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": true,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "pair",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": true,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "blas+base",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "blas+base",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "blas+base",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "blas+base",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "blas+compiler+base",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "blas+compiler+base",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "blas+compiler+base",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "blas+compiler+base",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "stage",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "stage",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "stage",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "head",
+      "platform": "windows",
+      "selection": "stage",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "off",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "off",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "off",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "off",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "blas",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "blas",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "blas",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "blas",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "pair",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "pair",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "pair",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "pair",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "blas+base",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "blas+base",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "blas+base",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "blas+base",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "blas+compiler+base",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "blas+compiler+base",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "blas+compiler+base",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "blas+compiler+base",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "stage",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "stage",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "stage",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "main",
+      "platform": "linux",
+      "selection": "stage",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "off",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "off",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "off",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "off",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "blas",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "blas",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "blas",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "blas",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "pair",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "pair",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "pair",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "pair",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": false,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "blas+base",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "blas+base",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "blas+base",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": false,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "blas+base",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": false,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "blas+compiler+base",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "blas+compiler+base",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "blas+compiler+base",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "blas+compiler+base",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "stage",
+      "prebuilt": false,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "stage",
+      "prebuilt": false,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "stage",
+      "prebuilt": true,
+      "compiler_input_present": false,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": true
+    },
+    {
+      "rev": "main",
+      "platform": "windows",
+      "selection": "stage",
+      "prebuilt": true,
+      "compiler_input_present": true,
+      "compiler_enabled": true,
+      "base_enabled": true,
+      "host_blas_runtime_llvm": false,
+      "missing_base_declaration": false,
+      "compiler_input_needed": false
+    }
+  ],
+  "note": "Selected historical public-scope observations. Not a standalone recreation of the original model/private integrity checks."
+}

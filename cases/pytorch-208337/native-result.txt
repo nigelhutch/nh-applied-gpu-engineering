@@ -1,0 +1,27 @@
+n=1025 motif=0 baseline 4.8823997583264471e-07 sum 0 lost 0 denom-only 5.1066746522074501e-07 lost 0 numerator-only 2.2427477797187384e-08 lost 0 both 2.5242877101697721e-16 sum 2.2204460492503131e-16 lost 0 calls 2050,1025,1025,0
+n=1025 motif=1 baseline 1 sum 1.1102230246251565e-16 lost 341 denom-only 1 lost 341 numerator-only 2.2489758709853163e-08 lost 0 both 1.9285249100729537e-16 sum 0 lost 0 calls 2050,1025,1025,0
+n=1025 motif=2 baseline 0 sum 0 lost 0 denom-only 0 lost 0 numerator-only 0 lost 0 both 0 sum 0 lost 0 calls 2050,1025,1025,0
+n=1026 motif=0 baseline 4.8817682697681157e-07 sum 0 lost 0 denom-only 5.1066746498424452e-07 lost 0 numerator-only 2.2490626674196942e-08 lost 0 both 1.2634296830222838e-16 sum 0 lost 0 calls 2052,1026,1026,0
+n=1026 motif=1 baseline 1 sum 1.1102230246251565e-16 lost 342 denom-only 1 lost 342 numerator-only 2.2489758709853163e-08 lost 0 both 1.9285249100729537e-16 sum 0 lost 0 calls 2052,1026,1026,0
+n=1026 motif=2 baseline 0 sum 0 lost 0 denom-only 0 lost 0 numerator-only 0 lost 0 both 0 sum 0 lost 0 calls 2052,1026,1026,0
+n=1536 motif=0 baseline 4.881776951199257e-07 sum 0 lost 0 denom-only 5.106674650826401e-07 lost 0 numerator-only 2.2489758448443152e-08 lost 0 both 0 sum 1.1102230246251565e-16 lost 0 calls 3072,1536,1536,0
+n=1536 motif=1 baseline 1 sum 1.1102230246251565e-16 lost 512 denom-only 1 lost 512 numerator-only 2.2489758630910394e-08 lost 0 both 2.1225694667376524e-16 sum 0 lost 0 calls 3072,1536,1536,0
+n=1536 motif=2 baseline 0 sum 0 lost 0 denom-only 0 lost 0 numerator-only 0 lost 0 both 0 sum 0 lost 0 calls 3072,1536,1536,0
+n=4096 motif=0 baseline 4.881776951199257e-07 sum 1.1102230246251565e-16 lost 0 denom-only 5.1066746501207548e-07 lost 0 numerator-only 2.2489758574308012e-08 lost 0 both 0 sum 1.1102230246251565e-16 lost 0 calls 8192,4096,4096,0
+n=4096 motif=1 baseline 1 sum 0 lost 1364 denom-only 1 lost 1364 numerator-only 2.2489758611048732e-08 lost 0 both 1.882643607839079e-16 sum 0 lost 0 calls 8192,4096,4096,0
+n=4096 motif=2 baseline 0 sum 0 lost 0 denom-only 0 lost 0 numerator-only 0 lost 0 both 0 sum 0 lost 0 calls 8192,4096,4096,0
+n=4097 motif=0 baseline 4.881932976799922e-07 sum 0 lost 0 denom-only 5.1066746508423814e-07 lost 0 numerator-only 2.2474155905633065e-08 lost 0 both 1.2595224228910711e-16 sum 0 lost 0 calls 8194,4097,4097,0
+n=4097 motif=1 baseline 1 sum 0 lost 1365 denom-only 1 lost 1365 numerator-only 2.2489758611048732e-08 lost 0 both 1.882643607839079e-16 sum 0 lost 0 calls 8194,4097,4097,0
+n=4097 motif=2 baseline 0 sum 0 lost 0 denom-only 0 lost 0 numerator-only 0 lost 0 both 0 sum 0 lost 0 calls 8194,4097,4097,0
+n=16384 motif=0 baseline 4.881776951199257e-07 sum 1.1102230246251565e-16 lost 0 denom-only 5.1066746515320483e-07 lost 0 numerator-only 2.2489758574308012e-08 lost 0 both 2.1225694667376524e-16 sum 0 lost 0 calls 32768,16384,16384,0
+n=16384 motif=1 baseline 1 sum 1.1102230246251565e-16 lost 5460 denom-only 1 lost 5460 numerator-only 2.248975845715289e-08 lost 0 both 0 sum 1.1102230246251565e-16 lost 0 calls 32768,16384,16384,0
+n=16384 motif=2 baseline 0 sum 0 lost 0 denom-only 0 lost 0 numerator-only 0 lost 0 both 0 sum 0 lost 0 calls 32768,16384,16384,0
+n=131072 motif=0 baseline 4.881776951199257e-07 sum 1.1102230246251565e-16 lost 0 denom-only 5.1066746529433418e-07 lost 0 numerator-only 2.2489758574308012e-08 lost 0 both 3.1233984909149921e-16 sum 2.2204460492503131e-16 lost 0 calls 262144,131072,131072,0
+n=131072 motif=1 baseline 1 sum 4.4408920985006262e-16 lost 43690 denom-only 1 lost 43690 numerator-only 2.2489768594572478e-08 lost 0 both 4.5365679128283096e-16 sum 3.3306690738754696e-16 lost 0 calls 262144,131072,131072,0
+n=131072 motif=2 baseline 0 sum 0 lost 0 denom-only 0 lost 0 numerator-only 0 lost 0 both 0 sum 0 lost 0 calls 262144,131072,131072,0
+low FP32 sum 1.00283957 1.00283957 out 0.0346390232 0.0346390232 calls 4
+low Half stand-in sum 1.00283957 1.00283957 out 0.0346390232 0.0346390232 calls 4
+low BF16 stand-in sum 1.00283957 1.00283957 out 0.0346390232 0.0346390232 calls 4
+low Half to float stand-in sum 1.00283957 1.00283957 out 0.0346390232 0.0346390232 calls 4
+low BF16 to float stand-in sum 1.00283957 1.00283957 out 0.0346390232 0.0346390232 calls 4
+TOTAL checks PASS=159 FAIL=0

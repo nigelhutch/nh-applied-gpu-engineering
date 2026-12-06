@@ -1,0 +1,22 @@
+{
+  "head": "f4be8aba91e189ce7d1455bce85aeff0efaad1d9",
+  "base": "4bd97af38699e2dfe97821dded1c3eb8085ffbcb",
+  "openblas": "93a2969ea669278b463ce8c73e501ca804ed9f56",
+  "cblas_template": {
+    "repo": "ROCm/TheRock",
+    "ref": "f4be8aba91e189ce7d1455bce85aeff0efaad1d9",
+    "paths": [
+      "third-party/host-blas/cblas-config.cmake.in"
+    ],
+    "blob": "954cbddb17b1596e74060b72a01eb466333c76d5",
+    "sha256": "3d2e46a927a88bcda9fddc6bcdbf3db5ffde3b657e109e95504eb15f35103b5e"
+  },
+  "feature_function_blob": "5be85e35aec2c68a9060f495da2ccbf73e6e677f",
+  "wrapping_loop_source": "third-party/host-blas/CMakeLists.txt",
+  "historical_driver_sha256": "b0ffb7ec259a0e16d8143b1b6f4b2de1905e1d3c95b05768736c9129b4394756",
+  "public_driver_sha256": "7784e89799ec3cf60c157e05975cb84bb69bd2f2e32ab64b9a4f6adfbdc5a41c",
+  "historical_export_result_sha256": "a56993887946503cad5212770c02e2aae498d7ad044ead7801ff71b878ca018c",
+  "historical_static_result_sha256": "52cb9ef95195ec35fa9021731d497e67d35d36ad81ec1307ae61713965707d07",
+  "historical_candidate_topology_sha256": "5605fed348c276942a9ff3b9267b79ad6db7be67581bd1be5001132042d70be0",
+  "historical_model_result_sha256": "38e71981f64313de6e7fc2f1fa52b7b7f03383b0fe1393bf2fb05b40f54da9bd"
+}

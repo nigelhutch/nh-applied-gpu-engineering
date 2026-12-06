@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETED_SUCCESS",
+  "exit_code": 0,
+  "job_final": {
+    "active": 0,
+    "total": 1,
+    "terminated": 0
+  },
+  "inputs_unchanged": true,
+  "timed_out": false,
+  "outputs": {
+    "result.txt": {
+      "kind": "file",
+      "sha256": "3057733fd1d6b5dbfd613112d0914d2125e206a72361c3f5c7959989969f9a05",
+      "bytes": 4272
+    }
+  }
+}

@@ -1,0 +1,12 @@
+producer_wrapped: expected=success, observed=0
+install_wrapped: expected=success, observed=0
+export wrapped OpenBLAS: PASS build and install dependency inspection
+export wrapped OpenBLAS64: PASS build and install dependency inspection
+consumer_wrapped_ON: expected=success, observed=0
+consumer_wrapped_OFF: expected=success, observed=0
+producer_raw: expected=success, observed=0
+install_raw: expected=success, observed=0
+export raw OpenBLAS: PASS build and install dependency inspection
+export raw OpenBLAS64: PASS build and install dependency inspection
+consumer_raw_ON: expected=success, observed=0
+consumer_raw_OFF: expected=missing, observed=1

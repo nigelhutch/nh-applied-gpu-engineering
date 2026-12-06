@@ -1,0 +1,2765 @@
+{
+  "scope": "Source-extracted exact pure functions with synthetic path/record data; independent stage closure, no upstream import or package/build/runtime/ELF replay. Candidate supported schema single edge model, not integrated TheRock repair.",
+  "passed": 217,
+  "total": 217,
+  "checks": [
+    {
+      "name": "classify lib/llvm/lib/libomp.so",
+      "observed": "lib",
+      "expected": "lib",
+      "pass_": true
+    },
+    {
+      "name": "core lib/llvm/lib/libomp.so",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "classify lib/llvm/lib/x86_64-unknown-linux-gnu/libomp.so",
+      "observed": "lib",
+      "expected": "lib",
+      "pass_": true
+    },
+    {
+      "name": "core lib/llvm/lib/x86_64-unknown-linux-gnu/libomp.so",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "classify lib/llvm/lib/x86_64-unknown-linux-gnu/libomp.so.5",
+      "observed": "lib",
+      "expected": "lib",
+      "pass_": true
+    },
+    {
+      "name": "core lib/llvm/lib/x86_64-unknown-linux-gnu/libomp.so.5",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "classify lib/llvm/lib/aarch64-unknown-linux-gnu/libomp.so",
+      "observed": "lib",
+      "expected": "lib",
+      "pass_": true
+    },
+    {
+      "name": "core lib/llvm/lib/aarch64-unknown-linux-gnu/libomp.so",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "classify lib/llvm/lib/x86_64-unknown-linux-gnu/libomp.a",
+      "observed": "dev",
+      "expected": "dev",
+      "pass_": true
+    },
+    {
+      "name": "core lib/llvm/lib/x86_64-unknown-linux-gnu/libomp.a",
+      "observed": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "name": "classify lib/llvm/lib/cmake/openmp/openmp-config.cmake",
+      "observed": "dev",
+      "expected": "dev",
+      "pass_": true
+    },
+    {
+      "name": "core lib/llvm/lib/cmake/openmp/openmp-config.cmake",
+      "observed": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "name": "classify lib/llvm/include/omp.h",
+      "observed": "dev",
+      "expected": "dev",
+      "pass_": true
+    },
+    {
+      "name": "core lib/llvm/include/omp.h",
+      "observed": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "name": "classify lib/llvm/bin/clang",
+      "observed": "run",
+      "expected": "run",
+      "pass_": true
+    },
+    {
+      "name": "core lib/llvm/bin/clang",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "classify lib/host-math/lib/librocm-openblas.so.0",
+      "observed": "lib",
+      "expected": "lib",
+      "pass_": true
+    },
+    {
+      "name": "core lib/host-math/lib/librocm-openblas.so.0",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "classify lib/host-math/lib/librocm-openblas.a",
+      "observed": "dev",
+      "expected": "dev",
+      "pass_": true
+    },
+    {
+      "name": "core lib/host-math/lib/librocm-openblas.a",
+      "observed": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "name": "classify lib/host-math/lib/cmake/OpenBLAS/cblas-config.cmake",
+      "observed": "dev",
+      "expected": "dev",
+      "pass_": true
+    },
+    {
+      "name": "core lib/host-math/lib/cmake/OpenBLAS/cblas-config.cmake",
+      "observed": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "name": "classify lib/host-math/lib/librocm-openblas64.so.0",
+      "observed": "lib",
+      "expected": "lib",
+      "pass_": true
+    },
+    {
+      "name": "core lib/host-math/lib/librocm-openblas64.so.0",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "classify lib/host-math/lib/librocm-openblas64.a",
+      "observed": "dev",
+      "expected": "dev",
+      "pass_": true
+    },
+    {
+      "name": "core lib/host-math/lib/librocm-openblas64.a",
+      "observed": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "name": "classify lib/host-math/lib/cmake/OpenBLAS64/cblas64-config.cmake",
+      "observed": "dev",
+      "expected": "dev",
+      "pass_": true
+    },
+    {
+      "name": "core lib/host-math/lib/cmake/OpenBLAS64/cblas64-config.cmake",
+      "observed": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "name": "core exact name/component amd-llvm/lib",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "core exact name/component amd-llvm/dev",
+      "observed": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "name": "core exact name/component amd-llvm/run",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "core exact name/component host-blas/dbg",
+      "observed": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "name": "core exact name/component host-blas/lib",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "core exact name/component host-suite-sparse/lib",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "core exact name/component host-blas64/lib",
+      "observed": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "name": "core exact name/component unknown/lib",
+      "observed": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "name": "triple unversioned",
+      "observed": "x86_64-unknown-linux-gnu",
+      "expected": "x86_64-unknown-linux-gnu",
+      "pass_": true
+    },
+    {
+      "name": "triple unversioned no subprocess fallback",
+      "observed": 0,
+      "expected": 0,
+      "pass_": true
+    },
+    {
+      "name": "triple versioned-only",
+      "observed": null,
+      "expected": null,
+      "pass_": true
+    },
+    {
+      "name": "triple versioned-only no subprocess fallback",
+      "observed": 0,
+      "expected": 0,
+      "pass_": true
+    },
+    {
+      "name": "triple flat-only",
+      "observed": null,
+      "expected": null,
+      "pass_": true
+    },
+    {
+      "name": "triple flat-only no subprocess fallback",
+      "observed": 0,
+      "expected": 0,
+      "pass_": true
+    },
+    {
+      "name": "triple wrong component",
+      "observed": null,
+      "expected": null,
+      "pass_": true
+    },
+    {
+      "name": "triple wrong component no subprocess fallback",
+      "observed": 0,
+      "expected": 0,
+      "pass_": true
+    },
+    {
+      "name": "triple wrong artifact",
+      "observed": null,
+      "expected": null,
+      "pass_": true
+    },
+    {
+      "name": "triple wrong artifact no subprocess fallback",
+      "observed": 0,
+      "expected": 0,
+      "pass_": true
+    },
+    {
+      "name": "triple multiple",
+      "observed": "aarch64-unknown-linux-gnu",
+      "expected": "aarch64-unknown-linux-gnu",
+      "pass_": true
+    },
+    {
+      "name": "triple multiple no subprocess fallback",
+      "observed": 0,
+      "expected": 0,
+      "pass_": true
+    },
+    {
+      "name": "source LLVM per-target",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "source LLVM runtime path",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "source both interfaces",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "source Linux only",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "source runtime dependency",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "source link inheritance",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "source rpath inheritance",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "source linker path",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "source OpenMP target",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "source LLVM install config",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "source patch unrelated",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "source patch unrelated linker",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "source wheel core per-target",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "source wheel libs per-target",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "LP/IL runtime declaration count",
+      "observed": 2,
+      "expected": 2,
+      "pass_": true
+    },
+    {
+      "name": "LP/IL rpath declaration count",
+      "observed": 2,
+      "expected": 2,
+      "pass_": true
+    },
+    {
+      "name": "SuiteSparse runtime host-blas mention",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "LP64 expected relative RPATH lib/llvm/lib",
+      "observed": "$ORIGIN/../../llvm/lib",
+      "expected": "$ORIGIN/../../llvm/lib",
+      "pass_": true
+    },
+    {
+      "name": "LP64 normalized closure lib/llvm/lib",
+      "observed": "lib/llvm/lib",
+      "expected": "lib/llvm/lib",
+      "pass_": true
+    },
+    {
+      "name": "LP64 expected relative RPATH lib/llvm/lib/x86_64-unknown-linux-gnu",
+      "observed": "$ORIGIN/../../llvm/lib/x86_64-unknown-linux-gnu",
+      "expected": "$ORIGIN/../../llvm/lib/x86_64-unknown-linux-gnu",
+      "pass_": true
+    },
+    {
+      "name": "LP64 normalized closure lib/llvm/lib/x86_64-unknown-linux-gnu",
+      "observed": "lib/llvm/lib/x86_64-unknown-linux-gnu",
+      "expected": "lib/llvm/lib/x86_64-unknown-linux-gnu",
+      "pass_": true
+    },
+    {
+      "name": "ILP64 expected relative RPATH lib/llvm/lib",
+      "observed": "$ORIGIN/../../llvm/lib",
+      "expected": "$ORIGIN/../../llvm/lib",
+      "pass_": true
+    },
+    {
+      "name": "ILP64 normalized closure lib/llvm/lib",
+      "observed": "lib/llvm/lib",
+      "expected": "lib/llvm/lib",
+      "pass_": true
+    },
+    {
+      "name": "ILP64 expected relative RPATH lib/llvm/lib/x86_64-unknown-linux-gnu",
+      "observed": "$ORIGIN/../../llvm/lib/x86_64-unknown-linux-gnu",
+      "expected": "$ORIGIN/../../llvm/lib/x86_64-unknown-linux-gnu",
+      "pass_": true
+    },
+    {
+      "name": "ILP64 normalized closure lib/llvm/lib/x86_64-unknown-linux-gnu",
+      "observed": "lib/llvm/lib/x86_64-unknown-linux-gnu",
+      "expected": "lib/llvm/lib/x86_64-unknown-linux-gnu",
+      "pass_": true
+    },
+    {
+      "name": "narrow candidate supported single existing artifact_deps edit",
+      "observed": [
+        "amd-llvm"
+      ],
+      "expected": [
+        "amd-llvm"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "bootstrap compiler stage produces base",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "compiler stage produces amd-llvm",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "candidate source stage includes base rocm-cmake",
+      "observed": true,
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "stage order preserved",
+      "observed": [
+        "compiler-runtime",
+        "emulation",
+        "wsl-rocdxg",
+        "runtime-tests",
+        "math-libs",
+        "comm-libs",
+        "cv-libs",
+        "storage-libs",
+        "debug-tools",
+        "dctools-core",
+        "profiler-apps",
+        "media-libs"
+      ],
+      "expected": [
+        "compiler-runtime",
+        "emulation",
+        "wsl-rocdxg",
+        "runtime-tests",
+        "math-libs",
+        "comm-libs",
+        "cv-libs",
+        "storage-libs",
+        "debug-tools",
+        "dctools-core",
+        "profiler-apps",
+        "media-libs"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "compiler-runtime current independent inbound",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "compiler-runtime candidate independent inbound",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "compiler-runtime produced unchanged",
+      "observed": [
+        "amd-llvm",
+        "aqlprofile",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-ocl",
+        "core-ocl-icd",
+        "core-runtime",
+        "elfio",
+        "fftw3",
+        "flatbuffers",
+        "fmt",
+        "grpc",
+        "hipify",
+        "host-blas",
+        "host-suite-sparse",
+        "kfdtest",
+        "nlohmann-json",
+        "openmpi",
+        "profiler-hub",
+        "rocprofiler-sdk",
+        "spdlog",
+        "sysdeps",
+        "sysdeps-expat",
+        "sysdeps-gmp",
+        "sysdeps-hwloc",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-libpciaccess",
+        "sysdeps-libxml2",
+        "sysdeps-lttng-tools",
+        "sysdeps-lttng-ust",
+        "sysdeps-mpfr",
+        "sysdeps-ncurses",
+        "sysdeps-popt",
+        "sysdeps-userspace-rcu",
+        "sysdeps-util-linux",
+        "tracelogging"
+      ],
+      "expected": [
+        "amd-llvm",
+        "aqlprofile",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-ocl",
+        "core-ocl-icd",
+        "core-runtime",
+        "elfio",
+        "fftw3",
+        "flatbuffers",
+        "fmt",
+        "grpc",
+        "hipify",
+        "host-blas",
+        "host-suite-sparse",
+        "kfdtest",
+        "nlohmann-json",
+        "openmpi",
+        "profiler-hub",
+        "rocprofiler-sdk",
+        "spdlog",
+        "sysdeps",
+        "sysdeps-expat",
+        "sysdeps-gmp",
+        "sysdeps-hwloc",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-libpciaccess",
+        "sysdeps-libxml2",
+        "sysdeps-lttng-tools",
+        "sysdeps-lttng-ust",
+        "sysdeps-mpfr",
+        "sysdeps-ncurses",
+        "sysdeps-popt",
+        "sysdeps-userspace-rcu",
+        "sysdeps-util-linux",
+        "tracelogging"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "compiler-runtime no removed inbound",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "compiler-runtime only possible added inbound base",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "compiler-runtime linux feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "compiler-runtime linux only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "compiler-runtime linux stage sources unchanged",
+      "observed": [
+        "base",
+        "compilers",
+        "rocm-systems"
+      ],
+      "expected": [
+        "base",
+        "compilers",
+        "rocm-systems"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "compiler-runtime windows feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "compiler-runtime windows only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "compiler-runtime windows stage sources unchanged",
+      "observed": [
+        "base",
+        "compilers",
+        "rocm-systems"
+      ],
+      "expected": [
+        "base",
+        "compilers",
+        "rocm-systems"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "emulation current independent inbound",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "emulation candidate independent inbound",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "emulation produced unchanged",
+      "observed": [
+        "mirage",
+        "rocjitsu",
+        "rocjitsu-hotswap"
+      ],
+      "expected": [
+        "mirage",
+        "rocjitsu",
+        "rocjitsu-hotswap"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "emulation no removed inbound",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "emulation only possible added inbound base",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "emulation linux feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "emulation linux only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "emulation linux stage sources unchanged",
+      "observed": [
+        "rocm-systems"
+      ],
+      "expected": [
+        "rocm-systems"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "emulation windows feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "emulation windows only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "emulation windows stage sources unchanged",
+      "observed": [
+        "rocm-systems"
+      ],
+      "expected": [
+        "rocm-systems"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "wsl-rocdxg current independent inbound",
+      "observed": [
+        "amd-llvm",
+        "base",
+        "core-hip",
+        "core-kpack",
+        "core-runtime",
+        "sysdeps"
+      ],
+      "expected": [
+        "amd-llvm",
+        "base",
+        "core-hip",
+        "core-kpack",
+        "core-runtime",
+        "sysdeps"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "wsl-rocdxg candidate independent inbound",
+      "observed": [
+        "amd-llvm",
+        "base",
+        "core-hip",
+        "core-kpack",
+        "core-runtime",
+        "sysdeps"
+      ],
+      "expected": [
+        "amd-llvm",
+        "base",
+        "core-hip",
+        "core-kpack",
+        "core-runtime",
+        "sysdeps"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "wsl-rocdxg produced unchanged",
+      "observed": [
+        "wsl-rocdxg"
+      ],
+      "expected": [
+        "wsl-rocdxg"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "wsl-rocdxg no removed inbound",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "wsl-rocdxg only possible added inbound base",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "wsl-rocdxg linux feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "wsl-rocdxg linux only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "wsl-rocdxg linux stage sources unchanged",
+      "observed": [
+        "rocm-systems"
+      ],
+      "expected": [
+        "rocm-systems"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "wsl-rocdxg windows feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "wsl-rocdxg windows only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "wsl-rocdxg windows stage sources unchanged",
+      "observed": [
+        "rocm-systems"
+      ],
+      "expected": [
+        "rocm-systems"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "runtime-tests current independent inbound",
+      "observed": [
+        "amd-llvm",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-ocl",
+        "core-ocl-icd",
+        "core-runtime",
+        "sysdeps",
+        "sysdeps-hwloc",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-libpciaccess"
+      ],
+      "expected": [
+        "amd-llvm",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-ocl",
+        "core-ocl-icd",
+        "core-runtime",
+        "sysdeps",
+        "sysdeps-hwloc",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-libpciaccess"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "runtime-tests candidate independent inbound",
+      "observed": [
+        "amd-llvm",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-ocl",
+        "core-ocl-icd",
+        "core-runtime",
+        "sysdeps",
+        "sysdeps-hwloc",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-libpciaccess"
+      ],
+      "expected": [
+        "amd-llvm",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-ocl",
+        "core-ocl-icd",
+        "core-runtime",
+        "sysdeps",
+        "sysdeps-hwloc",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-libpciaccess"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "runtime-tests produced unchanged",
+      "observed": [
+        "core-hiptests",
+        "rocrtst"
+      ],
+      "expected": [
+        "core-hiptests",
+        "rocrtst"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "runtime-tests no removed inbound",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "runtime-tests only possible added inbound base",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "runtime-tests linux feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "runtime-tests linux only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "runtime-tests linux stage sources unchanged",
+      "observed": [
+        "rocm-systems"
+      ],
+      "expected": [
+        "rocm-systems"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "runtime-tests windows feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "runtime-tests windows only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "runtime-tests windows stage sources unchanged",
+      "observed": [
+        "rocm-systems"
+      ],
+      "expected": [
+        "rocm-systems"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "math-libs current independent inbound",
+      "observed": [
+        "amd-llvm",
+        "aqlprofile",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-runtime",
+        "elfio",
+        "fftw3",
+        "host-blas",
+        "host-suite-sparse",
+        "profiler-hub",
+        "rocprofiler-sdk",
+        "spdlog",
+        "sysdeps",
+        "sysdeps-libmnl",
+        "sysdeps-libnl"
+      ],
+      "expected": [
+        "amd-llvm",
+        "aqlprofile",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-runtime",
+        "elfio",
+        "fftw3",
+        "host-blas",
+        "host-suite-sparse",
+        "profiler-hub",
+        "rocprofiler-sdk",
+        "spdlog",
+        "sysdeps",
+        "sysdeps-libmnl",
+        "sysdeps-libnl"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "math-libs candidate independent inbound",
+      "observed": [
+        "amd-llvm",
+        "aqlprofile",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-runtime",
+        "elfio",
+        "fftw3",
+        "host-blas",
+        "host-suite-sparse",
+        "profiler-hub",
+        "rocprofiler-sdk",
+        "spdlog",
+        "sysdeps",
+        "sysdeps-libmnl",
+        "sysdeps-libnl"
+      ],
+      "expected": [
+        "amd-llvm",
+        "aqlprofile",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-runtime",
+        "elfio",
+        "fftw3",
+        "host-blas",
+        "host-suite-sparse",
+        "profiler-hub",
+        "rocprofiler-sdk",
+        "spdlog",
+        "sysdeps",
+        "sysdeps-libmnl",
+        "sysdeps-libnl"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "math-libs produced unchanged",
+      "observed": [
+        "blas",
+        "composable-kernel",
+        "fft",
+        "hipblasltprovider",
+        "hipdnn",
+        "hipdnn-integration-tests",
+        "hipdnn-samples",
+        "hipkernelprovider",
+        "hiptensor",
+        "hipthreads",
+        "libhipcxx",
+        "miopen",
+        "miopenprovider",
+        "prim",
+        "rand",
+        "rocalution",
+        "rocwmma",
+        "solver",
+        "sparse",
+        "support"
+      ],
+      "expected": [
+        "blas",
+        "composable-kernel",
+        "fft",
+        "hipblasltprovider",
+        "hipdnn",
+        "hipdnn-integration-tests",
+        "hipdnn-samples",
+        "hipkernelprovider",
+        "hiptensor",
+        "hipthreads",
+        "libhipcxx",
+        "miopen",
+        "miopenprovider",
+        "prim",
+        "rand",
+        "rocalution",
+        "rocwmma",
+        "solver",
+        "sparse",
+        "support"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "math-libs no removed inbound",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "math-libs only possible added inbound base",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "math-libs linux feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "math-libs linux only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "math-libs linux stage sources unchanged",
+      "observed": [
+        "math-libs",
+        "ml-frameworks",
+        "rocm-libraries",
+        "rocm-systems"
+      ],
+      "expected": [
+        "math-libs",
+        "ml-frameworks",
+        "rocm-libraries",
+        "rocm-systems"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "math-libs windows feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "math-libs windows only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "math-libs windows stage sources unchanged",
+      "observed": [
+        "math-libs",
+        "ml-frameworks",
+        "rocm-libraries",
+        "rocm-systems"
+      ],
+      "expected": [
+        "math-libs",
+        "ml-frameworks",
+        "rocm-libraries",
+        "rocm-systems"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "comm-libs current independent inbound",
+      "observed": [
+        "amd-llvm",
+        "aqlprofile",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-runtime",
+        "elfio",
+        "hipify",
+        "openmpi",
+        "rocjitsu",
+        "rocjitsu-hotswap",
+        "rocprofiler-sdk",
+        "sysdeps",
+        "sysdeps-libmnl",
+        "sysdeps-libnl"
+      ],
+      "expected": [
+        "amd-llvm",
+        "aqlprofile",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-runtime",
+        "elfio",
+        "hipify",
+        "openmpi",
+        "rocjitsu",
+        "rocjitsu-hotswap",
+        "rocprofiler-sdk",
+        "sysdeps",
+        "sysdeps-libmnl",
+        "sysdeps-libnl"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "comm-libs candidate independent inbound",
+      "observed": [
+        "amd-llvm",
+        "aqlprofile",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-runtime",
+        "elfio",
+        "hipify",
+        "openmpi",
+        "rocjitsu",
+        "rocjitsu-hotswap",
+        "rocprofiler-sdk",
+        "sysdeps",
+        "sysdeps-libmnl",
+        "sysdeps-libnl"
+      ],
+      "expected": [
+        "amd-llvm",
+        "aqlprofile",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-runtime",
+        "elfio",
+        "hipify",
+        "openmpi",
+        "rocjitsu",
+        "rocjitsu-hotswap",
+        "rocprofiler-sdk",
+        "sysdeps",
+        "sysdeps-libmnl",
+        "sysdeps-libnl"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "comm-libs produced unchanged",
+      "observed": [
+        "rccl",
+        "rocshmem"
+      ],
+      "expected": [
+        "rccl",
+        "rocshmem"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "comm-libs no removed inbound",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "comm-libs only possible added inbound base",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "comm-libs linux feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "comm-libs linux only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "comm-libs linux stage sources unchanged",
+      "observed": [
+        "comm-libs",
+        "rocm-systems"
+      ],
+      "expected": [
+        "comm-libs",
+        "rocm-systems"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "comm-libs windows feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "comm-libs windows only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "comm-libs windows stage sources unchanged",
+      "observed": [
+        "comm-libs",
+        "rocm-systems"
+      ],
+      "expected": [
+        "comm-libs",
+        "rocm-systems"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "cv-libs current independent inbound",
+      "observed": [
+        "amd-llvm",
+        "base",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-runtime",
+        "sysdeps",
+        "sysdeps-expat",
+        "sysdeps-gmp",
+        "sysdeps-hwloc",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-libpciaccess",
+        "sysdeps-libxml2",
+        "sysdeps-lttng-tools",
+        "sysdeps-lttng-ust",
+        "sysdeps-mpfr",
+        "sysdeps-ncurses",
+        "sysdeps-popt",
+        "sysdeps-userspace-rcu",
+        "sysdeps-util-linux"
+      ],
+      "expected": [
+        "amd-llvm",
+        "base",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-runtime",
+        "sysdeps",
+        "sysdeps-expat",
+        "sysdeps-gmp",
+        "sysdeps-hwloc",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-libpciaccess",
+        "sysdeps-libxml2",
+        "sysdeps-lttng-tools",
+        "sysdeps-lttng-ust",
+        "sysdeps-mpfr",
+        "sysdeps-ncurses",
+        "sysdeps-popt",
+        "sysdeps-userspace-rcu",
+        "sysdeps-util-linux"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "cv-libs candidate independent inbound",
+      "observed": [
+        "amd-llvm",
+        "base",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-runtime",
+        "sysdeps",
+        "sysdeps-expat",
+        "sysdeps-gmp",
+        "sysdeps-hwloc",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-libpciaccess",
+        "sysdeps-libxml2",
+        "sysdeps-lttng-tools",
+        "sysdeps-lttng-ust",
+        "sysdeps-mpfr",
+        "sysdeps-ncurses",
+        "sysdeps-popt",
+        "sysdeps-userspace-rcu",
+        "sysdeps-util-linux"
+      ],
+      "expected": [
+        "amd-llvm",
+        "base",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-runtime",
+        "sysdeps",
+        "sysdeps-expat",
+        "sysdeps-gmp",
+        "sysdeps-hwloc",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-libpciaccess",
+        "sysdeps-libxml2",
+        "sysdeps-lttng-tools",
+        "sysdeps-lttng-ust",
+        "sysdeps-mpfr",
+        "sysdeps-ncurses",
+        "sysdeps-popt",
+        "sysdeps-userspace-rcu",
+        "sysdeps-util-linux"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "cv-libs produced unchanged",
+      "observed": [
+        "rpp"
+      ],
+      "expected": [
+        "rpp"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "cv-libs no removed inbound",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "cv-libs only possible added inbound base",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "cv-libs linux feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "cv-libs linux only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "cv-libs linux stage sources unchanged",
+      "observed": [
+        "rocm-libraries"
+      ],
+      "expected": [
+        "rocm-libraries"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "cv-libs windows feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "cv-libs windows only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "cv-libs windows stage sources unchanged",
+      "observed": [
+        "rocm-libraries"
+      ],
+      "expected": [
+        "rocm-libraries"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "storage-libs current independent inbound",
+      "observed": [
+        "amd-llvm",
+        "base",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-runtime",
+        "sysdeps",
+        "sysdeps-util-linux"
+      ],
+      "expected": [
+        "amd-llvm",
+        "base",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-runtime",
+        "sysdeps",
+        "sysdeps-util-linux"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "storage-libs candidate independent inbound",
+      "observed": [
+        "amd-llvm",
+        "base",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-runtime",
+        "sysdeps",
+        "sysdeps-util-linux"
+      ],
+      "expected": [
+        "amd-llvm",
+        "base",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-runtime",
+        "sysdeps",
+        "sysdeps-util-linux"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "storage-libs produced unchanged",
+      "observed": [
+        "hipfile"
+      ],
+      "expected": [
+        "hipfile"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "storage-libs no removed inbound",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "storage-libs only possible added inbound base",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "storage-libs linux feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "storage-libs linux only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "storage-libs linux stage sources unchanged",
+      "observed": [
+        "rocm-systems",
+        "storage-libs"
+      ],
+      "expected": [
+        "rocm-systems",
+        "storage-libs"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "storage-libs windows feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "storage-libs windows only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "storage-libs windows stage sources unchanged",
+      "observed": [
+        "rocm-systems",
+        "storage-libs"
+      ],
+      "expected": [
+        "rocm-systems",
+        "storage-libs"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "debug-tools current independent inbound",
+      "observed": [
+        "amd-llvm",
+        "base",
+        "core-hip",
+        "core-kpack",
+        "core-runtime",
+        "hipify",
+        "sysdeps",
+        "sysdeps-expat",
+        "sysdeps-gmp",
+        "sysdeps-hwloc",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-libpciaccess",
+        "sysdeps-libxml2",
+        "sysdeps-lttng-tools",
+        "sysdeps-lttng-ust",
+        "sysdeps-mpfr",
+        "sysdeps-ncurses",
+        "sysdeps-popt",
+        "sysdeps-userspace-rcu",
+        "sysdeps-util-linux"
+      ],
+      "expected": [
+        "amd-llvm",
+        "base",
+        "core-hip",
+        "core-kpack",
+        "core-runtime",
+        "hipify",
+        "sysdeps",
+        "sysdeps-expat",
+        "sysdeps-gmp",
+        "sysdeps-hwloc",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-libpciaccess",
+        "sysdeps-libxml2",
+        "sysdeps-lttng-tools",
+        "sysdeps-lttng-ust",
+        "sysdeps-mpfr",
+        "sysdeps-ncurses",
+        "sysdeps-popt",
+        "sysdeps-userspace-rcu",
+        "sysdeps-util-linux"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "debug-tools candidate independent inbound",
+      "observed": [
+        "amd-llvm",
+        "base",
+        "core-hip",
+        "core-kpack",
+        "core-runtime",
+        "hipify",
+        "sysdeps",
+        "sysdeps-expat",
+        "sysdeps-gmp",
+        "sysdeps-hwloc",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-libpciaccess",
+        "sysdeps-libxml2",
+        "sysdeps-lttng-tools",
+        "sysdeps-lttng-ust",
+        "sysdeps-mpfr",
+        "sysdeps-ncurses",
+        "sysdeps-popt",
+        "sysdeps-userspace-rcu",
+        "sysdeps-util-linux"
+      ],
+      "expected": [
+        "amd-llvm",
+        "base",
+        "core-hip",
+        "core-kpack",
+        "core-runtime",
+        "hipify",
+        "sysdeps",
+        "sysdeps-expat",
+        "sysdeps-gmp",
+        "sysdeps-hwloc",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-libpciaccess",
+        "sysdeps-libxml2",
+        "sysdeps-lttng-tools",
+        "sysdeps-lttng-ust",
+        "sysdeps-mpfr",
+        "sysdeps-ncurses",
+        "sysdeps-popt",
+        "sysdeps-userspace-rcu",
+        "sysdeps-util-linux"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "debug-tools produced unchanged",
+      "observed": [
+        "amd-dbgapi",
+        "rocgdb",
+        "rocr-debug-agent",
+        "rocr-debug-agent-tests"
+      ],
+      "expected": [
+        "amd-dbgapi",
+        "rocgdb",
+        "rocr-debug-agent",
+        "rocr-debug-agent-tests"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "debug-tools no removed inbound",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "debug-tools only possible added inbound base",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "debug-tools linux feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "debug-tools linux only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "debug-tools linux stage sources unchanged",
+      "observed": [
+        "debug-tools",
+        "rocm-systems"
+      ],
+      "expected": [
+        "debug-tools",
+        "rocm-systems"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "debug-tools windows feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "debug-tools windows only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "debug-tools windows stage sources unchanged",
+      "observed": [
+        "debug-tools",
+        "rocm-systems"
+      ],
+      "expected": [
+        "debug-tools",
+        "rocm-systems"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "dctools-core current independent inbound",
+      "observed": [
+        "amd-llvm",
+        "aqlprofile",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-kpack",
+        "core-runtime",
+        "elfio",
+        "grpc",
+        "profiler-hub",
+        "rocprofiler-sdk",
+        "spdlog",
+        "sysdeps",
+        "sysdeps-libmnl",
+        "sysdeps-libnl"
+      ],
+      "expected": [
+        "amd-llvm",
+        "aqlprofile",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-kpack",
+        "core-runtime",
+        "elfio",
+        "grpc",
+        "profiler-hub",
+        "rocprofiler-sdk",
+        "spdlog",
+        "sysdeps",
+        "sysdeps-libmnl",
+        "sysdeps-libnl"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "dctools-core candidate independent inbound",
+      "observed": [
+        "amd-llvm",
+        "aqlprofile",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-kpack",
+        "core-runtime",
+        "elfio",
+        "grpc",
+        "profiler-hub",
+        "rocprofiler-sdk",
+        "spdlog",
+        "sysdeps",
+        "sysdeps-libmnl",
+        "sysdeps-libnl"
+      ],
+      "expected": [
+        "amd-llvm",
+        "aqlprofile",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-kpack",
+        "core-runtime",
+        "elfio",
+        "grpc",
+        "profiler-hub",
+        "rocprofiler-sdk",
+        "spdlog",
+        "sysdeps",
+        "sysdeps-libmnl",
+        "sysdeps-libnl"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "dctools-core produced unchanged",
+      "observed": [
+        "rdc"
+      ],
+      "expected": [
+        "rdc"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "dctools-core no removed inbound",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "dctools-core only possible added inbound base",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "dctools-core linux feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "dctools-core linux only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "dctools-core linux stage sources unchanged",
+      "observed": [
+        "base",
+        "rocm-systems"
+      ],
+      "expected": [
+        "base",
+        "rocm-systems"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "dctools-core windows feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "dctools-core windows only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "dctools-core windows stage sources unchanged",
+      "observed": [
+        "base",
+        "rocm-systems"
+      ],
+      "expected": [
+        "base",
+        "rocm-systems"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "profiler-apps current independent inbound",
+      "observed": [
+        "amd-llvm",
+        "aqlprofile",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-kpack",
+        "core-runtime",
+        "elfio",
+        "hipfile",
+        "hipify",
+        "openmpi",
+        "profiler-hub",
+        "rocprofiler-sdk",
+        "spdlog",
+        "sysdeps",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-util-linux"
+      ],
+      "expected": [
+        "amd-llvm",
+        "aqlprofile",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-kpack",
+        "core-runtime",
+        "elfio",
+        "hipfile",
+        "hipify",
+        "openmpi",
+        "profiler-hub",
+        "rocprofiler-sdk",
+        "spdlog",
+        "sysdeps",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-util-linux"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "profiler-apps candidate independent inbound",
+      "observed": [
+        "amd-llvm",
+        "aqlprofile",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-kpack",
+        "core-runtime",
+        "elfio",
+        "hipfile",
+        "hipify",
+        "openmpi",
+        "profiler-hub",
+        "rocprofiler-sdk",
+        "spdlog",
+        "sysdeps",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-util-linux"
+      ],
+      "expected": [
+        "amd-llvm",
+        "aqlprofile",
+        "base",
+        "core-amdsmi",
+        "core-hip",
+        "core-kpack",
+        "core-runtime",
+        "elfio",
+        "hipfile",
+        "hipify",
+        "openmpi",
+        "profiler-hub",
+        "rocprofiler-sdk",
+        "spdlog",
+        "sysdeps",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-util-linux"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "profiler-apps produced unchanged",
+      "observed": [
+        "rocprofiler-compute",
+        "rocprofiler-systems",
+        "rocprofiler-systems-examples"
+      ],
+      "expected": [
+        "rocprofiler-compute",
+        "rocprofiler-systems",
+        "rocprofiler-systems-examples"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "profiler-apps no removed inbound",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "profiler-apps only possible added inbound base",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "profiler-apps linux feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "profiler-apps linux only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "profiler-apps linux stage sources unchanged",
+      "observed": [
+        "rocm-systems"
+      ],
+      "expected": [
+        "rocm-systems"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "profiler-apps windows feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "profiler-apps windows only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "profiler-apps windows stage sources unchanged",
+      "observed": [
+        "rocm-systems"
+      ],
+      "expected": [
+        "rocm-systems"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "media-libs current independent inbound",
+      "observed": [
+        "amd-llvm",
+        "base",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-runtime",
+        "sysdeps",
+        "sysdeps-expat",
+        "sysdeps-gmp",
+        "sysdeps-hwloc",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-libpciaccess",
+        "sysdeps-libxml2",
+        "sysdeps-lttng-tools",
+        "sysdeps-lttng-ust",
+        "sysdeps-mpfr",
+        "sysdeps-ncurses",
+        "sysdeps-popt",
+        "sysdeps-userspace-rcu",
+        "sysdeps-util-linux"
+      ],
+      "expected": [
+        "amd-llvm",
+        "base",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-runtime",
+        "sysdeps",
+        "sysdeps-expat",
+        "sysdeps-gmp",
+        "sysdeps-hwloc",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-libpciaccess",
+        "sysdeps-libxml2",
+        "sysdeps-lttng-tools",
+        "sysdeps-lttng-ust",
+        "sysdeps-mpfr",
+        "sysdeps-ncurses",
+        "sysdeps-popt",
+        "sysdeps-userspace-rcu",
+        "sysdeps-util-linux"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "media-libs candidate independent inbound",
+      "observed": [
+        "amd-llvm",
+        "base",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-runtime",
+        "sysdeps",
+        "sysdeps-expat",
+        "sysdeps-gmp",
+        "sysdeps-hwloc",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-libpciaccess",
+        "sysdeps-libxml2",
+        "sysdeps-lttng-tools",
+        "sysdeps-lttng-ust",
+        "sysdeps-mpfr",
+        "sysdeps-ncurses",
+        "sysdeps-popt",
+        "sysdeps-userspace-rcu",
+        "sysdeps-util-linux"
+      ],
+      "expected": [
+        "amd-llvm",
+        "base",
+        "core-hip",
+        "core-hipinfo",
+        "core-hrr",
+        "core-kpack",
+        "core-runtime",
+        "sysdeps",
+        "sysdeps-expat",
+        "sysdeps-gmp",
+        "sysdeps-hwloc",
+        "sysdeps-libmnl",
+        "sysdeps-libnl",
+        "sysdeps-libpciaccess",
+        "sysdeps-libxml2",
+        "sysdeps-lttng-tools",
+        "sysdeps-lttng-ust",
+        "sysdeps-mpfr",
+        "sysdeps-ncurses",
+        "sysdeps-popt",
+        "sysdeps-userspace-rcu",
+        "sysdeps-util-linux"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "media-libs produced unchanged",
+      "observed": [
+        "rocdecode",
+        "rocjpeg",
+        "sysdeps-amd-mesa"
+      ],
+      "expected": [
+        "rocdecode",
+        "rocjpeg",
+        "sysdeps-amd-mesa"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "media-libs no removed inbound",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "media-libs only possible added inbound base",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "media-libs linux feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "media-libs linux only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "media-libs linux stage sources unchanged",
+      "observed": [
+        "amd-mesa",
+        "rocm-systems"
+      ],
+      "expected": [
+        "amd-mesa",
+        "rocm-systems"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "media-libs windows feature removals",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "media-libs windows only BASE may be added",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "media-libs windows stage sources unchanged",
+      "observed": [
+        "amd-mesa",
+        "rocm-systems"
+      ],
+      "expected": [
+        "amd-mesa",
+        "rocm-systems"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "compiler-runtime bootstrap inbound unchanged",
+      "observed": [],
+      "expected": [],
+      "pass_": true
+    },
+    {
+      "name": "compiler-runtime stage defaults unchanged linux",
+      "observed": [
+        "AQLPROFILE",
+        "BASE",
+        "COMPILER",
+        "CORE_AMDSMI",
+        "CORE_HIPINFO",
+        "CORE_HRR",
+        "CORE_KFDTESTS",
+        "CORE_RUNTIME",
+        "ELFIO",
+        "FFTW3",
+        "FLATBUFFERS",
+        "FMT",
+        "GRPC",
+        "HIPIFY",
+        "HIP_RUNTIME",
+        "HOST_BLAS",
+        "HOST_SUITE_SPARSE",
+        "KPACK",
+        "NLOHMANN_JSON",
+        "OCL_ICD",
+        "OCL_RUNTIME",
+        "OPENMPI",
+        "PROFILER_HUB",
+        "ROCPROFV3",
+        "SPDLOG",
+        "SYSDEPS",
+        "SYSDEPS_EXPAT",
+        "SYSDEPS_GMP",
+        "SYSDEPS_HWLOC",
+        "SYSDEPS_LIBMNL",
+        "SYSDEPS_LIBNL",
+        "SYSDEPS_LIBPCIACCESS",
+        "SYSDEPS_LIBXML2",
+        "SYSDEPS_LTTNG_TOOLS",
+        "SYSDEPS_LTTNG_UST",
+        "SYSDEPS_MPFR",
+        "SYSDEPS_NCURSES",
+        "SYSDEPS_POPT",
+        "SYSDEPS_USERSPACE_RCU",
+        "SYSDEPS_UTIL_LINUX",
+        "TRACELOGGING"
+      ],
+      "expected": [
+        "AQLPROFILE",
+        "BASE",
+        "COMPILER",
+        "CORE_AMDSMI",
+        "CORE_HIPINFO",
+        "CORE_HRR",
+        "CORE_KFDTESTS",
+        "CORE_RUNTIME",
+        "ELFIO",
+        "FFTW3",
+        "FLATBUFFERS",
+        "FMT",
+        "GRPC",
+        "HIPIFY",
+        "HIP_RUNTIME",
+        "HOST_BLAS",
+        "HOST_SUITE_SPARSE",
+        "KPACK",
+        "NLOHMANN_JSON",
+        "OCL_ICD",
+        "OCL_RUNTIME",
+        "OPENMPI",
+        "PROFILER_HUB",
+        "ROCPROFV3",
+        "SPDLOG",
+        "SYSDEPS",
+        "SYSDEPS_EXPAT",
+        "SYSDEPS_GMP",
+        "SYSDEPS_HWLOC",
+        "SYSDEPS_LIBMNL",
+        "SYSDEPS_LIBNL",
+        "SYSDEPS_LIBPCIACCESS",
+        "SYSDEPS_LIBXML2",
+        "SYSDEPS_LTTNG_TOOLS",
+        "SYSDEPS_LTTNG_UST",
+        "SYSDEPS_MPFR",
+        "SYSDEPS_NCURSES",
+        "SYSDEPS_POPT",
+        "SYSDEPS_USERSPACE_RCU",
+        "SYSDEPS_UTIL_LINUX",
+        "TRACELOGGING"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "compiler-runtime stage defaults unchanged windows",
+      "observed": [
+        "BASE",
+        "COMPILER",
+        "CORE_HIPINFO",
+        "FFTW3",
+        "FLATBUFFERS",
+        "FMT",
+        "GRPC",
+        "HIPIFY",
+        "HIP_RUNTIME",
+        "HOST_BLAS",
+        "KPACK",
+        "NLOHMANN_JSON",
+        "OCL_ICD",
+        "OCL_RUNTIME",
+        "OPENMPI",
+        "SPDLOG",
+        "SYSDEPS"
+      ],
+      "expected": [
+        "BASE",
+        "COMPILER",
+        "CORE_HIPINFO",
+        "FFTW3",
+        "FLATBUFFERS",
+        "FMT",
+        "GRPC",
+        "HIPIFY",
+        "HIP_RUNTIME",
+        "HOST_BLAS",
+        "KPACK",
+        "NLOHMANN_JSON",
+        "OCL_ICD",
+        "OCL_RUNTIME",
+        "OPENMPI",
+        "SPDLOG",
+        "SYSDEPS"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "current compiler direct deps",
+      "observed": [
+        "sysdeps"
+      ],
+      "expected": [
+        "sysdeps"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "candidate compiler direct deps",
+      "observed": [
+        "sysdeps",
+        "base"
+      ],
+      "expected": [
+        "sysdeps",
+        "base"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "host-blas edge remains global",
+      "observed": [
+        "amd-llvm"
+      ],
+      "expected": [
+        "amd-llvm"
+      ],
+      "pass_": true
+    },
+    {
+      "name": "Windows still has host-blas feature",
+      "observed": false,
+      "expected": false,
+      "pass_": true
+    }
+  ],
+  "classifier_rows": [
+    [
+      "amd-llvm",
+      "compiler/amd-llvm/stage",
+      "lib/llvm/lib/libomp.so",
+      "lib",
+      true
+    ],
+    [
+      "amd-llvm",
+      "compiler/amd-llvm/stage",
+      "lib/llvm/lib/x86_64-unknown-linux-gnu/libomp.so",
+      "lib",
+      true
+    ],
+    [
+      "amd-llvm",
+      "compiler/amd-llvm/stage",
+      "lib/llvm/lib/x86_64-unknown-linux-gnu/libomp.so.5",
+      "lib",
+      true
+    ],
+    [
+      "amd-llvm",
+      "compiler/amd-llvm/stage",
+      "lib/llvm/lib/aarch64-unknown-linux-gnu/libomp.so",
+      "lib",
+      true
+    ],
+    [
+      "amd-llvm",
+      "compiler/amd-llvm/stage",
+      "lib/llvm/lib/x86_64-unknown-linux-gnu/libomp.a",
+      "dev",
+      false
+    ],
+    [
+      "amd-llvm",
+      "compiler/amd-llvm/stage",
+      "lib/llvm/lib/cmake/openmp/openmp-config.cmake",
+      "dev",
+      false
+    ],
+    [
+      "amd-llvm",
+      "compiler/amd-llvm/stage",
+      "lib/llvm/include/omp.h",
+      "dev",
+      false
+    ],
+    [
+      "amd-llvm",
+      "compiler/amd-llvm/stage",
+      "lib/llvm/bin/clang",
+      "run",
+      true
+    ],
+    [
+      "host-blas",
+      "third-party/host-blas/host-blas/stage",
+      "lib/host-math/lib/librocm-openblas.so.0",
+      "lib",
+      true
+    ],
+    [
+      "host-blas",
+      "third-party/host-blas/host-blas/stage",
+      "lib/host-math/lib/librocm-openblas.a",
+      "dev",
+      false
+    ],
+    [
+      "host-blas",
+      "third-party/host-blas/host-blas/stage",
+      "lib/host-math/lib/cmake/OpenBLAS/cblas-config.cmake",
+      "dev",
+      false
+    ],
+    [
+      "host-blas",
+      "third-party/host-blas/host-blas64/stage",
+      "lib/host-math/lib/librocm-openblas64.so.0",
+      "lib",
+      true
+    ],
+    [
+      "host-blas",
+      "third-party/host-blas/host-blas64/stage",
+      "lib/host-math/lib/librocm-openblas64.a",
+      "dev",
+      false
+    ],
+    [
+      "host-blas",
+      "third-party/host-blas/host-blas64/stage",
+      "lib/host-math/lib/cmake/OpenBLAS64/cblas64-config.cmake",
+      "dev",
+      false
+    ]
+  ],
+  "stage_rows": [
+    {
+      "stage": "compiler-runtime",
+      "produced": 41,
+      "head_inbound": 0,
+      "candidate_inbound": 0,
+      "added": [],
+      "removed": [],
+      "feature_changes": {
+        "linux": [],
+        "windows": []
+      }
+    },
+    {
+      "stage": "emulation",
+      "produced": 3,
+      "head_inbound": 0,
+      "candidate_inbound": 0,
+      "added": [],
+      "removed": [],
+      "feature_changes": {
+        "linux": [],
+        "windows": []
+      }
+    },
+    {
+      "stage": "wsl-rocdxg",
+      "produced": 1,
+      "head_inbound": 6,
+      "candidate_inbound": 6,
+      "added": [],
+      "removed": [],
+      "feature_changes": {
+        "linux": [],
+        "windows": []
+      }
+    },
+    {
+      "stage": "runtime-tests",
+      "produced": 2,
+      "head_inbound": 15,
+      "candidate_inbound": 15,
+      "added": [],
+      "removed": [],
+      "feature_changes": {
+        "linux": [],
+        "windows": []
+      }
+    },
+    {
+      "stage": "math-libs",
+      "produced": 20,
+      "head_inbound": 19,
+      "candidate_inbound": 19,
+      "added": [],
+      "removed": [],
+      "feature_changes": {
+        "linux": [],
+        "windows": []
+      }
+    },
+    {
+      "stage": "comm-libs",
+      "produced": 2,
+      "head_inbound": 18,
+      "candidate_inbound": 18,
+      "added": [],
+      "removed": [],
+      "feature_changes": {
+        "linux": [],
+        "windows": []
+      }
+    },
+    {
+      "stage": "cv-libs",
+      "produced": 1,
+      "head_inbound": 22,
+      "candidate_inbound": 22,
+      "added": [],
+      "removed": [],
+      "feature_changes": {
+        "linux": [],
+        "windows": []
+      }
+    },
+    {
+      "stage": "storage-libs",
+      "produced": 1,
+      "head_inbound": 9,
+      "candidate_inbound": 9,
+      "added": [],
+      "removed": [],
+      "feature_changes": {
+        "linux": [],
+        "windows": []
+      }
+    },
+    {
+      "stage": "debug-tools",
+      "produced": 4,
+      "head_inbound": 21,
+      "candidate_inbound": 21,
+      "added": [],
+      "removed": [],
+      "feature_changes": {
+        "linux": [],
+        "windows": []
+      }
+    },
+    {
+      "stage": "dctools-core",
+      "produced": 1,
+      "head_inbound": 15,
+      "candidate_inbound": 15,
+      "added": [],
+      "removed": [],
+      "feature_changes": {
+        "linux": [],
+        "windows": []
+      }
+    },
+    {
+      "stage": "profiler-apps",
+      "produced": 3,
+      "head_inbound": 18,
+      "candidate_inbound": 18,
+      "added": [],
+      "removed": [],
+      "feature_changes": {
+        "linux": [],
+        "windows": []
+      }
+    },
+    {
+      "stage": "media-libs",
+      "produced": 3,
+      "head_inbound": 22,
+      "candidate_inbound": 22,
+      "added": [],
+      "removed": [],
+      "feature_changes": {
+        "linux": [],
+        "windows": []
+      }
+    }
+  ],
+  "rpath_rows": [
+    [
+      "LP64",
+      "lib/llvm/lib",
+      "$ORIGIN/../../llvm/lib"
+    ],
+    [
+      "LP64",
+      "lib/llvm/lib/x86_64-unknown-linux-gnu",
+      "$ORIGIN/../../llvm/lib/x86_64-unknown-linux-gnu"
+    ],
+    [
+      "ILP64",
+      "lib/llvm/lib",
+      "$ORIGIN/../../llvm/lib"
+    ],
+    [
+      "ILP64",
+      "lib/llvm/lib/x86_64-unknown-linux-gnu",
+      "$ORIGIN/../../llvm/lib/x86_64-unknown-linux-gnu"
+    ]
+  ]
+}

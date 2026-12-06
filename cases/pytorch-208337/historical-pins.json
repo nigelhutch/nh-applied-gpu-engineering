@@ -1,0 +1,22 @@
+{
+  "fixture": {
+    "sha256": "860c21f03655d085bc44cb90c69fededdf5d8f0fb12c29d0d6a163273b9843a2",
+    "bytes": 13054
+  },
+  "native": {
+    "sha256": "3057733fd1d6b5dbfd613112d0914d2125e206a72361c3f5c7959989969f9a05",
+    "bytes": 4272
+  },
+  "model": {
+    "sha256": "ed40812148d655e608994e80572d945e6435d63742d4d0869fa9e5ff0fed3c24",
+    "bytes": 83574
+  },
+  "deterministic_logits_generated": {
+    "sha256": "8eae5c3c4785fa71c42532e7f777c77d638532645f42d2dfd90b1a063f199236",
+    "bytes": 1836367
+  },
+  "audit": {
+    "sha256": "368ed0b403f04e1264ad4d7b8834ac93c9da6354a1175af4c12ba7273e2ac725",
+    "bytes": 15699
+  }
+}

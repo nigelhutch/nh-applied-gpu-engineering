@@ -1,0 +1,2560 @@
+{
+  "runtime": "3.13.13",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "scope": "CPU single-process source-derived arithmetic and route model; __expf approximated by float32 input/result rounding of host math.exp; no HIP intrinsic, no GPU/runtime/performance",
+  "reference": "70-decimal-digit exact binary64 input conversion, stable max subtraction, Decimal exp/sum; results rounded binary64",
+  "pins": [
+    {
+      "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+      "name": "SoftMax.cu",
+      "url": "https://github.com/pytorch/pytorch/blob/4f8e8059e7f12c689ccad49d00b77f9286539c86/aten/src/ATen/native/cuda/SoftMax.cu",
+      "blob": "57ac123b93ad865cf0c402822463aaba37153628",
+      "file": "0_57ac123b93ad865cf0c402822463aaba37153628_SoftMax.cu",
+      "bytes": 78336,
+      "sha256": "698efab2cbf2eba7ed09216a1205d49862fbf0861bcbbf5fb927308eb2801f8a",
+      "actual_git_blob": "57ac123b93ad865cf0c402822463aaba37153628",
+      "status": "MATCH"
+    },
+    {
+      "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+      "name": "AccumulateType.h",
+      "url": "https://github.com/pytorch/pytorch/blob/4f8e8059e7f12c689ccad49d00b77f9286539c86/aten/src/ATen/AccumulateType.h",
+      "blob": "5f571a3e55c3248354b157fd490251b38ffda0c8",
+      "file": "1_5f571a3e55c3248354b157fd490251b38ffda0c8_AccumulateType.h",
+      "bytes": 535,
+      "sha256": "b55d82793598325e5a3f2279057acd33ae6cd87b99b7788463c57c29d33763dd",
+      "actual_git_blob": "5f571a3e55c3248354b157fd490251b38ffda0c8",
+      "status": "MATCH"
+    },
+    {
+      "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+      "name": "PersistentSoftmax.cuh",
+      "url": "https://github.com/pytorch/pytorch/blob/4f8e8059e7f12c689ccad49d00b77f9286539c86/aten/src/ATen/native/cuda/PersistentSoftmax.cuh",
+      "blob": "789519f0dc865403dad0eebfd7073b22f7fb56de",
+      "file": "2_789519f0dc865403dad0eebfd7073b22f7fb56de_PersistentSoftmax.cuh",
+      "bytes": 20713,
+      "sha256": "8d52dec895216d0364233908c0bc2e855f0ebea4563239cf5442368042659a65",
+      "actual_git_blob": "789519f0dc865403dad0eebfd7073b22f7fb56de",
+      "status": "MATCH"
+    },
+    {
+      "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+      "name": "Reduce.cuh",
+      "url": "https://github.com/pytorch/pytorch/blob/4f8e8059e7f12c689ccad49d00b77f9286539c86/aten/src/ATen/native/cuda/Reduce.cuh",
+      "blob": "61220e7d8e45e6b920b623775bce558d5867b09c",
+      "file": "3_61220e7d8e45e6b920b623775bce558d5867b09c_Reduce.cuh",
+      "bytes": 51973,
+      "sha256": "dfbddf1d484004f665737a67bd7504d036e6cb711515e4e577d294497dd2dc8e",
+      "actual_git_blob": "61220e7d8e45e6b920b623775bce558d5867b09c",
+      "status": "MATCH"
+    },
+    {
+      "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+      "name": "test_nn.py",
+      "url": "https://github.com/pytorch/pytorch/blob/4f8e8059e7f12c689ccad49d00b77f9286539c86/test/test_nn.py",
+      "blob": "4cc565da0cc4cbcf6c717a2a791e4bb66c80fb65",
+      "file": "4_4cc565da0cc4cbcf6c717a2a791e4bb66c80fb65_test_nn.py",
+      "status": "MISSING_LOCAL_FILE"
+    },
+    {
+      "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+      "name": "native_functions.yaml",
+      "url": "https://github.com/pytorch/pytorch/blob/4f8e8059e7f12c689ccad49d00b77f9286539c86/aten/src/ATen/native/native_functions.yaml",
+      "blob": "9713f5c5999ec63ca4664bb02efd0a000d7013cb",
+      "file": "5_9713f5c5999ec63ca4664bb02efd0a000d7013cb_native_functions.yaml",
+      "bytes": 635795,
+      "sha256": "32355f1d41fce3c30f1dee94ad6a210a8951369a8e80d36c697e773eee58506f",
+      "actual_git_blob": "9713f5c5999ec63ca4664bb02efd0a000d7013cb",
+      "status": "MATCH"
+    },
+    {
+      "ref": "815f7902dcb796702cbcdc3aa115353aaee3eb98",
+      "name": "SoftMax.cu",
+      "url": "https://github.com/pytorch/pytorch/blob/815f7902dcb796702cbcdc3aa115353aaee3eb98/aten/src/ATen/native/cuda/SoftMax.cu",
+      "blob": "57ac123b93ad865cf0c402822463aaba37153628",
+      "file": "0_57ac123b93ad865cf0c402822463aaba37153628_SoftMax.cu",
+      "bytes": 78336,
+      "sha256": "698efab2cbf2eba7ed09216a1205d49862fbf0861bcbbf5fb927308eb2801f8a",
+      "actual_git_blob": "57ac123b93ad865cf0c402822463aaba37153628",
+      "status": "MATCH"
+    },
+    {
+      "ref": "815f7902dcb796702cbcdc3aa115353aaee3eb98",
+      "name": "AccumulateType.h",
+      "url": "https://github.com/pytorch/pytorch/blob/815f7902dcb796702cbcdc3aa115353aaee3eb98/aten/src/ATen/AccumulateType.h",
+      "blob": "5f571a3e55c3248354b157fd490251b38ffda0c8",
+      "file": "1_5f571a3e55c3248354b157fd490251b38ffda0c8_AccumulateType.h",
+      "bytes": 535,
+      "sha256": "b55d82793598325e5a3f2279057acd33ae6cd87b99b7788463c57c29d33763dd",
+      "actual_git_blob": "5f571a3e55c3248354b157fd490251b38ffda0c8",
+      "status": "MATCH"
+    },
+    {
+      "ref": "815f7902dcb796702cbcdc3aa115353aaee3eb98",
+      "name": "PersistentSoftmax.cuh",
+      "url": "https://github.com/pytorch/pytorch/blob/815f7902dcb796702cbcdc3aa115353aaee3eb98/aten/src/ATen/native/cuda/PersistentSoftmax.cuh",
+      "blob": "789519f0dc865403dad0eebfd7073b22f7fb56de",
+      "file": "2_789519f0dc865403dad0eebfd7073b22f7fb56de_PersistentSoftmax.cuh",
+      "bytes": 20713,
+      "sha256": "8d52dec895216d0364233908c0bc2e855f0ebea4563239cf5442368042659a65",
+      "actual_git_blob": "789519f0dc865403dad0eebfd7073b22f7fb56de",
+      "status": "MATCH"
+    },
+    {
+      "ref": "815f7902dcb796702cbcdc3aa115353aaee3eb98",
+      "name": "Reduce.cuh",
+      "url": "https://github.com/pytorch/pytorch/blob/815f7902dcb796702cbcdc3aa115353aaee3eb98/aten/src/ATen/native/cuda/Reduce.cuh",
+      "blob": "61220e7d8e45e6b920b623775bce558d5867b09c",
+      "file": "3_61220e7d8e45e6b920b623775bce558d5867b09c_Reduce.cuh",
+      "bytes": 51973,
+      "sha256": "dfbddf1d484004f665737a67bd7504d036e6cb711515e4e577d294497dd2dc8e",
+      "actual_git_blob": "61220e7d8e45e6b920b623775bce558d5867b09c",
+      "status": "MATCH"
+    },
+    {
+      "ref": "815f7902dcb796702cbcdc3aa115353aaee3eb98",
+      "name": "test_nn.py",
+      "url": "https://github.com/pytorch/pytorch/blob/815f7902dcb796702cbcdc3aa115353aaee3eb98/test/test_nn.py",
+      "blob": "4cc565da0cc4cbcf6c717a2a791e4bb66c80fb65",
+      "file": "4_4cc565da0cc4cbcf6c717a2a791e4bb66c80fb65_test_nn.py",
+      "status": "MISSING_LOCAL_FILE"
+    },
+    {
+      "ref": "815f7902dcb796702cbcdc3aa115353aaee3eb98",
+      "name": "native_functions.yaml",
+      "url": "https://github.com/pytorch/pytorch/blob/815f7902dcb796702cbcdc3aa115353aaee3eb98/aten/src/ATen/native/native_functions.yaml",
+      "blob": "9713f5c5999ec63ca4664bb02efd0a000d7013cb",
+      "file": "5_9713f5c5999ec63ca4664bb02efd0a000d7013cb_native_functions.yaml",
+      "bytes": 635795,
+      "sha256": "32355f1d41fce3c30f1dee94ad6a210a8951369a8e80d36c697e773eee58506f",
+      "actual_git_blob": "9713f5c5999ec63ca4664bb02efd0a000d7013cb",
+      "status": "MATCH"
+    },
+    {
+      "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+      "name": "SoftMax.cu",
+      "url": "https://github.com/pytorch/pytorch/blob/3d3aa833db84eed6b7f5595cb5f162c2f78300a4/aten/src/ATen/native/cuda/SoftMax.cu",
+      "blob": "f27d76256cdb3f5cc223fcebfc44370ed7371785",
+      "file": "0_f27d76256cdb3f5cc223fcebfc44370ed7371785_SoftMax.cu",
+      "bytes": 65699,
+      "sha256": "dc9489795218bf526f98bdfe0ac1b462fee6ba4a777c1a29e699271a4e2c0c5a",
+      "actual_git_blob": "f27d76256cdb3f5cc223fcebfc44370ed7371785",
+      "status": "MATCH"
+    },
+    {
+      "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+      "name": "AccumulateType.h",
+      "url": "https://github.com/pytorch/pytorch/blob/3d3aa833db84eed6b7f5595cb5f162c2f78300a4/aten/src/ATen/AccumulateType.h",
+      "blob": "0829853a97979075e3b83d8c917ad7289ddb0e1d",
+      "file": "1_0829853a97979075e3b83d8c917ad7289ddb0e1d_AccumulateType.h",
+      "bytes": 6111,
+      "sha256": "f1defbdc257362abe5c4530baf558bb58880d8d5522b411da12b466cf6de7c08",
+      "actual_git_blob": "0829853a97979075e3b83d8c917ad7289ddb0e1d",
+      "status": "MATCH"
+    },
+    {
+      "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+      "name": "PersistentSoftmax.cuh",
+      "url": "https://github.com/pytorch/pytorch/blob/3d3aa833db84eed6b7f5595cb5f162c2f78300a4/aten/src/ATen/native/cuda/PersistentSoftmax.cuh",
+      "blob": "f0871fa0ead6fd19f31b45623864393741080b3e",
+      "file": "2_f0871fa0ead6fd19f31b45623864393741080b3e_PersistentSoftmax.cuh",
+      "bytes": 17983,
+      "sha256": "332061c98b3293713deb87debd495fced86b7d3a6bea3472dc8d09660270eb93",
+      "actual_git_blob": "f0871fa0ead6fd19f31b45623864393741080b3e",
+      "status": "MATCH"
+    },
+    {
+      "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+      "name": "Reduce.cuh",
+      "url": "https://github.com/pytorch/pytorch/blob/3d3aa833db84eed6b7f5595cb5f162c2f78300a4/aten/src/ATen/native/cuda/Reduce.cuh",
+      "blob": "91cd5a2a099384a59333cd0811354c8cceb928e0",
+      "file": "3_91cd5a2a099384a59333cd0811354c8cceb928e0_Reduce.cuh",
+      "bytes": 51879,
+      "sha256": "ba9ce05d639e9b3fd4335c5d278ae985ea8858f365d33ad2d0ab44c9eb020c34",
+      "actual_git_blob": "91cd5a2a099384a59333cd0811354c8cceb928e0",
+      "status": "MATCH"
+    },
+    {
+      "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+      "name": "test_nn.py",
+      "url": "https://github.com/pytorch/pytorch/blob/3d3aa833db84eed6b7f5595cb5f162c2f78300a4/test/test_nn.py",
+      "blob": "45df16ca6f4081f1c25078e830d0dad23206eddb",
+      "file": "4_45df16ca6f4081f1c25078e830d0dad23206eddb_test_nn.py",
+      "bytes": 651882,
+      "sha256": "f3258fb8024807b5779e548d83c4239dd21384ebc98b790c1f930eef76300cf5",
+      "actual_git_blob": "45df16ca6f4081f1c25078e830d0dad23206eddb",
+      "status": "MATCH"
+    },
+    {
+      "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+      "name": "native_functions.yaml",
+      "url": "https://github.com/pytorch/pytorch/blob/3d3aa833db84eed6b7f5595cb5f162c2f78300a4/aten/src/ATen/native/native_functions.yaml",
+      "blob": "db737962fd7bc22cd6e002d4f82128def325f0ca",
+      "file": "5_db737962fd7bc22cd6e002d4f82128def325f0ca_native_functions.yaml",
+      "bytes": 618114,
+      "sha256": "29c55ccb397ea85a392eed7e176813a781dde1925bfc0f6c0a1fda635a421a83",
+      "actual_git_blob": "db737962fd7bc22cd6e002d4f82128def325f0ca",
+      "status": "MATCH"
+    },
+    {
+      "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+      "name": "headeronly_AccumulateType.h",
+      "url": "https://github.com/pytorch/pytorch/blob/4f8e8059e7f12c689ccad49d00b77f9286539c86/torch/headeronly/core/AccumulateType.h",
+      "blob": "6cf1051216676db32b6edfd5299635f4fdb3810b",
+      "file": "extra_6cf1051216676db32b6edfd5299635f4fdb3810b_headeronly_AccumulateType.h",
+      "bytes": 7733,
+      "sha256": "7c0c470577bbf9c16b3b0bf3fccd9825cad24f1fbe77aaff8f17d9727164a50a",
+      "actual_git_blob": "6cf1051216676db32b6edfd5299635f4fdb3810b",
+      "status": "MATCH"
+    },
+    {
+      "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+      "name": "SoftMax.cpp",
+      "url": "https://github.com/pytorch/pytorch/blob/3d3aa833db84eed6b7f5595cb5f162c2f78300a4/aten/src/ATen/native/SoftMax.cpp",
+      "blob": "fa83f3b6122fcb7b027aabaa9260e2850cd26fc6",
+      "file": "extra_fa83f3b6122fcb7b027aabaa9260e2850cd26fc6_SoftMax.cpp",
+      "bytes": 21522,
+      "sha256": "8a0d0be6b730a8e2850c13e7f2618d87790276cc8d43c97fae4fe7608f6247dd",
+      "actual_git_blob": "fa83f3b6122fcb7b027aabaa9260e2850cd26fc6",
+      "status": "MATCH"
+    },
+    {
+      "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+      "name": "SoftMax.cpp",
+      "url": "https://github.com/pytorch/pytorch/blob/4f8e8059e7f12c689ccad49d00b77f9286539c86/aten/src/ATen/native/SoftMax.cpp",
+      "blob": "5f7aad92ae71296fbf910a3178a2d280dd1e274a",
+      "file": "extra_5f7aad92ae71296fbf910a3178a2d280dd1e274a_SoftMax.cpp",
+      "bytes": 21985,
+      "sha256": "1bc046a5669c2427c44a8c972986a73143edfff4478227f0259e55b47f9e3f02",
+      "actual_git_blob": "5f7aad92ae71296fbf910a3178a2d280dd1e274a",
+      "status": "MATCH"
+    },
+    {
+      "file": "HIP_7_2_4_clang_hip_math.h",
+      "blob": "2268f527dc1e46f5319651fbd52d94c0df4a4f57",
+      "ref": "f58b06dce1f9c15707c5f808fd002e18c2accf7e",
+      "name": "clang/lib/Headers/__clang_hip_math.h",
+      "bytes": 38363,
+      "sha256": "de239ed4fcf1fc64ec4c4f6d3dddfffa8cd2c253b58c27923b8099e0baa48fe3",
+      "actual_git_blob": "2268f527dc1e46f5319651fbd52d94c0df4a4f57",
+      "status": "MATCH"
+    }
+  ],
+  "anchors": {
+    "reporter": [
+      {
+        "line": 93,
+        "text": "struct SoftMaxForwardWithMulEpilogue {"
+      },
+      {
+        "line": 94,
+        "text": "__device__ __forceinline__ SoftMaxForwardWithMulEpilogue(AccumT max_input, AccumT sum)"
+      },
+      {
+        "line": 99,
+        "text": "return static_cast<OutT>(__expf(input - max_input) * sum);"
+      },
+      {
+        "line": 262,
+        "text": "__global__ void cunn_SpatialSoftMaxForward("
+      },
+      {
+        "line": 398,
+        "text": "struct SumExpfFloat"
+      },
+      {
+        "line": 400,
+        "text": "__device__ __forceinline__ SumExpfFloat(AccumT v)"
+      },
+      {
+        "line": 404,
+        "text": "return sum + __expf(v - max_k);"
+      },
+      {
+        "line": 475,
+        "text": "T blockReduceWarpInverse(T* smem_cache, T value, const Reduction<T>& op, T defaultVal)"
+      },
+      {
+        "line": 720,
+        "text": "accscalar_t threadExp = ilpReduce<SumExpfFloat, ILP, scalar_t, accscalar_t>("
+      },
+      {
+        "line": 721,
+        "text": "shift, input, classes, SumExpfFloat<scalar_t, accscalar_t>(max_k), static_cast<accscalar_t>(0));"
+      },
+      {
+        "line": 722,
+        "text": "accscalar_t sumAll = blockReduceWarpInverse<Add, accscalar_t>(sdata, threadExp,"
+      },
+      {
+        "line": 858,
+        "text": "SumExpfFloat<scalar_t, accscalar_t> sumExpFunc(max_k);"
+      },
+      {
+        "line": 867,
+        "text": "accscalar_t sumAll = blockReduceWarpInverse<Add, accscalar_t>(smem_reduction_cache, threadExp,"
+      },
+      {
+        "line": 1068,
+        "text": "Tensor host_softmax(const Tensor & input_, const int64_t dim_, const bool half_to_float, const Tensor& output){"
+      },
+      {
+        "line": 1069,
+        "text": "if (half_to_float) {"
+      },
+      {
+        "line": 1094,
+        "text": "if (!half_to_float) {"
+      },
+      {
+        "line": 1097,
+        "text": "if (dim_size <= 2048 && dim_size*sizeof(scalar_t) <= 8192) {"
+      },
+      {
+        "line": 1112,
+        "text": "if (dim_size % ILP == 0) {"
+      },
+      {
+        "line": 1128,
+        "text": "can_use_smem &= !(dim_size % ILP);"
+      },
+      {
+        "line": 1188,
+        "text": "if (dim_size <= 1024 && dim_size*sizeof(scalar_t) <= 4096) {"
+      },
+      {
+        "line": 1203,
+        "text": "if (dim_size % ILP == 0) {"
+      },
+      {
+        "line": 1219,
+        "text": "can_use_smem &= !(dim_size % ILP);"
+      },
+      {
+        "line": 1246,
+        "text": "if (!half_to_float) {"
+      },
+      {
+        "line": 1248,
+        "text": "&cunn_SpatialSoftMaxForward<scalar_t, accscalar_t, scalar_t, index_t, Epilogue>,"
+      },
+      {
+        "line": 1251,
+        "text": "cunn_SpatialSoftMaxForward<scalar_t, accscalar_t, scalar_t, index_t, Epilogue>"
+      },
+      {
+        "line": 1257,
+        "text": "&cunn_SpatialSoftMaxForward<scalar_t, accscalar_t, accscalar_t, index_t, Epilogue>,"
+      },
+      {
+        "line": 1260,
+        "text": "cunn_SpatialSoftMaxForward<scalar_t, accscalar_t, accscalar_t, index_t, Epilogue>"
+      },
+      {
+        "line": 1285,
+        "text": "can_use_smem &= !(dim_size % ILP);"
+      },
+      {
+        "line": 1306,
+        "text": "void host_softmax_backward(const Tensor &grad_, const Tensor &output_, int64_t dim_, bool half_to_float, const Tensor &gI){"
+      },
+      {
+        "line": 1330,
+        "text": "if (!half_to_float) {"
+      },
+      {
+        "line": 1331,
+        "text": "if (dim_size <= 1024 && dim_size*sizeof(scalar_t) <= 4096) {"
+      },
+      {
+        "line": 1349,
+        "text": "if (dim_size <= 1024 && dim_size*sizeof(scalar_t) <= 4096) {"
+      },
+      {
+        "line": 1373,
+        "text": "if (!half_to_float) {"
+      },
+      {
+        "line": 1406,
+        "text": "const bool half_to_float,"
+      },
+      {
+        "line": 1408,
+        "text": "host_softmax<LogSoftMaxForwardEpilogue, LogSoftMaxForwardEpilogue, true, false>(input, dim, half_to_float, output);"
+      },
+      {
+        "line": 1417,
+        "text": "bool half_to_float = grad.scalar_type() != input_dtype;"
+      },
+      {
+        "line": 1418,
+        "text": "if (half_to_float) {"
+      },
+      {
+        "line": 1424,
+        "text": "host_softmax_backward<LogSoftMaxBackwardEpilogue, true>(grad, output, dim, half_to_float, grad_input);"
+      },
+      {
+        "line": 1430,
+        "text": "const bool half_to_float,"
+      },
+      {
+        "line": 1433,
+        "text": "host_softmax<SoftMaxForwardEpilogue, SoftMaxForwardWithMulEpilogue, false, true>(input, dim, half_to_float, output);"
+      },
+      {
+        "line": 1435,
+        "text": "host_softmax<SoftMaxForwardEpilogue, SoftMaxForwardWithMulEpilogue, false, false>(input, dim, half_to_float, output);"
+      },
+      {
+        "line": 1445,
+        "text": "bool half_to_float = grad.scalar_type() != input_dtype;"
+      },
+      {
+        "line": 1446,
+        "text": "if (half_to_float) {"
+      },
+      {
+        "line": 1453,
+        "text": "host_softmax_backward<SoftMaxBackwardEpilogue, false>(tmp, output, dim, half_to_float, grad_input);"
+      }
+    ],
+    "main": [
+      {
+        "line": 96,
+        "text": "struct SoftMaxForwardWithMulEpilogue {"
+      },
+      {
+        "line": 97,
+        "text": "__device__ __forceinline__ SoftMaxForwardWithMulEpilogue(AccumT max_input, AccumT sum)"
+      },
+      {
+        "line": 102,
+        "text": "return static_cast<OutT>(__expf(input - max_input) * sum);"
+      },
+      {
+        "line": 292,
+        "text": "__global__ void cunn_SpatialSoftMaxForward("
+      },
+      {
+        "line": 428,
+        "text": "struct SumExpfFloat"
+      },
+      {
+        "line": 430,
+        "text": "__device__ __forceinline__ SumExpfFloat(AccumT v)"
+      },
+      {
+        "line": 434,
+        "text": "return sum + __expf(v - max_k);"
+      },
+      {
+        "line": 505,
+        "text": "T blockReduceWarpInverse(T* smem_cache, T value, const Reduction<T>& op, T defaultVal)"
+      },
+      {
+        "line": 750,
+        "text": "accscalar_t threadExp = ilpReduce<SumExpfFloat, ILP, scalar_t, accscalar_t>("
+      },
+      {
+        "line": 751,
+        "text": "shift, input, classes, SumExpfFloat<scalar_t, accscalar_t>(max_k), static_cast<accscalar_t>(0));"
+      },
+      {
+        "line": 752,
+        "text": "accscalar_t sumAll = blockReduceWarpInverse<Add, accscalar_t>(sdata, threadExp,"
+      },
+      {
+        "line": 860,
+        "text": "static inline bool use_persistent_softmax_forward(int64_t dim_size, int64_t elem_size) {"
+      },
+      {
+        "line": 875,
+        "text": "// With with_mul it uses cunn_SoftMaxForwardGmem's arithmetic (SumExpfFloat,"
+      },
+      {
+        "line": 876,
+        "text": "// blockReduceWarpInverse, EpilogueWithMul) at blockDim.x =="
+      },
+      {
+        "line": 887,
+        "text": "template <int ILP, int vecs_per_thread, bool with_mul, typename scalar_t, typename accscalar_t, typename outscalar_t, template <typename, typename, typename> class Epilogue>"
+      },
+      {
+        "line": 919,
+        "text": "using SumExpT = std::conditional_t<with_mul, SumExpfFloat<scalar_t, accscalar_t>, SumExpFloat<scalar_t, accscalar_t>>;"
+      },
+      {
+        "line": 932,
+        "text": "if constexpr (with_mul) {"
+      },
+      {
+        "line": 933,
+        "text": "sumAll = blockReduceWarpInverse<Add, accscalar_t>(sdata, threadExp, Add<accscalar_t>(), static_cast<accscalar_t>(0));"
+      },
+      {
+        "line": 982,
+        "text": "// !half_to_float."
+      },
+      {
+        "line": 986,
+        "text": "if (use_persistent_softmax_forward(dim_size, elem_size) || vec_bytes == 0) {"
+      },
+      {
+        "line": 1007,
+        "text": "template <int ILP, bool with_mul, typename scalar_t, typename accscalar_t, template <typename, typename, typename> class Epilogue>"
+      },
+      {
+        "line": 1011,
+        "text": "const dim3 block(with_mul ? kSoftmaxForwardGmemThreads : softmax_forward_reg_vec_block_size(num_vecs));"
+      },
+      {
+        "line": 1015,
+        "text": "cunn_SoftMaxForwardRegVec<ILP, 1, with_mul, scalar_t, accscalar_t, scalar_t, Epilogue><<<grid, block, smem_reduction_sz, stream>>>(output, input, dim_size);"
+      },
+      {
+        "line": 1018,
+        "text": "cunn_SoftMaxForwardRegVec<ILP, 2, with_mul, scalar_t, accscalar_t, scalar_t, Epilogue><<<grid, block, smem_reduction_sz, stream>>>(output, input, dim_size);"
+      },
+      {
+        "line": 1021,
+        "text": "cunn_SoftMaxForwardRegVec<ILP, 3, with_mul, scalar_t, accscalar_t, scalar_t, Epilogue><<<grid, block, smem_reduction_sz, stream>>>(output, input, dim_size);"
+      },
+      {
+        "line": 1025,
+        "text": "cunn_SoftMaxForwardRegVec<ILP, 4, with_mul, scalar_t, accscalar_t, scalar_t, Epilogue><<<grid, block, smem_reduction_sz, stream>>>(output, input, dim_size);"
+      },
+      {
+        "line": 1042,
+        "text": "constexpr bool with_mul = use_fast_softmax;"
+      },
+      {
+        "line": 1044,
+        "text": "if constexpr (with_mul) {"
+      },
+      {
+        "line": 1051,
+        "text": "if constexpr (with_mul) {"
+      },
+      {
+        "line": 1097,
+        "text": "SumExpfFloat<scalar_t, accscalar_t> sumExpFunc(max_k);"
+      },
+      {
+        "line": 1106,
+        "text": "accscalar_t sumAll = blockReduceWarpInverse<Add, accscalar_t>(smem_reduction_cache, threadExp,"
+      },
+      {
+        "line": 1307,
+        "text": "Tensor host_softmax(const Tensor & input_, const int64_t dim_, const bool half_to_float, const Tensor& output){"
+      },
+      {
+        "line": 1308,
+        "text": "if (half_to_float) {"
+      },
+      {
+        "line": 1332,
+        "text": "if (!half_to_float && at::cuda::detail::is_gfx1250(input.device().index()) &&"
+      },
+      {
+        "line": 1341,
+        "text": "if (!half_to_float) {"
+      },
+      {
+        "line": 1344,
+        "text": "if (use_persistent_softmax_forward(dim_size, sizeof(scalar_t))) {"
+      },
+      {
+        "line": 1359,
+        "text": "if (dim_size % ILP == 0) {"
+      },
+      {
+        "line": 1375,
+        "text": "can_use_smem &= !(dim_size % ILP);"
+      },
+      {
+        "line": 1435,
+        "text": "if (use_persistent_softmax_forward(dim_size, sizeof(scalar_t))) {"
+      },
+      {
+        "line": 1450,
+        "text": "if (dim_size % ILP == 0) {"
+      },
+      {
+        "line": 1466,
+        "text": "can_use_smem &= !(dim_size % ILP);"
+      },
+      {
+        "line": 1493,
+        "text": "if (!half_to_float) {"
+      },
+      {
+        "line": 1495,
+        "text": "&cunn_SpatialSoftMaxForward<scalar_t, accscalar_t, scalar_t, index_t, Epilogue>,"
+      },
+      {
+        "line": 1498,
+        "text": "cunn_SpatialSoftMaxForward<scalar_t, accscalar_t, scalar_t, index_t, Epilogue>"
+      },
+      {
+        "line": 1504,
+        "text": "&cunn_SpatialSoftMaxForward<scalar_t, accscalar_t, accscalar_t, index_t, Epilogue>,"
+      },
+      {
+        "line": 1507,
+        "text": "cunn_SpatialSoftMaxForward<scalar_t, accscalar_t, accscalar_t, index_t, Epilogue>"
+      },
+      {
+        "line": 1532,
+        "text": "can_use_smem &= !(dim_size % ILP);"
+      },
+      {
+        "line": 1553,
+        "text": "void host_softmax_backward(const Tensor &grad_, const Tensor &output_, int64_t dim_, bool half_to_float, const Tensor &gI){"
+      },
+      {
+        "line": 1577,
+        "text": "if (!half_to_float) {"
+      },
+      {
+        "line": 1578,
+        "text": "if (dim_size <= 1024 && dim_size*sizeof(scalar_t) <= 4096) {"
+      },
+      {
+        "line": 1596,
+        "text": "if (dim_size <= 1024 && dim_size*sizeof(scalar_t) <= 4096) {"
+      },
+      {
+        "line": 1623,
+        "text": "if (!half_to_float) {"
+      },
+      {
+        "line": 1657,
+        "text": "const bool half_to_float,"
+      },
+      {
+        "line": 1659,
+        "text": "host_softmax<LogSoftMaxForwardEpilogue, LogSoftMaxForwardEpilogue, true, false>(input, dim, half_to_float, output);"
+      },
+      {
+        "line": 1668,
+        "text": "bool half_to_float = grad.scalar_type() != input_dtype;"
+      },
+      {
+        "line": 1669,
+        "text": "if (half_to_float) {"
+      },
+      {
+        "line": 1675,
+        "text": "host_softmax_backward<LogSoftMaxBackwardEpilogue, true>(grad, output, dim, half_to_float, grad_input);"
+      },
+      {
+        "line": 1681,
+        "text": "const bool half_to_float,"
+      },
+      {
+        "line": 1684,
+        "text": "host_softmax<SoftMaxForwardEpilogue, SoftMaxForwardWithMulEpilogue, false, true>(input, dim, half_to_float, output);"
+      },
+      {
+        "line": 1686,
+        "text": "host_softmax<SoftMaxForwardEpilogue, SoftMaxForwardWithMulEpilogue, false, false>(input, dim, half_to_float, output);"
+      },
+      {
+        "line": 1696,
+        "text": "bool half_to_float = grad.scalar_type() != input_dtype;"
+      },
+      {
+        "line": 1697,
+        "text": "if (half_to_float) {"
+      },
+      {
+        "line": 1704,
+        "text": "host_softmax_backward<SoftMaxBackwardEpilogue, false>(tmp, output, dim, half_to_float, grad_input);"
+      }
+    ],
+    "hip": [
+      {
+        "line": 200,
+        "text": "float __expf(float __x) {"
+      },
+      {
+        "line": 831,
+        "text": "double exp(double __x) { return __ocml_exp_f64(__x); }"
+      }
+    ],
+    "old_acc": [
+      {
+        "line": 130,
+        "text": "CUDA_ACC_TYPE(BFloat16, float)"
+      },
+      {
+        "line": 131,
+        "text": "CUDA_ACC_TYPE(Half, float)"
+      },
+      {
+        "line": 136,
+        "text": "CUDA_ACC_TYPE(float, float)"
+      },
+      {
+        "line": 137,
+        "text": "CUDA_ACC_TYPE(double, double)"
+      }
+    ],
+    "new_acc": [
+      {
+        "line": 137,
+        "text": "TORCH_HEADERONLY_CUDA_ACC_TYPE(BFloat16, float)"
+      },
+      {
+        "line": 138,
+        "text": "TORCH_HEADERONLY_CUDA_ACC_TYPE(Half, float)"
+      },
+      {
+        "line": 143,
+        "text": "TORCH_HEADERONLY_CUDA_ACC_TYPE(float, float)"
+      },
+      {
+        "line": 144,
+        "text": "TORCH_HEADERONLY_CUDA_ACC_TYPE(double, double)"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "width": 1023,
+      "kind": "seed0",
+      "route_gfx950": "persistent",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 1.1102230246251565e-16,
+          "max_rel": 2.106220552133816e-15,
+          "largest_weight_scaled_abs": 1.526275067154452e-16,
+          "sum_error": 2.220446049250313e-16,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 1.1102230246251565e-16,
+          "max_rel": 2.106220552133816e-15,
+          "largest_weight_scaled_abs": 1.526275067154452e-16,
+          "sum_error": 2.220446049250313e-16,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 1.1102230246251565e-16,
+          "max_rel": 2.106220552133816e-15,
+          "largest_weight_scaled_abs": 1.526275067154452e-16,
+          "sum_error": 2.220446049250313e-16,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 1.1102230246251565e-16,
+          "max_rel": 2.106220552133816e-15,
+          "largest_weight_scaled_abs": 1.526275067154452e-16,
+          "sum_error": 2.220446049250313e-16,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 1023,
+      "kind": "seed29",
+      "route_gfx950": "persistent",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 6.938893903907228e-18,
+          "max_rel": 1.988450366443297e-15,
+          "largest_weight_scaled_abs": 1.2343139279566815e-17,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 6.938893903907228e-18,
+          "max_rel": 1.988450366443297e-15,
+          "largest_weight_scaled_abs": 1.2343139279566815e-17,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 6.938893903907228e-18,
+          "max_rel": 1.988450366443297e-15,
+          "largest_weight_scaled_abs": 1.2343139279566815e-17,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 6.938893903907228e-18,
+          "max_rel": 1.988450366443297e-15,
+          "largest_weight_scaled_abs": 1.2343139279566815e-17,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 1023,
+      "kind": "zeros",
+      "route_gfx950": "persistent",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 1023,
+      "kind": "wide",
+      "route_gfx950": "persistent",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 1023,
+      "kind": "translation",
+      "route_gfx950": "persistent",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 1.734723475976807e-18,
+          "max_rel": 2.327171731217357e-16,
+          "largest_weight_scaled_abs": 1.1763540272152285e-16,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 1.734723475976807e-18,
+          "max_rel": 2.327171731217357e-16,
+          "largest_weight_scaled_abs": 1.1763540272152285e-16,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 1.734723475976807e-18,
+          "max_rel": 2.327171731217357e-16,
+          "largest_weight_scaled_abs": 1.1763540272152285e-16,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 1.734723475976807e-18,
+          "max_rel": 2.327171731217357e-16,
+          "largest_weight_scaled_abs": 1.1763540272152285e-16,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        }
+      },
+      "translation_exact_in_model": true
+    },
+    {
+      "width": 1024,
+      "kind": "seed0",
+      "route_gfx950": "persistent",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 1.1102230246251565e-16,
+          "max_rel": 2.1422009162669633e-15,
+          "largest_weight_scaled_abs": 1.5262752007452655e-16,
+          "sum_error": 2.220446049250313e-16,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 1.1102230246251565e-16,
+          "max_rel": 2.1422009162669633e-15,
+          "largest_weight_scaled_abs": 1.5262752007452655e-16,
+          "sum_error": 2.220446049250313e-16,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 1.1102230246251565e-16,
+          "max_rel": 2.1422009162669633e-15,
+          "largest_weight_scaled_abs": 1.5262752007452655e-16,
+          "sum_error": 2.220446049250313e-16,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 1.1102230246251565e-16,
+          "max_rel": 2.1422009162669633e-15,
+          "largest_weight_scaled_abs": 1.5262752007452655e-16,
+          "sum_error": 2.220446049250313e-16,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 1024,
+      "kind": "seed29",
+      "route_gfx950": "persistent",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 6.938893903907228e-18,
+          "max_rel": 1.933089642307572e-15,
+          "largest_weight_scaled_abs": 1.2343184469421195e-17,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 6.938893903907228e-18,
+          "max_rel": 1.933089642307572e-15,
+          "largest_weight_scaled_abs": 1.2343184469421195e-17,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 6.938893903907228e-18,
+          "max_rel": 1.933089642307572e-15,
+          "largest_weight_scaled_abs": 1.2343184469421195e-17,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 6.938893903907228e-18,
+          "max_rel": 1.933089642307572e-15,
+          "largest_weight_scaled_abs": 1.2343184469421195e-17,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 1024,
+      "kind": "zeros",
+      "route_gfx950": "persistent",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 1024,
+      "kind": "wide",
+      "route_gfx950": "persistent",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 8.673617379884035e-19,
+          "max_rel": 2.0559062729162253e-16,
+          "largest_weight_scaled_abs": 1.1120686665712375e-16,
+          "sum_error": 1.1102230246251565e-16,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 8.673617379884035e-19,
+          "max_rel": 2.0559062729162253e-16,
+          "largest_weight_scaled_abs": 1.1120686665712375e-16,
+          "sum_error": 1.1102230246251565e-16,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 8.673617379884035e-19,
+          "max_rel": 2.0559062729162253e-16,
+          "largest_weight_scaled_abs": 1.1120686665712375e-16,
+          "sum_error": 1.1102230246251565e-16,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 8.673617379884035e-19,
+          "max_rel": 2.0559062729162253e-16,
+          "largest_weight_scaled_abs": 1.1120686665712375e-16,
+          "sum_error": 1.1102230246251565e-16,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 1024,
+      "kind": "translation",
+      "route_gfx950": "persistent",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 1.734723475976807e-18,
+          "max_rel": 2.248784109582845e-16,
+          "largest_weight_scaled_abs": 1.1763541338003226e-16,
+          "sum_error": 1.1102230246251565e-16,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 1.734723475976807e-18,
+          "max_rel": 2.248784109582845e-16,
+          "largest_weight_scaled_abs": 1.1763541338003226e-16,
+          "sum_error": 1.1102230246251565e-16,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 1.734723475976807e-18,
+          "max_rel": 2.248784109582845e-16,
+          "largest_weight_scaled_abs": 1.1763541338003226e-16,
+          "sum_error": 1.1102230246251565e-16,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 1.734723475976807e-18,
+          "max_rel": 2.248784109582845e-16,
+          "largest_weight_scaled_abs": 1.1763541338003226e-16,
+          "sum_error": 1.1102230246251565e-16,
+          "lost_nonzero": 0
+        }
+      },
+      "translation_exact_in_model": true
+    },
+    {
+      "width": 1025,
+      "kind": "seed0",
+      "route_gfx950": "Fast",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 4.558503241547385e-09,
+          "max_rel": 9.813175986952674e-07,
+          "largest_weight_scaled_abs": 6.2667863085199385e-09,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 1.1102230246251565e-16,
+          "max_rel": 1.967369305075493e-15,
+          "largest_weight_scaled_abs": 1.5262752007526904e-16,
+          "sum_error": 2.220446049250313e-16,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 2.8529994096360145e-09,
+          "max_rel": 9.875843786531197e-07,
+          "largest_weight_scaled_abs": 3.922150910317959e-09,
+          "sum_error": 6.266786090058929e-09,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 4.558503241547385e-09,
+          "max_rel": 6.266788210989996e-09,
+          "largest_weight_scaled_abs": 6.2667863085199385e-09,
+          "sum_error": 6.266786201081231e-09,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 1025,
+      "kind": "seed29",
+      "route_gfx950": "Fast",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 9.546694101914e-09,
+          "max_rel": 9.624582655912989e-07,
+          "largest_weight_scaled_abs": 1.698205202916183e-08,
+          "sum_error": 1.1102230246251565e-16,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 1.1102230246251565e-16,
+          "max_rel": 2.053743723577671e-15,
+          "largest_weight_scaled_abs": 1.9749103686456072e-16,
+          "sum_error": 1.1102230246251565e-16,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 6.154282819470502e-09,
+          "max_rel": 9.454762297361886e-07,
+          "largest_weight_scaled_abs": 1.09474913437806e-08,
+          "sum_error": 1.6982051986857982e-08,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 9.546694101914e-09,
+          "max_rel": 1.6982053922303878e-08,
+          "largest_weight_scaled_abs": 1.698205202916183e-08,
+          "sum_error": 1.6982051986857982e-08,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 1025,
+      "kind": "zeros",
+      "route_gfx950": "Fast",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 1025,
+      "kind": "wide",
+      "route_gfx950": "Fast",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 5.202187205316511e-11,
+          "max_rel": 1.0,
+          "largest_weight_scaled_abs": 6.689007031640922e-09,
+          "sum_error": 0.0,
+          "lost_nonzero": 558
+        },
+        "candidate": {
+          "max_abs": 4.336808689942018e-19,
+          "max_rel": 1.9999073047548661e-16,
+          "largest_weight_scaled_abs": 5.576297560429421e-17,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 7.115964935355823e-11,
+          "max_rel": 1.0,
+          "largest_weight_scaled_abs": 9.149755210819895e-09,
+          "sum_error": 6.689007125970647e-09,
+          "lost_nonzero": 558
+        },
+        "num_fixed_only": {
+          "max_abs": 5.202187205316511e-11,
+          "max_rel": 6.689007166051184e-09,
+          "largest_weight_scaled_abs": 6.689007031640922e-09,
+          "sum_error": 6.689007014948345e-09,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 1025,
+      "kind": "translation",
+      "route_gfx950": "Fast",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 1.8702523210678557e-10,
+          "max_rel": 4.744529145882481e-08,
+          "largest_weight_scaled_abs": 1.2682593713432693e-08,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 1.734723475976807e-18,
+          "max_rel": 2.327172212818817e-16,
+          "largest_weight_scaled_abs": 1.1763542706582926e-16,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 1.6393723184515707e-10,
+          "max_rel": 4.6417127367869005e-08,
+          "largest_weight_scaled_abs": 1.1116945465464348e-08,
+          "sum_error": 3.3144775812843363e-09,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 4.8877298042260264e-11,
+          "max_rel": 3.3144777046363333e-09,
+          "largest_weight_scaled_abs": 3.3144774418801833e-09,
+          "sum_error": 3.314477470262034e-09,
+          "lost_nonzero": 0
+        }
+      },
+      "translation_exact_in_model": true
+    },
+    {
+      "width": 1026,
+      "kind": "seed0",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": true,
+      "metrics": {
+        "baseline": {
+          "max_abs": 4.558500910079033e-09,
+          "max_rel": 9.813176017912836e-07,
+          "largest_weight_scaled_abs": 6.26678315125364e-09,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 1.1102230246251565e-16,
+          "max_rel": 2.1798355252310538e-15,
+          "largest_weight_scaled_abs": 1.5262752124215678e-16,
+          "sum_error": 2.220446049250313e-16,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 2.852999385349886e-09,
+          "max_rel": 9.87584378492187e-07,
+          "largest_weight_scaled_abs": 3.922150906916826e-09,
+          "sum_error": 6.26678298143446e-09,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 4.558500910079033e-09,
+          "max_rel": 6.2667851732959795e-09,
+          "largest_weight_scaled_abs": 6.26678315125364e-09,
+          "sum_error": 6.266783314501367e-09,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 1026,
+      "kind": "seed29",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": true,
+      "metrics": {
+        "baseline": {
+          "max_abs": 9.546693768847092e-09,
+          "max_rel": 9.624582650756437e-07,
+          "largest_weight_scaled_abs": 1.6982051470256293e-08,
+          "sum_error": 2.220446049250313e-16,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 6.938893903907228e-18,
+          "max_rel": 1.9363895230526483e-15,
+          "largest_weight_scaled_abs": 1.2343189828433214e-17,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 6.154282819470502e-09,
+          "max_rel": 9.454762296705856e-07,
+          "largest_weight_scaled_abs": 1.0947491365419962e-08,
+          "sum_error": 1.6982051542768772e-08,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 9.546693768847092e-09,
+          "max_rel": 1.6982053409338644e-08,
+          "largest_weight_scaled_abs": 1.6982051470256293e-08,
+          "sum_error": 1.698205143174647e-08,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 1026,
+      "kind": "zeros",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": true,
+      "metrics": {
+        "baseline": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 1026,
+      "kind": "wide",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": true,
+      "metrics": {
+        "baseline": {
+          "max_abs": 5.202187205316511e-11,
+          "max_rel": 1.0,
+          "largest_weight_scaled_abs": 6.689007031640922e-09,
+          "sum_error": 0.0,
+          "lost_nonzero": 558
+        },
+        "candidate": {
+          "max_abs": 4.336808689942018e-19,
+          "max_rel": 1.9999073047548661e-16,
+          "largest_weight_scaled_abs": 5.576297560429421e-17,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 7.115964935355823e-11,
+          "max_rel": 1.0,
+          "largest_weight_scaled_abs": 9.149755210819895e-09,
+          "sum_error": 6.689007125970647e-09,
+          "lost_nonzero": 558
+        },
+        "num_fixed_only": {
+          "max_abs": 5.202187205316511e-11,
+          "max_rel": 6.689007166051184e-09,
+          "largest_weight_scaled_abs": 6.689007031640922e-09,
+          "sum_error": 6.689007014948345e-09,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 1026,
+      "kind": "translation",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": true,
+      "metrics": {
+        "baseline": {
+          "max_abs": 1.8702522863733861e-10,
+          "max_rel": 4.744529501986598e-08,
+          "largest_weight_scaled_abs": 1.268259537274491e-08,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 8.673617379884035e-19,
+          "max_rel": 2.1985569600381229e-16,
+          "largest_weight_scaled_abs": 5.881772231937022e-17,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 1.639372075590284e-10,
+          "max_rel": 4.6417127314416296e-08,
+          "largest_weight_scaled_abs": 1.1116945479267625e-08,
+          "sum_error": 3.3144809119534102e-09,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 4.887734314507064e-11,
+          "max_rel": 3.3144812103981275e-09,
+          "largest_weight_scaled_abs": 3.3144809955333478e-09,
+          "sum_error": 3.3144810229757127e-09,
+          "lost_nonzero": 0
+        }
+      },
+      "translation_exact_in_model": true
+    },
+    {
+      "width": 1536,
+      "kind": "seed0",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": true,
+      "metrics": {
+        "baseline": {
+          "max_abs": 6.078085812433187e-09,
+          "max_rel": 9.933335119938614e-07,
+          "largest_weight_scaled_abs": 1.133786474517194e-08,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 2.220446049250313e-16,
+          "max_rel": 2.329967884028871e-15,
+          "largest_weight_scaled_abs": 4.141948264181105e-16,
+          "sum_error": 4.440892098500626e-16,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 7.250028022376398e-09,
+          "max_rel": 9.87584378427226e-07,
+          "largest_weight_scaled_abs": 1.352396784992143e-08,
+          "sum_error": 1.1337864203042614e-08,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 6.078085812433187e-09,
+          "max_rel": 1.1337866606217456e-08,
+          "largest_weight_scaled_abs": 1.133786474517194e-08,
+          "sum_error": 1.1337864647131823e-08,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 1536,
+      "kind": "seed29",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": true,
+      "metrics": {
+        "baseline": {
+          "max_abs": 5.163365762728134e-09,
+          "max_rel": 9.71348845633782e-07,
+          "largest_weight_scaled_abs": 1.743615364191484e-08,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 3.469446951953614e-18,
+          "max_rel": 1.9493817231437908e-15,
+          "largest_weight_scaled_abs": 1.1715964525196379e-17,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 4.534384145937764e-09,
+          "max_rel": 9.688071125260455e-07,
+          "largest_weight_scaled_abs": 1.5312147593871034e-08,
+          "sum_error": 2.5417354887480315e-09,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 7.526838041727046e-10,
+          "max_rel": 2.5417375396889563e-09,
+          "largest_weight_scaled_abs": 2.541735576447334e-09,
+          "sum_error": 2.541735599770334e-09,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 1536,
+      "kind": "zeros",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": true,
+      "metrics": {
+        "baseline": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 1536,
+      "kind": "wide",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": true,
+      "metrics": {
+        "baseline": {
+          "max_abs": 3.492897117374216e-11,
+          "max_rel": 1.0,
+          "largest_weight_scaled_abs": 6.689007019776458e-09,
+          "sum_error": 0.0,
+          "lost_nonzero": 836
+        },
+        "candidate": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 4.7778621553931644e-11,
+          "max_rel": 1.0,
+          "largest_weight_scaled_abs": 9.149755181158739e-09,
+          "sum_error": 6.689007125970647e-09,
+          "lost_nonzero": 836
+        },
+        "num_fixed_only": {
+          "max_abs": 3.492897117374216e-11,
+          "max_rel": 6.689007147112354e-09,
+          "largest_weight_scaled_abs": 6.689007019776458e-09,
+          "sum_error": 6.689007014948345e-09,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 1536,
+      "kind": "translation",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": true,
+      "metrics": {
+        "baseline": {
+          "max_abs": 1.2604317155967548e-10,
+          "max_rel": 4.748052817843887e-08,
+          "largest_weight_scaled_abs": 1.269923841718991e-08,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 4.336808689942018e-19,
+          "max_rel": 2.2198448618529824e-16,
+          "largest_weight_scaled_abs": 4.369468559210262e-17,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 1.1033851089747859e-10,
+          "max_rel": 4.641712728796349e-08,
+          "largest_weight_scaled_abs": 1.1116945401690233e-08,
+          "sum_error": 3.3497142837290994e-09,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 3.3246766451000553e-11,
+          "max_rel": 3.349714479422069e-09,
+          "largest_weight_scaled_abs": 3.349714296597107e-09,
+          "sum_error": 3.3497142837290994e-09,
+          "lost_nonzero": 0
+        }
+      },
+      "translation_exact_in_model": true
+    },
+    {
+      "width": 4096,
+      "kind": "seed0",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": true,
+      "metrics": {
+        "baseline": {
+          "max_abs": 4.190526675662554e-09,
+          "max_rel": 9.915374601244337e-07,
+          "largest_weight_scaled_abs": 1.740317782893798e-08,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 2.7755575615628914e-17,
+          "max_rel": 2.004027876357831e-15,
+          "largest_weight_scaled_abs": 1.1526837926809125e-16,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 4.5466573145303e-09,
+          "max_rel": 9.875843786672652e-07,
+          "largest_weight_scaled_abs": 1.8882181619689124e-08,
+          "sum_error": 3.953085414565294e-09,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 9.518669186192596e-10,
+          "max_rel": 3.9530871567069255e-09,
+          "largest_weight_scaled_abs": 3.9530852650150675e-09,
+          "sum_error": 3.953085192520689e-09,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 4096,
+      "kind": "seed29",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": true,
+      "metrics": {
+        "baseline": {
+          "max_abs": 3.4495492018393747e-09,
+          "max_rel": 1.8005447849276101e-06,
+          "largest_weight_scaled_abs": 5.217727690660607e-09,
+          "sum_error": 1.1102230246251565e-16,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 8.673617379884035e-19,
+          "max_rel": 3.622936928576049e-15,
+          "largest_weight_scaled_abs": 1.3119561697245613e-18,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 2.721202402300449e-09,
+          "max_rel": 1.8057625219863805e-06,
+          "largest_weight_scaled_abs": 4.1160430814566355e-09,
+          "sum_error": 5.217727583328724e-09,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 3.4495492018393747e-09,
+          "max_rel": 5.217731221816559e-09,
+          "largest_weight_scaled_abs": 5.217727690660607e-09,
+          "sum_error": 5.217727805373329e-09,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 4096,
+      "kind": "zeros",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": true,
+      "metrics": {
+        "baseline": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 4096,
+      "kind": "wide",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": true,
+      "metrics": {
+        "baseline": {
+          "max_abs": 1.3110069562068116e-11,
+          "max_rel": 1.0,
+          "largest_weight_scaled_abs": 6.689006995602615e-09,
+          "sum_error": 0.0,
+          "lost_nonzero": 2232
+        },
+        "candidate": {
+          "max_abs": 1.0842021724855044e-19,
+          "max_rel": 1.7928775015044234e-16,
+          "largest_weight_scaled_abs": 5.5318058245749315e-17,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 1.7932994715932904e-11,
+          "max_rel": 1.0,
+          "largest_weight_scaled_abs": 9.14975519687915e-09,
+          "sum_error": 6.689007125970647e-09,
+          "lost_nonzero": 2232
+        },
+        "num_fixed_only": {
+          "max_abs": 1.3110069453647899e-11,
+          "max_rel": 6.689007086792073e-09,
+          "largest_weight_scaled_abs": 6.689006940284557e-09,
+          "sum_error": 6.6890069039260425e-09,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 4096,
+      "kind": "translation",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": true,
+      "metrics": {
+        "baseline": {
+          "max_abs": 4.598984691336905e-11,
+          "max_rel": 4.744529836080382e-08,
+          "largest_weight_scaled_abs": 1.2682597037598238e-08,
+          "sum_error": 2.220446049250313e-16,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 4.336808689942018e-19,
+          "max_rel": 3.5610867254748437e-16,
+          "largest_weight_scaled_abs": 1.195959559232629e-16,
+          "sum_error": 2.220446049250313e-16,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 4.031245476321388e-11,
+          "max_rel": 4.641712745262151e-08,
+          "largest_weight_scaled_abs": 1.1116945449314517e-08,
+          "sum_error": 3.314484686711694e-09,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 1.201903940956095e-11,
+          "max_rel": 3.3144846093994524e-09,
+          "largest_weight_scaled_abs": 3.3144844751845147e-09,
+          "sum_error": 3.314484464667089e-09,
+          "lost_nonzero": 0
+        }
+      },
+      "translation_exact_in_model": true
+    },
+    {
+      "width": 8192,
+      "kind": "seed0",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 3.1036932607309e-09,
+          "max_rel": 9.920526074628162e-07,
+          "largest_weight_scaled_abs": 1.7964666305025427e-08,
+          "sum_error": 1.1102230246251565e-16,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 3.469446951953614e-18,
+          "max_rel": 2.03796196422428e-15,
+          "largest_weight_scaled_abs": 2.008170637975885e-17,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 3.2622091833411915e-09,
+          "max_rel": 9.898816494781898e-07,
+          "largest_weight_scaled_abs": 1.888218147630769e-08,
+          "sum_error": 2.45233700013614e-09,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 4.23681811856369e-10,
+          "max_rel": 2.4523392208812444e-09,
+          "largest_weight_scaled_abs": 2.452337177068787e-09,
+          "sum_error": 2.452337222180745e-09,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 8192,
+      "kind": "seed29",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 2.5209244691737354e-09,
+          "max_rel": 1.80138593432516e-06,
+          "largest_weight_scaled_abs": 4.376579686139189e-09,
+          "sum_error": 2.220446049250313e-16,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 1.734723475976807e-18,
+          "max_rel": 3.580765718486219e-15,
+          "largest_weight_scaled_abs": 3.0116552950581982e-18,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 2.370854540467704e-09,
+          "max_rel": 1.80576252199034e-06,
+          "largest_weight_scaled_abs": 4.116043121277155e-09,
+          "sum_error": 4.376579765263955e-09,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 2.5209244691737354e-09,
+          "max_rel": 4.376583275854059e-09,
+          "largest_weight_scaled_abs": 4.376579686139189e-09,
+          "sum_error": 4.376579654241652e-09,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 8192,
+      "kind": "zeros",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 8192,
+      "kind": "wide",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 6.563833461134538e-12,
+          "max_rel": 1.0,
+          "largest_weight_scaled_abs": 6.689006970835549e-09,
+          "sum_error": 0.0,
+          "lost_nonzero": 4467
+        },
+        "candidate": {
+          "max_abs": 1.5930919111324523e-58,
+          "max_rel": 1.981291146332946e-16,
+          "largest_weight_scaled_abs": 1.6234724664852799e-55,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 8.978532923652888e-12,
+          "max_rel": 1.0,
+          "largest_weight_scaled_abs": 9.149755195618552e-09,
+          "sum_error": 6.6890069039260425e-09,
+          "lost_nonzero": 4467
+        },
+        "num_fixed_only": {
+          "max_abs": 6.563833461134538e-12,
+          "max_rel": 6.689007121638349e-09,
+          "largest_weight_scaled_abs": 6.689006970835549e-09,
+          "sum_error": 6.689007014948345e-09,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 8192,
+      "kind": "translation",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 2.2994922697743003e-11,
+          "max_rel": 4.7445298230933085e-08,
+          "largest_weight_scaled_abs": 1.2682597017119109e-08,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 2.168404344971009e-19,
+          "max_rel": 2.209253138154023e-16,
+          "largest_weight_scaled_abs": 1.1959595967738005e-16,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 2.0156226839505853e-11,
+          "max_rel": 4.641712733100944e-08,
+          "largest_weight_scaled_abs": 1.1116945499285543e-08,
+          "sum_error": 3.314484242622484e-09,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 6.009519271099606e-12,
+          "max_rel": 3.314484524743006e-09,
+          "largest_weight_scaled_abs": 3.3144843400342653e-09,
+          "sum_error": 3.314484242622484e-09,
+          "lost_nonzero": 0
+        }
+      },
+      "translation_exact_in_model": true
+    },
+    {
+      "width": 16384,
+      "kind": "seed0",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 1.7920091105461111e-09,
+          "max_rel": 1.005444060642283e-06,
+          "largest_weight_scaled_abs": 8.182625347740085e-09,
+          "sum_error": 1.1102230246251565e-16,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 2.7755575615628914e-17,
+          "max_rel": 2.0888896891044807e-15,
+          "largest_weight_scaled_abs": 1.2673678679253445e-16,
+          "sum_error": 1.1102230246251565e-16,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 1.774630976891789e-09,
+          "max_rel": 1.0017736449956495e-06,
+          "largest_weight_scaled_abs": 8.103273766266854e-09,
+          "sum_error": 3.670412085376995e-09,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 8.038265608689699e-10,
+          "max_rel": 3.6704140023583233e-09,
+          "largest_weight_scaled_abs": 3.670411915567058e-09,
+          "sum_error": 3.6704119743546926e-09,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 16384,
+      "kind": "seed29",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 4.8782742845254745e-09,
+          "max_rel": 1.7943086568019758e-06,
+          "largest_weight_scaled_abs": 1.1453844449150936e-08,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 3.469446951953614e-18,
+          "max_rel": 3.5929577333929195e-15,
+          "largest_weight_scaled_abs": 8.14601709426493e-18,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 2.9644465840417134e-09,
+          "max_rel": 1.8057625219440318e-06,
+          "largest_weight_scaled_abs": 6.96031179696848e-09,
+          "sum_error": 1.14538445394885e-08,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 4.8782742845254745e-09,
+          "max_rel": 1.1453847958345043e-08,
+          "largest_weight_scaled_abs": 1.1453844449150936e-08,
+          "sum_error": 1.14538445394885e-08,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 16384,
+      "kind": "zeros",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "largest_weight_scaled_abs": 0.0,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 16384,
+      "kind": "wide",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 3.281916730567269e-12,
+          "max_rel": 1.0,
+          "largest_weight_scaled_abs": 6.689006970835549e-09,
+          "sum_error": 0.0,
+          "lost_nonzero": 8934
+        },
+        "candidate": {
+          "max_abs": 7.965459555662261e-59,
+          "max_rel": 1.981291146332946e-16,
+          "largest_weight_scaled_abs": 1.6234724664852799e-55,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 4.489266461826444e-12,
+          "max_rel": 1.0,
+          "largest_weight_scaled_abs": 9.149755195618552e-09,
+          "sum_error": 6.6890069039260425e-09,
+          "lost_nonzero": 8934
+        },
+        "num_fixed_only": {
+          "max_abs": 3.281916730567269e-12,
+          "max_rel": 6.689007121638349e-09,
+          "largest_weight_scaled_abs": 6.689006970835549e-09,
+          "sum_error": 6.689007014948345e-09,
+          "lost_nonzero": 0
+        }
+      }
+    },
+    {
+      "width": 16384,
+      "kind": "translation",
+      "route_gfx950": "Gmem",
+      "gfx1250_regvec_eligible_if_16byte_aligned": false,
+      "metrics": {
+        "baseline": {
+          "max_abs": 1.1497439502197726e-11,
+          "max_rel": 4.7445293742461545e-08,
+          "largest_weight_scaled_abs": 1.2682594812888705e-08,
+          "sum_error": 2.220446049250313e-16,
+          "lost_nonzero": 0
+        },
+        "candidate": {
+          "max_abs": 2.710505431213761e-20,
+          "max_rel": 2.2092569520625918e-16,
+          "largest_weight_scaled_abs": 2.989904153498465e-17,
+          "sum_error": 0.0,
+          "lost_nonzero": 0
+        },
+        "den_fixed_only": {
+          "max_abs": 1.0078096018308058e-11,
+          "max_rel": 4.64171273460602e-08,
+          "largest_weight_scaled_abs": 1.1116945495660672e-08,
+          "sum_error": 3.3144798017303856e-09,
+          "lost_nonzero": 0
+        },
+        "num_fixed_only": {
+          "max_abs": 3.0047503114111196e-12,
+          "max_rel": 3.3144799042560336e-09,
+          "largest_weight_scaled_abs": 3.314479776670629e-09,
+          "sum_error": 3.314479690708083e-09,
+          "lost_nonzero": 0
+        }
+      },
+      "translation_exact_in_model": true
+    }
+  ],
+  "low_precision_preservation": [
+    {
+      "width": 1023,
+      "dtype": "float",
+      "output": "float",
+      "model_identical": true,
+      "sum": 0.9999999403584755
+    },
+    {
+      "width": 1023,
+      "dtype": "half",
+      "output": "half",
+      "model_identical": true,
+      "sum": 0.9999945759773254
+    },
+    {
+      "width": 1023,
+      "dtype": "half",
+      "output": "float",
+      "model_identical": true,
+      "sum": 0.9999999588352887
+    },
+    {
+      "width": 1023,
+      "dtype": "bf16",
+      "output": "bf16",
+      "model_identical": true,
+      "sum": 1.000380431667758
+    },
+    {
+      "width": 1023,
+      "dtype": "bf16",
+      "output": "float",
+      "model_identical": true,
+      "sum": 1.000000076639691
+    },
+    {
+      "width": 1024,
+      "dtype": "float",
+      "output": "float",
+      "model_identical": true,
+      "sum": 0.9999999403584814
+    },
+    {
+      "width": 1024,
+      "dtype": "half",
+      "output": "half",
+      "model_identical": true,
+      "sum": 0.9999945759773254
+    },
+    {
+      "width": 1024,
+      "dtype": "half",
+      "output": "float",
+      "model_identical": true,
+      "sum": 0.9999999588352946
+    },
+    {
+      "width": 1024,
+      "dtype": "bf16",
+      "output": "bf16",
+      "model_identical": true,
+      "sum": 1.000380431667764
+    },
+    {
+      "width": 1024,
+      "dtype": "bf16",
+      "output": "float",
+      "model_identical": true,
+      "sum": 1.0000000766396973
+    },
+    {
+      "width": 1025,
+      "dtype": "float",
+      "output": "float",
+      "model_identical": true,
+      "sum": 0.99999991696276
+    },
+    {
+      "width": 1025,
+      "dtype": "half",
+      "output": "half",
+      "model_identical": true,
+      "sum": 0.999994695186615
+    },
+    {
+      "width": 1025,
+      "dtype": "half",
+      "output": "float",
+      "model_identical": true,
+      "sum": 0.9999999411013009
+    },
+    {
+      "width": 1025,
+      "dtype": "bf16",
+      "output": "bf16",
+      "model_identical": true,
+      "sum": 1.0003805252656828
+    },
+    {
+      "width": 1025,
+      "dtype": "bf16",
+      "output": "float",
+      "model_identical": true,
+      "sum": 1.0000000513763763
+    },
+    {
+      "width": 1026,
+      "dtype": "float",
+      "output": "float",
+      "model_identical": true,
+      "sum": 0.9999999015402843
+    },
+    {
+      "width": 1026,
+      "dtype": "half",
+      "output": "half",
+      "model_identical": true,
+      "sum": 1.000046730041504
+    },
+    {
+      "width": 1026,
+      "dtype": "half",
+      "output": "float",
+      "model_identical": true,
+      "sum": 0.9999999315652657
+    },
+    {
+      "width": 1026,
+      "dtype": "bf16",
+      "output": "bf16",
+      "model_identical": true,
+      "sum": 0.9998149515608353
+    },
+    {
+      "width": 1026,
+      "dtype": "bf16",
+      "output": "float",
+      "model_identical": true,
+      "sum": 1.0000000445652855
+    },
+    {
+      "width": 1536,
+      "dtype": "float",
+      "output": "float",
+      "model_identical": true,
+      "sum": 0.9999999809112182
+    },
+    {
+      "width": 1536,
+      "dtype": "half",
+      "output": "half",
+      "model_identical": true,
+      "sum": 1.0000275373458862
+    },
+    {
+      "width": 1536,
+      "dtype": "half",
+      "output": "float",
+      "model_identical": true,
+      "sum": 1.0000000273183958
+    },
+    {
+      "width": 1536,
+      "dtype": "bf16",
+      "output": "bf16",
+      "model_identical": true,
+      "sum": 0.9997688234727029
+    },
+    {
+      "width": 1536,
+      "dtype": "bf16",
+      "output": "float",
+      "model_identical": true,
+      "sum": 1.0000001482984835
+    },
+    {
+      "width": 4096,
+      "dtype": "float",
+      "output": "float",
+      "model_identical": true,
+      "sum": 0.9999999097952086
+    },
+    {
+      "width": 4096,
+      "dtype": "half",
+      "output": "half",
+      "model_identical": true,
+      "sum": 1.0000064373016357
+    },
+    {
+      "width": 4096,
+      "dtype": "half",
+      "output": "float",
+      "model_identical": true,
+      "sum": 1.0000000134496847
+    },
+    {
+      "width": 4096,
+      "dtype": "bf16",
+      "output": "bf16",
+      "model_identical": true,
+      "sum": 0.9998259256719728
+    },
+    {
+      "width": 4096,
+      "dtype": "bf16",
+      "output": "float",
+      "model_identical": true,
+      "sum": 1.0000000335625452
+    },
+    {
+      "width": 8192,
+      "dtype": "float",
+      "output": "float",
+      "model_identical": true,
+      "sum": 1.00000005517717
+    },
+    {
+      "width": 8192,
+      "dtype": "half",
+      "output": "half",
+      "model_identical": true,
+      "sum": 0.9999914169311523
+    },
+    {
+      "width": 8192,
+      "dtype": "half",
+      "output": "float",
+      "model_identical": true,
+      "sum": 0.9999999883540365
+    },
+    {
+      "width": 8192,
+      "dtype": "bf16",
+      "output": "bf16",
+      "model_identical": true,
+      "sum": 0.9997978614122064
+    },
+    {
+      "width": 8192,
+      "dtype": "bf16",
+      "output": "float",
+      "model_identical": true,
+      "sum": 1.0000000482961975
+    },
+    {
+      "width": 16384,
+      "dtype": "float",
+      "output": "float",
+      "model_identical": true,
+      "sum": 1.0000001350004792
+    },
+    {
+      "width": 16384,
+      "dtype": "half",
+      "output": "half",
+      "model_identical": true,
+      "sum": 0.9999863505363464
+    },
+    {
+      "width": 16384,
+      "dtype": "half",
+      "output": "float",
+      "model_identical": true,
+      "sum": 1.0000000798017483
+    },
+    {
+      "width": 16384,
+      "dtype": "bf16",
+      "output": "bf16",
+      "model_identical": true,
+      "sum": 0.9997235695699715
+    },
+    {
+      "width": 16384,
+      "dtype": "bf16",
+      "output": "float",
+      "model_identical": true,
+      "sum": 1.0000000408381513
+    }
+  ],
+  "unaffected_route_models": [
+    {
+      "width": 1023,
+      "route": "strided",
+      "error": 2.1958602492972118e-16,
+      "scope": "arithmetic-only, original and candidate do not alter these routes"
+    },
+    {
+      "width": 1023,
+      "route": "log_softmax",
+      "error": 0.0,
+      "scope": "arithmetic-only, original and candidate do not alter these routes"
+    },
+    {
+      "width": 1024,
+      "route": "strided",
+      "error": 2.1720263548315e-16,
+      "scope": "arithmetic-only, original and candidate do not alter these routes"
+    },
+    {
+      "width": 1024,
+      "route": "log_softmax",
+      "error": 1.7763568394002505e-15,
+      "scope": "arithmetic-only, original and candidate do not alter these routes"
+    },
+    {
+      "width": 1025,
+      "route": "strided",
+      "error": 2.1975341948568963e-16,
+      "scope": "arithmetic-only, original and candidate do not alter these routes"
+    },
+    {
+      "width": 1025,
+      "route": "log_softmax",
+      "error": 0.0,
+      "scope": "arithmetic-only, original and candidate do not alter these routes"
+    },
+    {
+      "width": 1026,
+      "route": "strided",
+      "error": 2.195860251965478e-16,
+      "scope": "arithmetic-only, original and candidate do not alter these routes"
+    },
+    {
+      "width": 1026,
+      "route": "log_softmax",
+      "error": 0.0,
+      "scope": "arithmetic-only, original and candidate do not alter these routes"
+    },
+    {
+      "width": 1536,
+      "route": "strided",
+      "error": 2.8099197044469287e-16,
+      "scope": "arithmetic-only, original and candidate do not alter these routes"
+    },
+    {
+      "width": 1536,
+      "route": "log_softmax",
+      "error": 0.0,
+      "scope": "arithmetic-only, original and candidate do not alter these routes"
+    },
+    {
+      "width": 4096,
+      "route": "strided",
+      "error": 2.1720263565769991e-16,
+      "scope": "arithmetic-only, original and candidate do not alter these routes"
+    },
+    {
+      "width": 4096,
+      "route": "log_softmax",
+      "error": 0.0,
+      "scope": "arithmetic-only, original and candidate do not alter these routes"
+    },
+    {
+      "width": 8192,
+      "route": "strided",
+      "error": 2.1468146084740213e-16,
+      "scope": "arithmetic-only, original and candidate do not alter these routes"
+    },
+    {
+      "width": 8192,
+      "route": "log_softmax",
+      "error": 1.7763568394002505e-15,
+      "scope": "arithmetic-only, original and candidate do not alter these routes"
+    },
+    {
+      "width": 16384,
+      "route": "strided",
+      "error": 2.1975345395328572e-16,
+      "scope": "arithmetic-only, original and candidate do not alter these routes"
+    },
+    {
+      "width": 16384,
+      "route": "log_softmax",
+      "error": 3.552713678800501e-15,
+      "scope": "arithmetic-only, original and candidate do not alter these routes"
+    }
+  ],
+  "counts": {
+    "row_controls": 40,
+    "low_precision_preservation": 40,
+    "unaffected_route_controls": 16,
+    "matched_ref_blob_records": 20,
+    "missing_ref_blob_records": 2
+  }
+}

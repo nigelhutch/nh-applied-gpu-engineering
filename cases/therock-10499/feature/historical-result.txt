@@ -1,0 +1,24 @@
+Reviewed five-node configure-semantics fixture (no compiler, build or upstream project)
+Linux base off: ; expected 
+Linux head off: ; expected 
+Linux base blas: HOST_BLAS; expected HOST_BLAS
+Linux head blas: SYSDEPS,COMPILER,HOST_BLAS; expected SYSDEPS,COMPILER,HOST_BLAS
+Linux head base: SYSDEPS,BASE,COMPILER,HOST_BLAS; expected SYSDEPS,BASE,COMPILER,HOST_BLAS
+Linux basefix blas: SYSDEPS,BASE,COMPILER,HOST_BLAS; expected SYSDEPS,BASE,COMPILER,HOST_BLAS
+Windows base off: ; expected 
+Windows head off: ; expected 
+Windows base blas: HOST_BLAS; expected HOST_BLAS
+Windows head blas: SYSDEPS,COMPILER,HOST_BLAS; expected SYSDEPS,COMPILER,HOST_BLAS
+Windows head base: SYSDEPS,BASE,COMPILER,HOST_BLAS; expected SYSDEPS,BASE,COMPILER,HOST_BLAS
+Windows basefix blas: SYSDEPS,BASE,COMPILER,HOST_BLAS; expected SYSDEPS,BASE,COMPILER,HOST_BLAS
+Linux base pair: HOST_BLAS,HOST_SUITE_SPARSE; expected HOST_BLAS,HOST_SUITE_SPARSE
+Linux head pair: SYSDEPS,COMPILER,HOST_BLAS,HOST_SUITE_SPARSE; expected SYSDEPS,COMPILER,HOST_BLAS,HOST_SUITE_SPARSE
+Windows base pair: HOST_BLAS; expected HOST_BLAS
+Windows head pair: SYSDEPS,COMPILER,HOST_BLAS; expected SYSDEPS,COMPILER,HOST_BLAS
+Linux base stage: SYSDEPS,BASE,COMPILER,HOST_BLAS,HOST_SUITE_SPARSE; expected SYSDEPS,BASE,COMPILER,HOST_BLAS,HOST_SUITE_SPARSE
+Linux head stage: SYSDEPS,BASE,COMPILER,HOST_BLAS,HOST_SUITE_SPARSE; expected SYSDEPS,BASE,COMPILER,HOST_BLAS,HOST_SUITE_SPARSE
+Windows base stage: SYSDEPS,BASE,COMPILER,HOST_BLAS; expected SYSDEPS,BASE,COMPILER,HOST_BLAS
+Windows head stage: SYSDEPS,BASE,COMPILER,HOST_BLAS; expected SYSDEPS,BASE,COMPILER,HOST_BLAS
+Linux conditional blas: SYSDEPS,BASE,COMPILER,HOST_BLAS; expected SYSDEPS,BASE,COMPILER,HOST_BLAS
+Windows conditional blas: HOST_BLAS; expected HOST_BLAS
+22/22 PASS

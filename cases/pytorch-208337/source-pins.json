@@ -1,0 +1,164 @@
+[
+  {
+    "repo": "pytorch/pytorch",
+    "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+    "source": "aten/src/ATen/native/cuda/SoftMax.cu",
+    "blob": "57ac123b93ad865cf0c402822463aaba37153628",
+    "sha256": "698efab2cbf2eba7ed09216a1205d49862fbf0861bcbbf5fb927308eb2801f8a",
+    "bytes": 78336,
+    "path": "model/0_57ac123b93ad865cf0c402822463aaba37153628_SoftMax.cu"
+  },
+  {
+    "repo": "pytorch/pytorch",
+    "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+    "source": "aten/src/ATen/AccumulateType.h",
+    "blob": "5f571a3e55c3248354b157fd490251b38ffda0c8",
+    "sha256": "b55d82793598325e5a3f2279057acd33ae6cd87b99b7788463c57c29d33763dd",
+    "bytes": 535,
+    "path": "model/1_5f571a3e55c3248354b157fd490251b38ffda0c8_AccumulateType.h"
+  },
+  {
+    "repo": "pytorch/pytorch",
+    "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+    "source": "aten/src/ATen/native/cuda/PersistentSoftmax.cuh",
+    "blob": "789519f0dc865403dad0eebfd7073b22f7fb56de",
+    "sha256": "8d52dec895216d0364233908c0bc2e855f0ebea4563239cf5442368042659a65",
+    "bytes": 20713,
+    "path": "model/2_789519f0dc865403dad0eebfd7073b22f7fb56de_PersistentSoftmax.cuh"
+  },
+  {
+    "repo": "pytorch/pytorch",
+    "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+    "source": "aten/src/ATen/native/cuda/Reduce.cuh",
+    "blob": "61220e7d8e45e6b920b623775bce558d5867b09c",
+    "sha256": "dfbddf1d484004f665737a67bd7504d036e6cb711515e4e577d294497dd2dc8e",
+    "bytes": 51973,
+    "path": "model/3_61220e7d8e45e6b920b623775bce558d5867b09c_Reduce.cuh"
+  },
+  {
+    "repo": "pytorch/pytorch",
+    "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+    "source": "aten/src/ATen/native/native_functions.yaml",
+    "blob": "9713f5c5999ec63ca4664bb02efd0a000d7013cb",
+    "sha256": "32355f1d41fce3c30f1dee94ad6a210a8951369a8e80d36c697e773eee58506f",
+    "bytes": 635795,
+    "path": "model/5_9713f5c5999ec63ca4664bb02efd0a000d7013cb_native_functions.yaml"
+  },
+  {
+    "repo": "pytorch/pytorch",
+    "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+    "source": "aten/src/ATen/native/cuda/SoftMax.cu",
+    "blob": "f27d76256cdb3f5cc223fcebfc44370ed7371785",
+    "sha256": "dc9489795218bf526f98bdfe0ac1b462fee6ba4a777c1a29e699271a4e2c0c5a",
+    "bytes": 65699,
+    "path": "model/0_f27d76256cdb3f5cc223fcebfc44370ed7371785_SoftMax.cu"
+  },
+  {
+    "repo": "pytorch/pytorch",
+    "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+    "source": "aten/src/ATen/AccumulateType.h",
+    "blob": "0829853a97979075e3b83d8c917ad7289ddb0e1d",
+    "sha256": "f1defbdc257362abe5c4530baf558bb58880d8d5522b411da12b466cf6de7c08",
+    "bytes": 6111,
+    "path": "model/1_0829853a97979075e3b83d8c917ad7289ddb0e1d_AccumulateType.h"
+  },
+  {
+    "repo": "pytorch/pytorch",
+    "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+    "source": "aten/src/ATen/native/cuda/PersistentSoftmax.cuh",
+    "blob": "f0871fa0ead6fd19f31b45623864393741080b3e",
+    "sha256": "332061c98b3293713deb87debd495fced86b7d3a6bea3472dc8d09660270eb93",
+    "bytes": 17983,
+    "path": "model/2_f0871fa0ead6fd19f31b45623864393741080b3e_PersistentSoftmax.cuh"
+  },
+  {
+    "repo": "pytorch/pytorch",
+    "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+    "source": "aten/src/ATen/native/cuda/Reduce.cuh",
+    "blob": "91cd5a2a099384a59333cd0811354c8cceb928e0",
+    "sha256": "ba9ce05d639e9b3fd4335c5d278ae985ea8858f365d33ad2d0ab44c9eb020c34",
+    "bytes": 51879,
+    "path": "model/3_91cd5a2a099384a59333cd0811354c8cceb928e0_Reduce.cuh"
+  },
+  {
+    "repo": "pytorch/pytorch",
+    "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+    "source": "test/test_nn.py",
+    "blob": "45df16ca6f4081f1c25078e830d0dad23206eddb",
+    "sha256": "f3258fb8024807b5779e548d83c4239dd21384ebc98b790c1f930eef76300cf5",
+    "bytes": 651882,
+    "path": "model/4_45df16ca6f4081f1c25078e830d0dad23206eddb_test_nn.py"
+  },
+  {
+    "repo": "pytorch/pytorch",
+    "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+    "source": "aten/src/ATen/native/native_functions.yaml",
+    "blob": "db737962fd7bc22cd6e002d4f82128def325f0ca",
+    "sha256": "29c55ccb397ea85a392eed7e176813a781dde1925bfc0f6c0a1fda635a421a83",
+    "bytes": 618114,
+    "path": "model/5_db737962fd7bc22cd6e002d4f82128def325f0ca_native_functions.yaml"
+  },
+  {
+    "repo": "pytorch/pytorch",
+    "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+    "source": "torch/headeronly/core/AccumulateType.h",
+    "blob": "6cf1051216676db32b6edfd5299635f4fdb3810b",
+    "sha256": "7c0c470577bbf9c16b3b0bf3fccd9825cad24f1fbe77aaff8f17d9727164a50a",
+    "bytes": 7733,
+    "path": "model/extra_6cf1051216676db32b6edfd5299635f4fdb3810b_headeronly_AccumulateType.h"
+  },
+  {
+    "repo": "pytorch/pytorch",
+    "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+    "source": "aten/src/ATen/native/SoftMax.cpp",
+    "blob": "fa83f3b6122fcb7b027aabaa9260e2850cd26fc6",
+    "sha256": "8a0d0be6b730a8e2850c13e7f2618d87790276cc8d43c97fae4fe7608f6247dd",
+    "bytes": 21522,
+    "path": "model/extra_fa83f3b6122fcb7b027aabaa9260e2850cd26fc6_SoftMax.cpp"
+  },
+  {
+    "repo": "pytorch/pytorch",
+    "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+    "source": "aten/src/ATen/native/SoftMax.cpp",
+    "blob": "5f7aad92ae71296fbf910a3178a2d280dd1e274a",
+    "sha256": "1bc046a5669c2427c44a8c972986a73143edfff4478227f0259e55b47f9e3f02",
+    "bytes": 21985,
+    "path": "model/extra_5f7aad92ae71296fbf910a3178a2d280dd1e274a_SoftMax.cpp"
+  },
+  {
+    "repo": "ROCm/llvm-project",
+    "ref": "f58b06dce1f9c15707c5f808fd002e18c2accf7e",
+    "source": "clang/lib/Headers/__clang_hip_math.h",
+    "blob": "2268f527dc1e46f5319651fbd52d94c0df4a4f57",
+    "sha256": "de239ed4fcf1fc64ec4c4f6d3dddfffa8cd2c253b58c27923b8099e0baa48fe3",
+    "bytes": 38363,
+    "path": "model/HIP_7_2_4_clang_hip_math.h"
+  },
+  {
+    "repo": "pytorch/pytorch",
+    "ref": "4f8e8059e7f12c689ccad49d00b77f9286539c86",
+    "source": "aten/src/ATen/native/cuda/SoftMax.cu",
+    "blob": "57ac123b93ad865cf0c402822463aaba37153628",
+    "sha256": "698efab2cbf2eba7ed09216a1205d49862fbf0861bcbbf5fb927308eb2801f8a",
+    "bytes": 78336,
+    "path": "audit/main_SoftMax.cu"
+  },
+  {
+    "repo": "pytorch/pytorch",
+    "ref": "3d3aa833db84eed6b7f5595cb5f162c2f78300a4",
+    "source": "aten/src/ATen/native/cuda/SoftMax.cu",
+    "blob": "f27d76256cdb3f5cc223fcebfc44370ed7371785",
+    "sha256": "dc9489795218bf526f98bdfe0ac1b462fee6ba4a777c1a29e699271a4e2c0c5a",
+    "bytes": 65699,
+    "path": "audit/reporter_SoftMax.cu"
+  },
+  {
+    "repo": "ROCm/llvm-project",
+    "ref": "f58b06dce1f9c15707c5f808fd002e18c2accf7e",
+    "source": "clang/lib/Headers/__clang_hip_math.h",
+    "blob": "2268f527dc1e46f5319651fbd52d94c0df4a4f57",
+    "sha256": "de239ed4fcf1fc64ec4c4f6d3dddfffa8cd2c253b58c27923b8099e0baa48fe3",
+    "bytes": 38363,
+    "path": "audit/hip_math.h"
+  }
+]
