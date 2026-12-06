@@ -1,6 +1,6 @@
 # PyTorch #208337 — FP64 softmax precision
 
-[Upstream issue and reporter's diagnosis](https://github.com/pytorch/pytorch/issues/208337)
+[Upstream issue and reporter's diagnosis](https://github.com/pytorch/pytorch/issues/208337) | [NH Applied independent regression contribution](https://github.com/pytorch/pytorch/issues/208337#issuecomment-7457502097)
 
 The reporter identified two float-only __expf calls in ROCm's wide-row fast softmax path, and proposed double-only exp for the denominator and output epilogue. NH Applied independently tested the correction's numerical contract, rather than claiming to discover the defect or replace the reporter's work.
 
